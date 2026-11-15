@@ -996,7 +996,17 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app #methodNav .petrol-journey-back:not([hidden]) {
  min-height:36px; padding:4px 9px; background:var(--petrol-panel); color:var(--petrol-blue); border-color:#789da3;
 }
-#kob-app #foundationChoice.station-quick-active #foundationUtilities { display:none !important; }
+#kob-app #foundationChoice.station-quick-active > :not(.station-quick) { display:none !important; }
+#kob-app #foundationChoice .station-quick .station-quick-amounts {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;
+}
+#kob-app #foundationChoice .station-quick .station-quick-amounts > div { display:grid; gap:2px; }
+#kob-app #foundationChoice .station-quick .station-quick-amounts > div + div { border-inline-start:1px solid #9ca49c; padding-inline-start:12px; }
+#kob-app #foundationChoice .station-quick .station-quick-amounts > div > span { font-size:11px; letter-spacing:.07em; }
+#kob-app #foundationChoice .station-quick .station-quick-links { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; }
+#kob-app #foundationChoice .station-quick .station-quick-links button:not([hidden]) {
+ color:var(--petrol-blue); background:transparent; border:0; min-height:44px; padding:0; text-decoration:underline;
+}
 #kob-app .station-quick .station-quick-links:has([data-quick-existing]:not([hidden])) { justify-content:space-between; }
 #kob-app .station-quick .station-quick-links [data-quick-existing]:not([hidden]) {
  color:var(--petrol-blue); background:transparent; border:0; padding:7px 0; text-decoration:underline;
