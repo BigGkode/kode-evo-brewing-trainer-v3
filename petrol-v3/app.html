@@ -483,7 +483,7 @@ html,body{background:#f6f2e9}
 @media(prefers-reduced-motion:reduce){#kob-app #pourAwareness{animation:none}}
 @container kob (max-width:650px){#kob-app #pourAwareness{right:10px;top:115px;width:210px;padding:10px}#kob-app #pourAwarenessCount{font-size:40px}}
 #kob-app .foundation-mode .foundation-kicker{font-size:12.5px;color:#365e65}
-</style><link rel="stylesheet" href="evo2.css"><link rel="stylesheet" href="layout-review.css?v=recipe-close1"><link rel="stylesheet" href="responsive-layout.css?v=20261103-android1"><link rel="stylesheet" href="learning-slides.css?v=10"><link rel="stylesheet" href="phone-functional.css?v=28"><link rel="stylesheet" href="responsive-audit.css?v=20"><link rel="stylesheet" href="foundation-trials.css?v=10"><link rel="stylesheet" href="landing-home.css?v=pro1"><link rel="stylesheet" href="petrol-v3/station-home.css?v=5"><style>#kob-app {
+</style><link rel="stylesheet" href="evo2.css"><link rel="stylesheet" href="layout-review.css?v=recipe-close1"><link rel="stylesheet" href="responsive-layout.css?v=20261103-android1"><link rel="stylesheet" href="learning-slides.css?v=10"><link rel="stylesheet" href="phone-functional.css?v=28"><link rel="stylesheet" href="responsive-audit.css?v=25"><link rel="stylesheet" href="foundation-trials.css?v=10"><link rel="stylesheet" href="landing-home.css?v=pro1"><link rel="stylesheet" href="petrol-v3/station-home.css?v=23"><style>#kob-app {
  --petrol-preview: #08292f;
  --petrol-panel: #10343b;
  --petrol-blue: #a9dbe5;
@@ -807,7 +807,7 @@ html,body{background:#f6f2e9}
 #kob-app .station-quick-journey::before { top:18px; }
 #kob-app .station-quick-journey li::before { background:var(--petrol-panel); color:#d3e9eb; }
 #kob-app .station-quick-journey li.petrol-step-here::before { background:var(--petrol-blue); color:var(--petrol-preview); outline:0; }
-#kob-app .station-quick .station-ticket h4.station-destination { font-size:26px; margin:3px 0; }
+#kob-app .station-quick .station-ticket h4.station-destination { font-size:24px; margin:0; }
 #kob-app .station-quick .station-route-summary { background:transparent; padding:3px 0; margin:0; }
 #kob-app .station-quick .petrol-go-brew { margin-top:10px; }
 #kob-app .station-quick .petrol-ticket-routes { display:flex; align-items:center; gap:8px; font-size:12px; }
@@ -952,18 +952,20 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app .station-quick .petrol-ticket-routes button { display:grid; gap:2px; align-content:start; padding:6px; color:#fffdf7; background:var(--petrol-panel); text-align:left; }
 #kob-app .station-quick .petrol-ticket-routes button[aria-pressed=true] { box-shadow:inset 0 0 0 2px #f16b60; }
 #kob-app .station-quick .petrol-ticket-routes small { color:#c7dfe2; font-size:11px; letter-spacing:normal; text-transform:none; }
+#kob-app .station-quick .petrol-ticket-routes [data-quick-dilution] { background:var(--petrol-blue); color:var(--petrol-preview); }
+#kob-app .station-quick .petrol-ticket-routes [data-quick-dilution] small { color:inherit; }
 #kob-app .station-quick .petrol-route-picker p { margin:5px 0; font-size:13px; }
 #kob-app .station-quick .station-quick-journey { display:grid; grid-template-columns:repeat(var(--route-steps,4),minmax(0,1fr)); }
 #kob-app .station-quick .station-quick-journey li { min-width:0; font-size:11px; }
-#kob-app .station-quick .station-ticket { --band-height:32px; }
-#kob-app .station-quick .station-ticket::before,#kob-app .station-quick .station-ticket::after { top:calc(1em + 28px + var(--band-height)); }
-#kob-app .station-quick .petrol-route-band { display:flex; align-items:center; min-height:var(--band-height); margin-bottom:7px; padding:3px 8px; border-radius:5px; background:var(--petrol-blue); color:var(--petrol-preview); font-weight:700; white-space:nowrap; }
-#kob-app .station-quick.petrol-dilution-route .petrol-route-band { background:var(--petrol-preview); color:var(--petrol-blue); }
-#kob-app #foundationChoice .station-quick.petrol-dilution-route .station-ticket {
- display:flow-root !important; height:auto !important; min-height:0 !important; padding:5px 7px 4px !important;
+#kob-app .station-quick .station-ticket { --band-height:28px; }
+#kob-app .station-quick .station-ticket::before,#kob-app .station-quick .station-ticket::after { top:calc(16px + var(--band-height)); }
+#kob-app .station-quick .petrol-route-band { display:flex; align-items:center; min-height:var(--band-height); margin-bottom:6px; padding:3px 8px; border-radius:5px; background:var(--petrol-preview); color:#fffdf7; font-weight:700; }
+#kob-app .station-quick.petrol-dilution-route .petrol-route-band { background:var(--petrol-blue); color:var(--petrol-preview); }
+#kob-app #foundationChoice .station-quick .station-ticket {
+ display:flow-root !important; height:auto !important; min-height:0 !important; padding:9px !important;
 }
-#kob-app #foundationChoice .station-quick.petrol-dilution-route .station-ticket [data-quick-yield] {
- font-size:10px !important; line-height:1.2 !important; margin:3px 0 0 !important; padding:0 !important;
+#kob-app #foundationChoice .station-quick .station-ticket [data-quick-yield] {
+ font-size:12px !important; line-height:1.25 !important; margin:5px 0 0 !important; padding:0 !important;
 }
 #kob-app .station-quick :is(.petrol-size-options,.station-rail,.petrol-ticket-routes) button:disabled { opacity:.45; cursor:default; }
 #kob-app #userSettings.petrol-settings-layout { background:#08292f; color:#fffdf7; }
@@ -993,6 +995,12 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app #foundationChoice .station-quick .petrol-go-brew .petrol-brew-arrow { color:#f16b60; font-size:21px; line-height:1; }
 #kob-app #foundationChoice .station-quick .petrol-go-brew:disabled { opacity:.5; }
 #kob-app #foundationChoice .station-quick .station-water-add { background:var(--petrol-blue) !important; color:var(--petrol-preview) !important; }
+#kob-app #foundationChoice .station-quick .station-water-add:not([hidden]) {
+ display:flex; justify-content:space-between; align-items:center; gap:8px;
+ margin-top:5px; padding:4px 8px; border-radius:6px;
+}
+#kob-app .station-quick .station-water-add span {font-size:13px}
+#kob-app .station-quick .station-water-add strong {font-size:clamp(18px,5vw,23px); line-height:1.15; white-space:nowrap}
 #kob-app #methodNav .petrol-journey-back:not([hidden]) {
  min-height:36px; padding:4px 9px; background:var(--petrol-panel); color:var(--petrol-blue); border-color:#789da3;
 }
@@ -1007,6 +1015,7 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app #foundationChoice .station-quick .station-quick-links button:not([hidden]) {
  color:var(--petrol-blue); background:transparent; border:0; min-height:44px; padding:0; text-decoration:underline;
 }
+#kob-app #foundationChoice.station-quick-active:has([data-quick-existing]:not([hidden])) #foundationUtilities { display:none !important; }
 #kob-app .station-quick .station-quick-links:has([data-quick-existing]:not([hidden])) { justify-content:space-between; }
 #kob-app .station-quick .station-quick-links [data-quick-existing]:not([hidden]) {
  color:var(--petrol-blue); background:transparent; border:0; padding:7px 0; text-decoration:underline;
@@ -1147,7 +1156,7 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app.petrol-journey-header.brew-screen:not(.inplace-dilution):has(> #petrolBrewPlayback) > main > #methodNav { display:none !important; }
 
 @media (max-width:600px) {
- #kob-app.brew-screen:not(.petrol-compact,.inplace-dilution):has(> #petrolBrewPlayback) :is(#brewerSim,#brewerSim .simlayout,#brewerSim .focus-playback,#brewerSim .simstage) {
+ #kob-app.brew-screen:not(.inplace-dilution):has(> #petrolBrewPlayback) :is(#brewerSim,#brewerSim .simlayout,#brewerSim .focus-playback,#brewerSim .simstage) {
   width:100% !important; max-width:none !important; min-width:0 !important; margin-inline:0 !important; box-sizing:border-box;
  }
  #kob-app.brew-screen:not(.petrol-compact,.inplace-dilution):has(> #petrolBrewPlayback) #brewerSim .simstage > #foundationPrompt:not([hidden]) {
@@ -1161,10 +1170,16 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 }
 #kob-app .petrol-live-recipe[hidden],#kob-app .petrol-recipe-dilution[hidden] { display:none !important; }
 #kob-app .petrol-live-recipe { width:100%; margin:0 0 6px; color:#fffdf7; }
+#kob-app .petrol-compact-recipe-strip {
+ display:flex; flex-wrap:wrap; gap:4px 0; margin:0; padding:6px 3px;
+ border-radius:7px; background:var(--petrol-paper); color:var(--petrol-preview);
+}
+#kob-app .petrol-compact-recipe-strip span { padding:0 7px; white-space:nowrap; }
+#kob-app .petrol-compact-recipe-strip span + span { border-left:1px solid #bfb49e; }
 #kob-app .petrol-recipe-ticket { background:var(--petrol-paper); color:var(--petrol-preview); border-radius:7px; padding:8px 10px; }
 #kob-app .petrol-recipe-ticket > small { font-weight:700; text-transform:none; letter-spacing:normal; }
-#kob-app .petrol-recipe-band { margin:4px 0; padding:4px 7px; border-radius:4px; background:var(--petrol-blue); color:var(--petrol-preview); font-weight:700; }
-#kob-app .petrol-recipe-band.is-dilution { background:var(--petrol-preview); color:var(--petrol-blue); }
+#kob-app .petrol-recipe-band { margin:4px 0; padding:4px 7px; border-radius:4px; background:var(--petrol-preview); color:#fffdf7; font-weight:700; }
+#kob-app .petrol-recipe-band.is-dilution { background:var(--petrol-blue); color:var(--petrol-preview); }
 #kob-app .petrol-recipe-ticket h3 { margin:4px 0; font-size:21px; color:var(--petrol-preview); }
 #kob-app .petrol-recipe-amounts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; border-top:1px dashed #a99f88; padding-top:4px; font-size:11px; }
 #kob-app .petrol-recipe-amounts > div { min-width:0; }
@@ -1185,6 +1200,9 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app.brew-screen.petrol-compact:not(.inplace-dilution):has(> #petrolBrewPlayback) #brewerSim .simstage { min-height:0; flex:0 0 auto; justify-content:flex-start; }
 #kob-app.brew-screen.petrol-compact:not(.inplace-dilution) #brewerSim :is(#foundationPrompt,#pourAwareness) { display:none !important; }
 #kob-app.brew-screen:not(.inplace-dilution):has(> #petrolBrewPlayback) { background:var(--petrol-preview); }
+html:has(#kob-app.brew-screen),
+body:has(#kob-app.brew-screen),
+#kob-canvas:has(#kob-app.brew-screen) { background:#08292f !important; }
 #kob-app.brew-screen:not(.inplace-dilution):has(> #petrolBrewPlayback) #foundationSummary { border:0; padding:5px 0 !important; }
 #kob-app.brew-screen:not(.inplace-dilution):has(> #petrolBrewPlayback) #foundationEdit { border:0; text-decoration:underline; }
 @media (max-width:600px) {
@@ -1206,6 +1224,10 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app .petrol-dilution-summary[hidden],#kob-app .petrol-live-dilution-journey [hidden],#kob-app .petrol-live-dilution-journey[hidden] { display:none !important; }
 #kob-app #foundationSummary:has(.petrol-dilution-summary:not([hidden])) #foundationSummaryText { display:none !important; }
 #kob-app #foundationSummary .petrol-dilution-summary { flex:1 1 210px; font-size:12px; font-weight:700; }
+#kob-app.brew-screen.petrol-compact:not(.inplace-dilution) #foundationSummaryText { display:none !important; }
+#kob-app.brew-screen.petrol-compact:not(.inplace-dilution) #foundationSummary .petrol-brew-heading { flex:1 1 auto; }
+#kob-app.brew-screen.petrol-compact:not(.inplace-dilution) #foundationSummary #foundationEdit { order:0; }
+#kob-app.brew-screen.petrol-compact:not(.inplace-dilution) #foundationSummary .petrol-dilution-summary { flex:1 0 100%; }
 #kob-app .petrol-live-dilution-journey { flex:0 0 auto; margin:0 0 6px; color:#fffdf7; }
 #kob-app .petrol-live-dilution-journey ol { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; list-style:none; margin:0; padding:0; }
 #kob-app .petrol-live-dilution-journey li { border:1px solid #67878c; border-radius:5px; background:var(--petrol-panel); padding:4px; font-size:11px; text-align:center; }
@@ -1213,28 +1235,64 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app .petrol-live-dilution-journey p { margin:5px 0 0; padding:5px 8px; border-radius:5px; background:var(--petrol-blue); color:var(--petrol-preview); font-size:13px; font-weight:700; }
 #kob-app.brew-screen.inplace-dilution #foundationSummary .petrol-brew-heading { display:block; flex:1 0 100%; margin:0; color:#fffdf7; font:700 23px/1.2 system-ui,sans-serif; }
 #kob-app.brew-screen.inplace-dilution:has(.petrol-live-dilution-journey:not([hidden])) { background:var(--petrol-preview); }
+#kob-app dialog.petrol-equipment-help {
+ box-sizing:border-box; width:min(calc(100% - 24px),440px); max-height:calc(100dvh - 24px); overflow:auto;
+ padding:14px; border:1px solid #52747e; border-radius:10px;
+}
+#kob-app .petrol-equipment-help::backdrop { background:#001519aa; }
+#kob-app .petrol-equipment-help button { min-height:44px; }
 #kob-app .petrol-home-intro-links { display:flex; justify-content:center; flex-wrap:wrap; gap:2px 12px; margin:5px 0; }
 #kob-app .petrol-home-intro-links .station-link { color:var(--petrol-blue); text-decoration:underline; border:0; padding:5px 3px; }
-#kob-app .petrol-why-dialog { background:var(--petrol-preview); color:#fffdf7; border:1px solid #63858a; border-radius:9px; padding:13px; width:min(90vw,430px); }
-#kob-app .petrol-why-dialog [hidden] { display:none !important; }
-#kob-app .petrol-why-dialog h2 { color:#fffdf7; font:700 24px/1.15 system-ui,sans-serif; margin:3px 0 9px; }
-#kob-app .petrol-why-dialog .petrol-why-step { color:var(--petrol-blue); margin:0; font-size:12px; font-weight:700; }
-#kob-app .petrol-why-point,#kob-app .petrol-why-saver { padding:7px 9px; margin:0 0 6px; border-radius:6px; }
-#kob-app .petrol-why-point { background:var(--petrol-panel); }
-#kob-app .petrol-why-point h3 { color:#fffdf7; font-size:15px; margin:0 0 2px; }
-#kob-app .petrol-why-point p { color:#c9e2e5; margin:0; font-size:13px; }
-#kob-app .petrol-why-saver { background:var(--petrol-paper); color:var(--petrol-preview); }
-#kob-app .petrol-why-saver strong { display:block; font-size:22px; }
-#kob-app .petrol-why-saver p { margin:0; }
-#kob-app .petrol-why-actions { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-top:8px; }
-#kob-app .petrol-why-actions button { color:var(--petrol-blue); border-color:#789da3; min-height:40px; padding:5px 8px; }
-#kob-app .petrol-why-actions :is([data-why-next],[data-why-explore]) { color:#fffdf7; border:2px solid #f16b60; }
-#kob-app #foundationPrep.kode-lesson #prepArt { width:100%; max-width:none; margin:0 auto; overflow:hidden; }
-#kob-app #foundationPrep.kode-lesson #prepArt > svg { display:block; width:100%; height:100%; max-width:330px; margin:auto; }
-#kob-app #foundationPrep.kode-lesson :is(#prepCount,#prepTitle) { color:var(--petrol-blue); }
-#kob-app #foundationPrep.kode-lesson #prepTitle { font-size:clamp(21px,5.5vw,30px); line-height:1.15; }
-#kob-app #foundationPrep.kode-lesson .lesson-footer .prep-actions > button { min-height:44px; }
-#kob-app #foundationPrep.kode-lesson #prepNext { background:var(--petrol-panel); color:#fffdf7; border:2px solid #f16b60; }
+#kob-app #petrolKodeOfBrewing {
+ --learn-art-width:min(100%,440px);
+ position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none;
+ margin:0; padding:0 0 var(--learn-footer-height); border:0;
+ overflow:auto; background:var(--petrol-preview); color:#fffdf7;
+}
+#kob-app #petrolKodeOfBrewing::backdrop { background:var(--petrol-preview); }
+#kob-app #petrolKodeOfBrewing [hidden] { display:none !important; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-header {
+ clip-path:none; margin:0 auto; min-height:48px; display:grid; place-items:center;
+ border-bottom:1px solid #52747e;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-header svg { display:block; width:72px; height:auto; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-body { max-width:440px; padding:14px; margin:auto; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-kicker {
+ display:flex; justify-content:space-between; gap:8px; margin:0 0 7px;
+ color:var(--petrol-blue); font-size:13px; font-weight:700;
+}
+#kob-app #petrolKodeOfBrewing h2 { margin:0 0 12px; color:#fffdf7; font:700 clamp(24px,7vw,34px)/1.12 system-ui,sans-serif; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-points { display:grid; gap:7px; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-system { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#kob-app #petrolKodeOfBrewing .petrol-kode-points article {
+ padding:10px; border-radius:7px; background:var(--petrol-panel); color:#fffdf7;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-points h3 { margin:0 0 3px; color:inherit; font-size:16px; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-points article > strong { color:var(--petrol-blue); font-size:13px; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-points p { margin:3px 0 0; font-size:14px; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-photo {
+ aspect-ratio:941 / 437; margin:0 0 10px; overflow:hidden; border-radius:7px; background:#062a30;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-photo img { display:block; width:100%; height:auto; transform:translateY(-52.3%); }
+#kob-app #petrolKodeOfBrewing .petrol-kode-promise { color:var(--petrol-blue); font-size:clamp(22px,6vw,29px); line-height:1.2; font-weight:700; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-example { margin:14px 0; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-example p { margin:6px 0 0; }
+#kob-app #petrolKodeOfBrewing .petrol-kode-strength-rail {
+ position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:4px; margin:10px 0 6px; padding:0; list-style:none;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-strength-rail::before {
+ content:""; position:absolute; top:11px; left:16.67%; right:16.67%; border-top:1px solid #789da3;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-strength-rail li {
+ position:relative; display:grid; justify-items:center; gap:3px; font-size:13px; text-align:center;
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-strength-rail li::before {
+ content:""; width:22px; height:22px; box-sizing:border-box; border:1px solid #765a46; border-radius:50%; background:var(--bean);
+}
+#kob-app #petrolKodeOfBrewing .petrol-kode-saving { font-size:24px; }
+#kob-app #petrolKodeOfBrewing .learn-shared-dots { grid-template-columns:repeat(3,minmax(0,1fr)); }
+
 #kob-app #fb45Introduction:not([hidden]) { background:var(--petrol-preview); color:#fffdf7; border-color:#52767b; }
 #kob-app #fb45Introduction :is(#introSlideTitle,#introSlideWords) { color:#fffdf7; }
 #kob-app #fb45Introduction :is(#introSlideCount,#introSlideLead,#introSlideNote) { color:var(--petrol-blue); }
@@ -1398,21 +1456,27 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
  flex:1 0 auto; display:flex; flex-direction:column; width:100%; max-width:none; margin:0; padding:0; border:0;
 }
 #kob-app #brewWelcome:not([hidden]) .petrol-home-partners {
- display:flex !important; align-items:center; justify-content:center; flex-wrap:wrap; gap:0 12px;
- width:100%; margin:auto 0 0; padding:2px 12px; border-top:1px solid #3b6267;
+ display:block !important;
+ box-sizing:border-box; width:100%; margin:auto 0 0; padding:2px 16px; border-top:1px solid #3b6267;
  background:var(--petrol-preview); color:#c6e4e8;
 }
-#kob-app .petrol-home-partners p { margin:0; color:#c6e4e8; font-size:11px; }
-#kob-app .petrol-home-partners .brandLogos { justify-content:center; flex-wrap:nowrap; gap:10px; }
+#kob-app .petrol-home-partners p {
+ margin:0; color:var(--petrol-blue); font:500 12px/1.2 system-ui,sans-serif;
+ text-align:center; letter-spacing:normal; text-transform:none;
+}
+#kob-app .petrol-home-partners .brandLogos {
+ display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:10px;
+}
+#kob-app .petrol-home-partners .brandLogos a:first-child { justify-self:start; }
+#kob-app .petrol-home-partners .brandLogos a:last-child { justify-self:end; min-width:44px; justify-content:center; }
 #kob-app .petrol-home-partners .brandLogos img { filter:brightness(0) invert(1); }
 #kob-app .petrol-home-partners .brandLogos .kodeLogo { width:82px; }
 #kob-app .petrol-home-partners .brandLogos .bhLogo { width:30px; height:30px; }
 #kob-app:has(#brewWelcome:not([hidden]) .petrol-home-partners .brandLogos) > header .brandLogos { visibility:hidden; }
 #kob-app #petrolMeetEvo[open] { position:fixed; z-index:15; inset:58px 0 auto; margin:0 auto; max-height:calc(100dvh - 66px); overflow:auto; }
-#kob-app #foundationEdit[data-live-recipe-return] { font-size:0 !important; }
-#kob-app #foundationEdit[data-live-recipe-return]::after { content:"Back to illustration"; font-size:12px; }
-#kob-app .petrol-compact-ready { color:var(--petrol-blue); margin:3px 0; font-size:12px; font-weight:700; }
-#kob-app :is(.petrol-compact-ready,[data-quick-rounded])[hidden] { display:none !important; }
+#kob-app.brew-screen.petrol-compact #foundationEdit[data-live-recipe-return] { display:none !important; }
+
+#kob-app [data-quick-rounded][hidden] { display:none !important; }
 #kob-app .station-quick [data-quick-rounded] { font-size:.6em; vertical-align:super; line-height:0; margin-left:2px; }
 #kob-app .station-quick .station-ticket .station-quick-amounts { min-height:44px; align-items:start; }
 
@@ -1725,64 +1789,50 @@ body:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden]), #foundati
 #kob-app:has(> #approvedLearnSlide:not([hidden])) > :not(#approvedLearnSlide, dialog[open]) {
  visibility:hidden;
 }
-#kob-app #approvedLearnSlide .approved-artwork {
- position:relative;
- width:min(100%,56.28dvh);
- margin-inline:auto;
+#kob-app :is(#approvedLearnSlide,#learnEquipmentSlide).learn-shared-navigation > .petrol-live-lesson {
+ box-sizing:border-box; clip-path:none; margin:0 auto; padding:0 16px 12px; color:#fffdf7;
 }
-#kob-app #approvedLearnSlide img { display:block; width:100%; height:auto; }
-#kob-app #approvedLearnSlide > :first-child button {
- position:absolute;
- min-width:0;
- min-height:0;
- margin:0;
- padding:0;
- border:0;
- background:transparent;
- color:transparent;
- cursor:pointer;
+#kob-app .petrol-live-lesson .practice-top {
+ display:grid; grid-template-columns:auto 44px 1fr 44px 44px; align-items:center;
+ min-height:48px; border-bottom:1px solid var(--petrol-blue);
 }
-#kob-app #approvedLearnSlide > :first-child button:focus-visible { outline:2px solid #a7ecff; outline-offset:2px; }
-#kob-app #approvedLearnSlide [data-open-discover] { left:24%; top:78%; width:52%; height:5.5%; }
-#kob-app #approvedLearnSlide [data-next-lesson] { left:72.7%; top:88.5%; width:24%; height:5.1%; border-radius:9px; }
-
-
-#kob-app #approvedLearnSlide [data-approved-back] { left:4%; top:.3%; width:16%; height:5.4%; }
-#kob-app #approvedLearnSlide [data-approved-home] { left:24%; top:.3%; width:14%; height:5.4%; }
-#kob-app #approvedLearnSlide [data-approved-recipes] { left:74%; top:.3%; width:13%; height:5.4%; }
-#kob-app #approvedLearnSlide [data-approved-settings] { left:87%; top:.3%; width:10%; height:5.4%; }
-#kob-app #approvedLearnSlide [data-approved-previous] { left:46%; top:88.5%; width:25%; height:5.1%; cursor:default; }
-#kob-app #approvedLearnSlide > :first-child button:hover,
-#kob-app #approvedLearnSlide > :first-child button:disabled { color:transparent !important; background:transparent !important; border-color:transparent !important; box-shadow:none !important; }
+#kob-app .petrol-live-lesson .practice-top button {
+ min-width:0; min-height:44px; padding:0 3px; border:0; background:transparent; color:var(--petrol-blue);
+}
+#kob-app .petrol-live-lesson .practice-top svg { display:block; width:20px; height:auto; margin:auto; }
+#kob-app .petrol-live-lesson .practice-top .petrol-lesson-wordmark svg { width:min(100%,64px); }
+#kob-app .petrol-live-lesson .practice-kicker {
+ display:flex; justify-content:space-between; margin:7px 0 10px; color:var(--petrol-blue); font-size:13px;
+}
+#kob-app .petrol-live-lesson h2 { margin:0 0 5px; font:750 clamp(25px,7.4vw,34px)/1.12 system-ui,sans-serif; }
+#kob-app .petrol-live-lesson button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
+#kob-app .petrol-live-lesson .practice-subtitle { color:var(--petrol-blue); margin:0 0 10px; font-weight:700; }
+#kob-app .petrol-live-lesson .petrol-kode-photo {
+ aspect-ratio:941 / 437; margin:10px 0 6px; overflow:hidden; border-radius:7px; background:#062a30;
+}
+#kob-app .petrol-live-lesson .petrol-kode-photo img { display:block; width:100%; height:auto; transform:translateY(-52.3%); }
+#kob-app .petrol-live-lesson .petrol-meet-points { margin:0; padding-inline-start:18px; font-size:14px; }
+#kob-app .petrol-live-lesson .petrol-meet-points li + li { margin-top:5px; }
+#kob-app .petrol-live-lesson .petrol-meet-points li::marker { color:var(--petrol-blue); }
+#kob-app .petrol-live-lesson :is([data-open-discover],[data-action="why"]) {
+ min-height:44px; padding:3px 0; border:0; background:transparent; color:var(--petrol-blue); text-decoration:underline;
+}
+#kob-app .petrol-equipment-options fieldset { border:0; padding:0; margin:13px 0 0; min-width:0; }
+#kob-app .petrol-equipment-options legend { padding:0; margin-bottom:6px; font-weight:700; }
+#kob-app .petrol-equipment-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+#kob-app .petrol-equipment-pair button {
+ display:grid; justify-items:center; align-content:center; gap:4px; min-height:64px;
+ padding:6px; border:1px solid var(--petrol-blue); border-radius:8px; background:var(--petrol-panel); color:var(--petrol-blue);
+}
+#kob-app .petrol-equipment-pair button[aria-pressed="true"] { border-color:#f16b60; box-shadow:inset 0 0 0 1px #f16b60; color:#fffdf7; }
+#kob-app .petrol-equipment-pair button svg { color:var(--petrol-blue); }
+#kob-app .petrol-equipment-options p { margin:5px 0 0; font-size:13px; }
+#kob-app .petrol-equipment-options .petrol-scale-summary { color:var(--petrol-blue); font-weight:700; }
 body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility:visible; }
 
 #kob-app #learnEquipmentSlide[hidden] { display:none !important; }
 #kob-app #learnEquipmentSlide:not([hidden]) { position:fixed; inset:0; z-index:10000; overflow:auto; background:#00292d; }
 #kob-app:has(> #learnEquipmentSlide:not([hidden])) > :not(#learnEquipmentSlide,dialog[open]) { visibility:hidden; }
-#kob-app #learnEquipmentSlide .equipment-artwork { position:relative; width:min(100%,56.28dvh); margin-inline:auto; }
-#kob-app #learnEquipmentSlide img { display:block; width:100%; height:auto; }
-#kob-app #learnEquipmentSlide > :first-child button {
- position:absolute; min-width:0; min-height:0; margin:0; padding:0;
- color:transparent !important; background:transparent !important;
- border:0; box-shadow:none; cursor:pointer;
-}
-#kob-app #learnEquipmentSlide > :first-child button:focus-visible { outline:2px solid #aaeaff; outline-offset:2px; }
-#kob-app #learnEquipmentSlide [data-action="back"] { inset:.3% auto auto 4%; width:16%; height:5.5%; }
-#kob-app #learnEquipmentSlide [data-action="home"] { inset:.3% auto auto 24%; width:14%; height:5.5%; }
-#kob-app #learnEquipmentSlide [data-action="recipes"] { inset:.3% auto auto 75%; width:12%; height:5.5%; }
-#kob-app #learnEquipmentSlide [data-action="settings"] { inset:.3% auto auto 87%; width:11%; height:5.5%; }
-#kob-app #learnEquipmentSlide [data-choice] { width:41.75%; height:10.8%; border-radius:8% / 17%; }
-#kob-app #learnEquipmentSlide [data-choice="kettle"] { top:38.4%; }
-#kob-app #learnEquipmentSlide [data-choice="scale"] { top:61.8%; height:10.5%; }
-#kob-app #learnEquipmentSlide [data-original] { left:6.8%; }
-#kob-app #learnEquipmentSlide [data-choice]:not([data-original]) { left:51.8%; }
-#kob-app #learnEquipmentSlide [data-original][aria-pressed="false"] { border:clamp(2px,.65dvh,7px) solid #a9d9de; }
-#kob-app #learnEquipmentSlide [data-choice]:not([data-original])[aria-pressed="true"] { border:clamp(2px,.5dvh,6px) solid #ff252e; }
-#kob-app #learnEquipmentSlide [data-action="why"] { inset:80.8% auto auto 5%; width:40%; height:4.2%; }
-#kob-app #learnEquipmentSlide [data-action="previous"] { inset:89.2% auto auto 45.6%; width:25.5%; height:4.8%; }
-#kob-app #learnEquipmentSlide [data-action="next"] { inset:89% auto auto 72.7%; width:24%; height:5.2%; }
-
-
 #kob-app #learnPracticeSlide[hidden] { display:none !important; }
 #kob-app #learnPracticeSlide:not([hidden]) { position:fixed; inset:0; z-index:10000; overflow:auto; background:#00292d; }
 #kob-app:has(> #learnPracticeSlide:not([hidden])) > :not(#learnPracticeSlide,dialog[open]) { visibility:hidden; }
@@ -1793,7 +1843,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  color:transparent !important; background:transparent !important;
  border:0; box-shadow:none; cursor:pointer;
 }
-#kob-app #learnPracticeSlide > :first-child button:focus-visible { outline:2px solid #aaeaff; outline-offset:2px; }
+#kob-app #learnPracticeSlide > :first-child button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
 #kob-app #learnPracticeSlide [data-action="back"] { inset:.3% auto auto 4%; width:16%; height:5.5%; }
 #kob-app #learnPracticeSlide [data-action="home"] { inset:.3% auto auto 24%; width:14%; height:5.5%; }
 #kob-app #learnPracticeSlide [data-action="recipes"] { inset:.3% auto auto 75%; width:12%; height:5.5%; }
@@ -1810,7 +1860,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  color:transparent !important; background:transparent !important;
  border:0; box-shadow:none; cursor:pointer;
 }
-#kob-app #learnPourSlide > :first-child button:focus-visible { outline:2px solid #aaeaff; outline-offset:2px; }
+#kob-app #learnPourSlide > :first-child button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
 #kob-app #learnPourSlide [data-action="back"] { inset:.3% auto auto 4%; width:16%; height:5.5%; }
 #kob-app #learnPourSlide [data-action="home"] { inset:.3% auto auto 24%; width:14%; height:5.5%; }
 #kob-app #learnPourSlide [data-action="recipes"] { inset:.3% auto auto 75%; width:12%; height:5.5%; }
@@ -1831,7 +1881,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  color:transparent !important; background:transparent !important;
  border:0; box-shadow:none; cursor:pointer;
 }
-#kob-app #learnClassicSlide > :first-child button:focus-visible { outline:2px solid #aaeaff; outline-offset:2px; }
+#kob-app #learnClassicSlide > :first-child button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
 #kob-app #learnClassicSlide [data-action="back"] { inset:.3% auto auto 4%; width:16%; height:5.5%; }
 #kob-app #learnClassicSlide [data-action="home"] { inset:.3% auto auto 24%; width:14%; height:5.5%; }
 #kob-app #learnClassicSlide [data-action="recipes"] { inset:.3% auto auto 75%; width:12%; height:5.5%; }
@@ -1849,7 +1899,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 #kob-app .late-lesson-artwork { position:relative; width:min(100%,53.5dvh); margin-inline:auto; }
 #kob-app .late-lesson-artwork img { display:block; width:100%; height:auto; }
 #kob-app .late-lesson-artwork button { position:absolute; min-width:0; min-height:0; padding:0; margin:0; color:transparent !important; background:transparent !important; border:0; box-shadow:none; cursor:pointer; }
-#kob-app .late-lesson-artwork button:focus-visible { outline:2px solid #aaeaff; outline-offset:2px; }
+#kob-app .late-lesson-artwork button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
 #kob-app .late-lesson-artwork [data-action="back"] { inset:0 auto auto 2%; width:21%; height:7%; }
 #kob-app .late-lesson-artwork [data-action="home"] { inset:0 auto auto 25%; width:17%; height:7%; }
 #kob-app .late-lesson-artwork [data-action="recipes"] { inset:0 auto auto 70%; width:15%; height:7%; }
@@ -1881,11 +1931,10 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  color:#fff !important; font-size:clamp(10px,1.7dvh,16px); line-height:1.1; font-weight:700;
 }
 #kob-app :is(.learn-eight-count,.learn-eight-dots) { position:absolute; pointer-events:none; background:#00292d; }
-#kob-app .learn-eight-count { right:4%; width:15%; text-align:right; color:#bbeaf0; font:500 clamp(10px,1.9dvh,18px)/1.05 system-ui; }
+#kob-app .learn-eight-count { right:4%; width:15%; text-align:right; color:var(--petrol-blue); font:500 clamp(10px,1.9dvh,18px)/1.05 system-ui; }
 #kob-app .learn-eight-dots { display:flex; justify-content:space-between; align-items:center; height:2.5%; padding-inline:1%; }
-#kob-app .learn-eight-dots i { width:6%; aspect-ratio:1; border:1px solid #bdeaf0; border-radius:50%; box-sizing:border-box; }
-#kob-app .learn-eight-dots i.current { background:#a7ecf7; }
-#kob-app #approvedLearnSlide .learn-eight-count { top:7.3% !important; }
+#kob-app .learn-eight-dots i { width:6%; aspect-ratio:1; border:1px solid var(--petrol-blue); border-radius:50%; box-sizing:border-box; }
+#kob-app .learn-eight-dots i.current { background:var(--petrol-blue); }
 
 #kob-app .learn-shared-navigation {
  --learn-art-width:min(100%,56.28dvh);
@@ -1898,7 +1947,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  clip-path:inset(0 0 13% 0);
  margin-bottom:calc(-13 * min(1vw, .5628dvh) * 1.77);
 }
-#kob-app .learn-shared-navigation > :first-child :is([data-action="previous"],[data-action="next"],[data-approved-previous],[data-next-lesson]) {
+#kob-app .learn-shared-navigation > :first-child :is([data-action="previous"],[data-action="next"]) {
  display:none !important;
 }
 #kob-app .learn-shared-footer {
@@ -1922,7 +1971,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  margin:0;
  min-width:0;
  min-height:44px;
- border:1px solid #a7dce2;
+ border:1px solid var(--petrol-blue);
  border-radius:9px;
  color:#fff;
  background:#00292d;
@@ -1931,13 +1980,13 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  font:600 clamp(10px,2.8vw,14px)/1.12 system-ui,sans-serif;
 }
 #kob-app .learn-shared-navigation .learn-shared-footer .learn-shared-forward { border:2px solid #ff3947; }
-#kob-app .learn-shared-footer button:focus-visible { outline:2px solid #abedf5; outline-offset:1px; }
+#kob-app .learn-shared-footer button:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:1px; }
 #kob-app .learn-shared-dots { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); }
 #kob-app .learn-shared-navigation .learn-shared-footer .learn-shared-dots button { display:grid; place-items:center; background:transparent; border:0; }
 #kob-app .learn-shared-dots button::before {
- content:""; display:block; width:8px; height:8px; border:1px solid #bdeaf0; border-radius:50%;
+ content:""; display:block; width:8px; height:8px; border:1px solid var(--petrol-blue); border-radius:50%;
 }
-#kob-app .learn-shared-dots button[aria-current="step"]::before { background:#a7ecf7; }
+#kob-app .learn-shared-dots button[aria-current="step"]::before { background:var(--petrol-blue); }
 
 #kob-app #learnSeatSlide .late-lesson-artwork { container-type:inline-size; }
 #kob-app #learnSeatSlide .seat-brewer-copy > * { position:absolute; margin:0; box-sizing:border-box; pointer-events:none; }
@@ -1947,7 +1996,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 #kob-app #learnSeatSlide .seat-brewer-checklist { inset:30.4% 3% auto 54%; min-height:33%; padding:1% 1% 1% 0; list-style:none; background:#00282c; color:#fff8ee; font-size:4cqw; line-height:1.22; }
 #kob-app #learnSeatSlide .seat-brewer-checklist li { position:relative; padding-left:9cqw; margin:0 0 3.5cqw; }
 #kob-app #learnSeatSlide .seat-brewer-checklist li::before { content:"✓"; position:absolute; left:.6cqw; top:0; width:5.4cqw; line-height:5.25cqw; text-align:center; border:1px solid currentColor; border-radius:50%; }
-#kob-app #learnSeatSlide .seat-brewer-ready { inset:74.4% 6% auto 21.2%; height:10%; padding:.2% 1%; background:#bff0ef; color:#071e21; font-size:4cqw; line-height:1.2; }
+#kob-app #learnSeatSlide .seat-brewer-ready { inset:74.4% 6% auto 21.2%; height:10%; padding:.2% 1%; background:var(--petrol-blue); color:#071e21; font-size:4cqw; line-height:1.2; }
 #kob-app #learnSeatSlide .seat-brewer-ready strong { display:block; font-size:5cqw; margin-bottom:1cqw; }
 
 #kob-app #learnClassicSlide.learn-shared-navigation > .classic-artwork { clip-path:none; margin-bottom:0; width:min(100%,calc((100dvh - var(--learn-footer-height)) * .452)) !important; }
@@ -1986,20 +2035,20 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 }
 #kob-app #learnPracticeSlide .practice-top {
  display:grid; grid-template-columns:1fr .6fr 1.6fr .55fr .55fr; align-items:center;
- height:48px; text-align:center; border-bottom:1px solid #a7dce2;
- color:#b6e8ed;
+ height:48px; text-align:center; border-bottom:1px solid var(--petrol-blue);
+ color:var(--petrol-blue);
 }
 #kob-app #learnPracticeSlide .practice-top strong { font-size:26px; color:#fffdf7; }
 #kob-app #learnPracticeSlide .practice-top strong span { color:#ff3947; }
 #kob-app #learnPracticeSlide .practice-top > span:not(:first-child) { font-size:21px; }
-#kob-app #learnPracticeSlide .practice-kicker { display:flex; justify-content:space-between; margin:8px 0 13px; color:#b6e8ed; font-size:13px; }
+#kob-app #learnPracticeSlide .practice-kicker { display:flex; justify-content:space-between; margin:8px 0 13px; color:var(--petrol-blue); font-size:13px; }
 #kob-app #learnPracticeSlide .practice-copy h2 { color:#fffdf7; margin:0 0 4px; font:750 clamp(24px,7.4vw,34px)/1.08 system-ui,sans-serif; }
 #kob-app #learnPracticeSlide .practice-copy p { margin:0 0 6px; color:inherit; font-size:15px; }
-#kob-app #learnPracticeSlide .practice-copy .practice-subtitle { color:#a7e4ed; font-size:19px; font-weight:700; }
+#kob-app #learnPracticeSlide .practice-copy .practice-subtitle { color:var(--petrol-blue); font-size:19px; font-weight:700; }
 #kob-app #learnPracticeSlide .practice-copy img { display:block; width:100%; height:clamp(115px,29dvh,245px); object-fit:contain; margin:2px 0 8px; }
 #kob-app #learnPracticeSlide .practice-copy ul { display:grid; gap:9px; padding:0; margin:0; list-style:none; }
 #kob-app #learnPracticeSlide .practice-copy li { position:relative; padding-left:34px; }
-#kob-app #learnPracticeSlide .practice-copy li::before { content:"✓"; position:absolute; left:0; top:2px; width:23px; line-height:23px; text-align:center; border:1px solid #a7dce2; border-radius:50%; color:#a7e4ed; }
+#kob-app #learnPracticeSlide .practice-copy li::before { content:"✓"; position:absolute; left:0; top:2px; width:23px; line-height:23px; text-align:center; border:1px solid var(--petrol-blue); border-radius:50%; color:var(--petrol-blue); }
 #kob-app #learnPracticeSlide .practice-copy li :is(strong,span) { display:block; }
 #kob-app #learnPracticeSlide .practice-copy li strong { font-size:16px; }
 #kob-app #learnPracticeSlide .practice-artwork [data-action] { height:48px; }
@@ -2016,21 +2065,21 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 }
 #kob-app .matching-lesson .practice-top {
  display:grid; grid-template-columns:1fr .6fr 1.6fr .55fr .55fr; align-items:center;
- height:48px; text-align:center; border-bottom:1px solid #a7dce2; color:#b6e8ed;
+ height:48px; text-align:center; border-bottom:1px solid var(--petrol-blue); color:var(--petrol-blue);
 }
 #kob-app .matching-lesson .practice-top strong { font-size:26px; color:#fffdf7; }
 #kob-app .matching-lesson .practice-top strong span { color:#ff3947; }
 #kob-app .matching-lesson .practice-top button[data-action],
 #kob-app #learnClassicSlide .matching-lesson button[data-action="watch"] {
  position:static; width:auto; height:auto; min-height:44px; padding:0 2px;
- color:#b6e8ed !important; background:transparent !important; border:0;
+ color:var(--petrol-blue) !important; background:transparent !important; border:0;
 }
 #kob-app .matching-lesson .practice-top svg { display:block; margin:auto; }
-#kob-app .matching-lesson .practice-kicker { display:flex; justify-content:space-between; margin:8px 0 13px; color:#b6e8ed; font-size:13px; }
+#kob-app .matching-lesson .practice-kicker { display:flex; justify-content:space-between; margin:8px 0 13px; color:var(--petrol-blue); font-size:13px; }
 #kob-app .matching-lesson .learn-eight-count { display:none !important; }
 #kob-app .matching-lesson h2 { color:#fffdf7; margin:0 0 4px; font:750 clamp(24px,7.4vw,34px)/1.08 system-ui,sans-serif; }
 #kob-app .matching-lesson p { margin:0 0 8px; color:inherit; }
-#kob-app .matching-lesson .practice-subtitle { color:#a7e4ed; font-size:19px; font-weight:700; }
+#kob-app .matching-lesson .practice-subtitle { color:var(--petrol-blue); font-size:19px; font-weight:700; }
 #kob-app .matching-lesson :is(ol,ul) { margin:8px 0; padding-inline-start:22px; }
 #kob-app .matching-lesson li + li { margin-top:6px; }
 #kob-app .matching-lesson img { width:100%; height:auto; display:block; border-radius:8px; }
@@ -2046,14 +2095,14 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 #kob-app .matching-ground-steps { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 #kob-app .matching-ground-steps li + li { margin-top:0; }
 #kob-app .matching-setup { display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:center; margin:10px 0; }
-#kob-app .matching-lesson .matching-callout { border:1px solid #a7dce2; border-radius:9px; padding:10px; margin-top:12px; }
+#kob-app .matching-lesson .matching-callout { border:1px solid var(--petrol-blue); border-radius:9px; padding:10px; margin-top:12px; }
 
 #kob-app :is(#learnClassicSlide,#learnGrindSlide,#learnGroundsSlide,#learnSeatSlide).learn-shared-navigation > .matching-lesson {
  width:var(--learn-art-width) !important; clip-path:none; margin-bottom:0;
 }
 #kob-app :is(#learnClassicSlide,#learnGrindSlide,#learnGroundsSlide,#learnSeatSlide) .matching-lesson .practice-top button[data-action] {
  position:static; inset:auto; width:100%; height:auto; min-height:44px; border:0;
- color:#b6e8ed !important; background:transparent !important;
+ color:var(--petrol-blue) !important; background:transparent !important;
 }
 #kob-app #learnClassicSlide .matching-lesson .practice-copy button[data-action="watch"] {
  position:static; inset:auto; width:100%; height:auto; min-height:44px;
@@ -2067,17 +2116,17 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 #kob-app .matching-lesson .practice-copy { font-size:15px; line-height:1.35; }
 #kob-app .matching-lesson .matching-checklist { list-style:none; padding-inline-start:0; }
 #kob-app .matching-checklist li { position:relative; padding-inline-start:24px; }
-#kob-app .matching-checklist li::before { content:"✓"; position:absolute; inset-inline-start:0; color:#a7e4ed; }
+#kob-app .matching-checklist li::before { content:"✓"; position:absolute; inset-inline-start:0; color:var(--petrol-blue); }
 #kob-app #learnPourSlide .matching-lesson .practice-top button[data-action],
 #kob-app #learnPourSlide .matching-lesson .practice-copy button[data-action="practice"] {
- position:static; inset:auto; width:100%; height:auto; min-height:44px; border:0; color:#b6e8ed !important;
+ position:static; inset:auto; width:100%; height:auto; min-height:44px; border:0; color:var(--petrol-blue) !important;
 }
 #kob-app #learnPourSlide .matching-lesson .practice-copy button[data-action="practice"] {
  border:2px solid #ff3947; border-radius:9px; color:#fffdf7 !important; font-weight:700;
 }
 #kob-app #learnPourSlide .matching-lesson .matching-setup img { max-height:28dvh; object-fit:contain; }
 #kob-app #learnGrindSlide .matching-recipe { padding:0; overflow:hidden; margin:14px 0; }
-#kob-app #learnGrindSlide .matching-recipe header { display:block; position:static; padding:10px 14px; background:#b6e8ed; color:#08292d; border:0; }
+#kob-app #learnGrindSlide .matching-recipe header { display:block; position:static; padding:10px 14px; background:var(--petrol-blue); color:#08292d; border:0; }
 #kob-app #learnGrindSlide .matching-recipe header span { font-size:11px; font-weight:750; letter-spacing:.12em; }
 #kob-app #learnGrindSlide .matching-recipe h3 { font-size:23px; }
 #kob-app #learnGrindSlide .matching-recipe h3 small { font-size:13px; font-weight:650; margin-inline-start:8px; }
@@ -2109,7 +2158,7 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
  margin:6px 12px 0 !important;
  padding:6px 12px;
  background:transparent !important;
- color:#b6e8ed !important;
+ color:var(--petrol-blue) !important;
  border:1px solid #789da3 !important;
  border-radius:9px;
 }
@@ -2119,28 +2168,140 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 
 #kob-app .station-quick [data-dilution-intro][hidden] { display:none !important; }
 #kob-app .station-quick [data-dilution-intro]:not([hidden]) {
- display:block; min-height:44px; padding:4px 0; margin:0;
+ display:block; min-height:44px; padding:4px 0; margin:0; font-size:13px;
  background:transparent; border:0; color:var(--petrol-blue); text-decoration:underline;
+}
+#kob-app .station-quick .petrol-first-dilution:not([hidden]) {
+ margin:5px 0; color:var(--petrol-blue); font-size:13px; line-height:1.35;
 }
 #kob-app .station-quick.petrol-dilution-route :is([data-finished-picker],.petrol-choice-label) { margin-block:6px; }
 #kob-app .station-quick.petrol-dilution-route .station-quick-journey li {
  font-size:clamp(9px,2.6vw,11px); line-height:1.15; overflow-wrap:normal; white-space:normal;
 }
 #kob-app dialog.petrol-dilution-overview {
- position:fixed; inset:auto 0 0; margin:0 auto; box-sizing:border-box;
- width:min(100%,480px); max-width:100%; max-height:80dvh; overflow:auto;
+ position:fixed; inset:0; margin:auto; box-sizing:border-box;
+ width:min(calc(100% - 24px),480px); max-width:100%; max-height:calc(100dvh - 32px); overflow:auto;
  background:var(--petrol-preview); color:#fffdf7; border:1px solid #789da3;
- border-radius:16px 16px 0 0; padding:18px 20px max(16px,env(safe-area-inset-bottom));
+ border-radius:14px; padding:10px 12px max(12px,env(safe-area-inset-bottom));
 }
-#kob-app .petrol-dilution-overview h2 { margin:6px 0 12px; }
+#kob-app #petrolBrewRoutesOverview h2 { margin:6px 0 12px; color:#fffdf7; }
 #kob-app .petrol-dilution-overview p { margin:0 0 12px; line-height:1.45; }
-#kob-app .petrol-dilution-overview form { display:flex; justify-content:flex-end; margin-top:14px; }
-#kob-app .petrol-dilution-overview form button { min-height:44px; padding-inline:20px; border:2px solid #f16b60 !important; border-radius:8px; }
+#kob-app .petrol-dilution-overview > p {color:#fffdf7}
+#kob-app .petrol-dilution-overview .petrol-overview-routes {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;
+}
+#kob-app .petrol-dilution-overview .petrol-overview-routes article {
+ min-width:0; display:grid; grid-template-rows:auto 1fr auto;
+ padding:6px; border-radius:8px; background:var(--petrol-paper); color:var(--petrol-preview);
+}
+#kob-app #petrolBrewRoutesOverview .petrol-overview-route-label {
+ display:grid; align-content:center; min-height:44px; box-sizing:border-box; margin:0; padding:4px 6px;
+ border-radius:5px; font-size:13px; line-height:1.2; font-weight:700;
+ background:var(--petrol-preview); color:#fffdf7;
+}
+#kob-app .petrol-overview-route-label small { font:500 11px/1.3 system-ui,sans-serif; letter-spacing:normal; text-transform:none; }
+#kob-app #petrolBrewRoutesOverview [data-overview-dilution] .petrol-overview-route-label {
+ background:var(--petrol-blue); color:var(--petrol-preview);
+}
+#kob-app .petrol-overview-track {
+ position:relative; display:grid; grid-template-rows:auto minmax(46px,1fr) auto;
+ gap:6px; margin:0; padding:9px 0 7px; list-style:none;
+}
+#kob-app .petrol-overview-track::before {
+ content:""; position:absolute; top:16px; bottom:14px; left:6px; border-left:1px solid #618590;
+}
+#kob-app .petrol-overview-track li { position:relative; font-size:12px; line-height:1.35; }
+#kob-app .petrol-overview-station { display:grid; grid-template-columns:13px minmax(0,1fr); gap:5px; align-items:start; }
+#kob-app .petrol-overview-station:last-child { grid-row:3; }
+#kob-app .petrol-overview-station::before {
+ content:""; box-sizing:border-box; width:13px; height:13px; margin-top:2px;
+ border:1px solid #644b3c; border-radius:50%; background:var(--bean);
+}
+#kob-app .petrol-overview-track dl { margin:4px 0 0; }
+#kob-app .petrol-overview-track dl div { display:flex; flex-wrap:wrap; justify-content:space-between; column-gap:4px; }
+#kob-app .petrol-overview-track dd { margin:0; font-weight:700; white-space:nowrap; }
+#kob-app .petrol-overview-add {
+ display:grid; align-content:center; margin-left:18px; padding:3px 5px; border-radius:5px;
+ background:var(--petrol-blue); color:var(--petrol-preview);
+}
+#kob-app .petrol-overview-add::before { content:""; position:absolute; top:50%; right:100%; width:12px; border-top:1px solid #618590; }
+#kob-app .petrol-overview-add small { font:500 11px/1.3 system-ui,sans-serif; letter-spacing:normal; text-transform:none; }
+#kob-app .petrol-dilution-overview .petrol-overview-yield { margin:0; padding:5px 2px 0; border-top:1px dotted #a3967d; font-size:12px; }
+#kob-app .petrol-overview-yield strong { display:block; font-size:20px; }
+#kob-app .petrol-dilution-overview details {margin:12px 0 0; padding:0; border-block:1px solid #456671}
+#kob-app .petrol-dilution-overview summary {min-height:44px; padding:10px 0; color:var(--petrol-blue); font-weight:700}
+#kob-app .petrol-dilution-overview details p {font-size:14px}
+#kob-app .petrol-dilution-overview details a {color:var(--petrol-blue)}
+#kob-app .petrol-dilution-overview form { margin:0; }
+#kob-app #petrolBrewRoutesOverview .petrol-overview-back {
+ min-height:44px; padding:0 6px; border:0; font-weight:600;
+ background:transparent; color:var(--petrol-blue);
+}
+#kob-app #petrolBrewRoutesOverview .petrol-overview-back:focus-visible { outline:2px solid var(--petrol-blue); outline-offset:2px; }
 #kob-app .petrol-dilution-overview::backdrop { background:#001519aa; }
+#kob-app .petrol-learning-handoff[hidden],
+#kob-app #petrolLearnWithEvo [hidden] { display:none !important; }
+#kob-app .petrol-learning-handoff { margin:8px 0; padding:8px; border-radius:7px; background:var(--petrol-panel); }
+#kob-app #petrolLearnWithEvo {
+ position:fixed; inset:0; margin:0; width:100%; height:100%; max-width:none; max-height:none;
+ box-sizing:border-box; overflow:auto; padding:0; border:0; border-radius:0;
+ background:var(--petrol-preview); color:#fffdf7;
+}
+#kob-app #petrolLearnWithEvo::backdrop { background:var(--petrol-preview); }
+#kob-app #petrolLearnWithEvo .petrol-learn-header {
+ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; min-height:48px;
+ padding:0 14px; border-bottom:1px solid #52747e;
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-header svg { display:block; width:72px; height:auto; }
+#kob-app #petrolLearnWithEvo .petrol-learn-header button { padding:0; border:0; background:transparent; color:var(--petrol-blue); }
+#kob-app #petrolLearnWithEvo .petrol-learn-body { max-width:440px; margin:auto; padding:18px 14px; }
+#kob-app #petrolLearnWithEvo h2 { margin:4px 0 8px; color:#fffdf7; }
+#kob-app #petrolLearnWithEvo [data-strength-range] h3 { margin:4px 0 8px; font-size:clamp(25px,7vw,32px); }
+#kob-app #petrolLearnWithEvo:has([data-strength-range]:not([hidden])) h2 { color:var(--petrol-blue); font-size:13px; }
+#kob-app #petrolLearnWithEvo p { margin:6px 0 10px; }
+#kob-app #petrolLearnWithEvo button,#kob-app .petrol-learning-handoff button {
+ min-height:44px; background:var(--petrol-panel); color:#fffdf7; border:1px solid #789da3;
+ border-radius:7px; padding:6px 9px;
+}
+#kob-app #petrolLearnWithEvo button[aria-pressed="true"] { border:2px solid #f16b60; }
+#kob-app #petrolLearnWithEvo .petrol-learn-actions { display:flex; flex-wrap:wrap; gap:6px; }
+#kob-app #petrolLearnWithEvo .petrol-learn-target { padding:8px; border-radius:7px; background:var(--petrol-paper); color:var(--petrol-preview); }
+#kob-app #petrolLearnWithEvo .petrol-learn-rail {
+ position:relative; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px;
+ margin:10px 0; padding:0; list-style:none;
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-rail::before {
+ content:""; position:absolute; top:13px; left:10%; right:10%; border-top:1px solid #789da3;
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-rail li {
+ position:relative; display:grid; justify-items:center; align-content:start;
+ gap:5px; font-size:12px; font-weight:700;
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-rail li::before {
+ content:""; box-sizing:border-box; width:26px; height:26px; border:1px solid #765a46;
+ border-radius:50%; background:var(--bean);
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-rail [data-classic-reference]::before {
+ outline:1px solid var(--petrol-preview); outline-offset:2px;
+}
+#kob-app #petrolLearnWithEvo .petrol-learn-rail small {
+ color:inherit; font:600 12px/1.3 system-ui,sans-serif; letter-spacing:normal; text-transform:none;
+}
+#kob-app #petrolLearnWithEvo .petrol-reference-ticket { margin:0 0 10px; }
+#kob-app #petrolLearnWithEvo .petrol-range-constant {
+ margin:0; padding:6px 0 0; border-top:1px dotted #a99f88; text-align:center; font-size:13px;
+}
+#kob-app #petrolLearnWithEvo .petrol-endpoint-brews {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;
+}
+#kob-app #petrolLearnWithEvo [data-brew-endpoint] { width:100%; border:2px solid #f16b60; font-weight:700; }
+#kob-app #petrolLearnWithEvo .petrol-endpoint-brews p { font-size:13px; }
+#kob-app #petrolLearnWithEvo [data-strength-range] .petrol-learn-actions { margin-top:9px; }
+#kob-app #petrolLearnWithEvo [data-learn-dilution] { background:var(--petrol-blue); color:var(--petrol-preview); }
 
-#kob-app .station-quick .petrol-route-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; column-gap:8px; }
+#kob-app .station-quick .petrol-station-intro { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; column-gap:8px; }
+#kob-app .station-quick .petrol-station-intro p { flex-basis:100%; }
 #kob-app .station-quick.petrol-dilution-route .petrol-route-heading > h3 { margin:0; }
-#kob-app .station-quick .petrol-route-heading [data-dilution-intro]:not([hidden]) { font-size:13px; padding-inline:3px; }
 #kob-app .station-quick.petrol-dilution-route :is([data-finished-picker],.station-quick-heading,.petrol-water-choice) { margin-block:3px 5px; padding-block:0; }
 #kob-app .station-quick.petrol-dilution-route :is([data-finished-picker],.station-quick-heading,.petrol-water-choice) > h3 { margin:0 0 3px; }
 #kob-app .station-quick.petrol-dilution-route .station-rail { margin-block:0; padding-block:0; }
@@ -2171,6 +2332,47 @@ body:has(#kob-app > #approvedLearnSlide:not([hidden])) dialog[open] { visibility
 #kob-app .petrol-current-prep-help ol { margin:0 0 14px; padding-inline-start:22px; }
 #kob-app .petrol-current-prep-help li + li { margin-top:9px; }
 #kob-app .petrol-current-prep-help form button { min-height:44px; }
+
+#kob-app > #petrolAppHeader .petrol-home-lockup {display:none}
+#kob-app:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden])) > #petrolAppHeader .petrol-header-mark {display:none}
+#kob-app:has(#brewWelcome:not([hidden]) .petrol-start-panel:not([hidden])) > #petrolAppHeader .petrol-home-lockup {
+ display:grid; justify-items:center; gap:2px; width:88px; margin-inline:-9px;
+ color:#fffdf7; font:600 8px/1.1 system-ui,sans-serif; white-space:nowrap;
+}
+#kob-app > #petrolAppHeader .petrol-home-lockup img {display:block; width:78px; height:auto; filter:brightness(0) invert(1)}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) {
+ display:grid !important; grid-template-columns:minmax(48px,1fr) 44px minmax(0,1fr) 70px minmax(0,1fr) 44px minmax(48px,1fr) !important;
+ align-items:center; gap:0 !important; min-height:48px;
+ padding:2px 12px !important; background:var(--petrol-preview) !important;
+ border-bottom:1px solid #52747e;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header .banner-app-title {
+ display:block !important; grid-area:1 / 4 !important; width:100%; min-width:0; margin:0 !important;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header .petrol-header-mark {
+ width:100%; min-height:44px; min-width:0; padding:2px; color:#fffdf7 !important;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header .petrol-header-mark svg {width:100%; height:auto}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) :is(.petrol-quick-home,#myRecipesButton,#userSettingsButton,.petrol-journey-back:not([hidden])) {
+ display:inline-grid !important; place-items:center; grid-row:1 !important;
+ position:static !important; width:44px !important; min-width:0 !important; min-height:44px;
+ margin:0 !important; padding:0 !important; border:0 !important;
+ background:transparent !important; color:var(--petrol-blue) !important;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header :is(.petrol-quick-home,#myRecipesButton,#userSettingsButton) > svg {
+ display:block !important; width:22px; height:22px; color:var(--petrol-blue);
+}
+#kob-app > #petrolAppHeader.petrol-shared-header :is(.petrol-quick-home span,.petrol-recipes-label,.petrol-settings-label) {display:none !important}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) .petrol-quick-home {grid-column:1 !important; justify-self:start}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]):has(.petrol-journey-back:not([hidden])) .petrol-quick-home {
+ grid-column:2 !important; justify-self:center;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) .petrol-journey-back:not([hidden]) {
+ grid-column:1 !important; justify-self:start; width:auto !important; white-space:nowrap; font-weight:600;
+}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) #myRecipesButton {grid-column:6 !important; justify-self:center}
+#kob-app > #petrolAppHeader.petrol-shared-header:not([hidden]) #userSettingsButton {grid-column:7 !important; justify-self:end}
+#kob-app > #petrolAppHeader.petrol-shared-header :is(.brandLogos,.switch,#methodAbout) {display:none !important}
 </style></head><body><div id="kob-canvas"><div id="kob-app"><header><div class="brand brandLogos"><a href="https://kode-brewing.ch/" target="_blank" rel="noopener noreferrer" aria-label="KODE website"><img class="kodeLogo" src="kode-logo.png" alt="KODE"></a><span aria-hidden="true">×</span><a href="https://www.baristahustle.com/" target="_blank" rel="noopener noreferrer" aria-label="Barista Hustle website"><img class="bhLogo" src="barista-hustle-logo.svg" alt="Barista Hustle"></a></div><small>FB45 · Recipe trainer</small><div class="switch" aria-label="Display mode"><button id="simple" class="active" aria-pressed="true">EVO</button><button id="advanced" aria-pressed="false">Freestyle</button></div></header><main><div class="intro"><div><h1>FB45 Brewing Technology</h1></div></div><section class="foundation-mode" aria-label="Foundation experience"><div><span class="foundation-kicker">EVO · FOUNDATION</span><p>One technique. A confident first brew.</p></div><div class="foundation-switch" role="group" aria-label="Choose your experience"><button id="learnMode" aria-pressed="false">First time? Learn KODE →</button><button id="brewMode" aria-pressed="true">Brew with KODE</button><button id="foundationStartOver" type="button">Start over</button></div></section><div id="foundationSummary" hidden><strong id="foundationSummaryText"></strong><button id="foundationEdit">Edit recipe</button></div><section id="foundationChoice"><div class="choice-heading"><span class="foundation-kicker">01 / YOUR CUP</span><h2>How do you like your coffee?</h2><p>Same EVO technique. Same optimisation. Fixed 250 g water. Less coffee for lighter; more for stronger.</p></div><div class="foundation-cups" role="group" aria-label="Choose coffee strength"><button data-foundation-strength="1" aria-pressed="false"><svg viewBox="0 0 90 75" aria-hidden="true"><path d="M17 19h48v27q0 18-24 18T17 46z" fill="var(--cup)" stroke="currentColor" stroke-width="2"/><path d="M65 25h8q17 12-8 23M12 69h60" fill="none" stroke="currentColor" stroke-width="2"/></svg><strong>Delicate</strong><span>Light & gentle</span></button><button data-foundation-strength="2" aria-pressed="false"><svg viewBox="0 0 90 75" aria-hidden="true"><path d="M17 19h48v27q0 18-24 18T17 46z" fill="var(--cup)" stroke="currentColor" stroke-width="2"/><path d="M65 25h8q17 12-8 23M12 69h60" fill="none" stroke="currentColor" stroke-width="2"/></svg><strong>Bright</strong><span>Lively & light</span></button><button data-foundation-strength="3" aria-pressed="false"><svg viewBox="0 0 90 75" aria-hidden="true"><path d="M17 19h48v27q0 18-24 18T17 46z" fill="var(--cup)" stroke="currentColor" stroke-width="2"/><path d="M65 25h8q17 12-8 23M12 69h60" fill="none" stroke="currentColor" stroke-width="2"/></svg><strong>Classic</strong><span>A balanced cup</span></button><button data-foundation-strength="4" aria-pressed="false"><svg viewBox="0 0 90 75" aria-hidden="true"><path d="M17 19h48v27q0 18-24 18T17 46z" fill="var(--cup)" stroke="currentColor" stroke-width="2"/><path d="M65 25h8q17 12-8 23M12 69h60" fill="none" stroke="currentColor" stroke-width="2"/></svg><strong>Rich</strong><span>Full & rounded</span></button><button data-foundation-strength="5" aria-pressed="false"><svg viewBox="0 0 90 75" aria-hidden="true"><path d="M17 19h48v27q0 18-24 18T17 46z" fill="var(--cup)" stroke="currentColor" stroke-width="2"/><path d="M65 25h8q17 12-8 23M12 69h60" fill="none" stroke="currentColor" stroke-width="2"/></svg><strong>Intense</strong><span>Deep & strong</span></button></div><div class="choice-bottom"><p id="choiceRecipe">Select a strength to see your recipe.</p><button id="choiceNext" disabled>Choose a strength →</button></div></section><section id="foundationPrep" aria-label="Prepare your Foundation brew"><div id="prepArt" aria-hidden="true"></div><div class="prep-copy"><span class="foundation-kicker" id="prepCount"></span><h2 id="prepTitle"></h2><p id="prepText"></p><div id="prepZoneLesson" hidden><strong id="prepZoneTitle"></strong><p id="prepZoneText"></p><details class="zone-why"><summary>Why this matters</summary><p id="prepZoneWhy"></p></details></div><div id="waterPractice" hidden><div class="practice-readout"><strong id="practiceWeight">0 / 100 g</strong><span id="practiceClock">0 / 10 s</span></div><progress id="practiceProgress" max="10" value="0" aria-label="Practice pour progress"></progress><p id="practiceStatus" aria-live="polite">Optional · practise the movement before adding coffee.</p><button id="practicePlay">Start water practice</button></div><div id="prepDots" aria-hidden="true"></div><div class="prep-actions"><button id="prepBack">Back</button><button type="button" id="prepReturnToRecipe" hidden>Return to my recipe</button><button id="prepNext">Let’s prepare →</button></div></div></section><section class="simulator" id="brewerSim"><div class="foundation-toolbar"><div class="playback-controls"><button id="simRewind" type="button" aria-label="Rewind five seconds" title="Rewind 5 seconds">«</button><button id="simPlay" class="primary">▶ Brew recipe</button><button id="simForward" type="button" aria-label="Fast-forward five seconds" title="Fast-forward 5 seconds">»</button><button id="simRestart" type="button" aria-label="Restart brew" title="Restart">↺</button><button id="toggleServer" aria-expanded="false" title="Switch between the brewer cutaway and complete setup">Full setup</button><button id="guidanceToggle" type="button" aria-controls="foundationPrompt" aria-expanded="true">Hide guidance</button><select id="simSpeed" aria-label="Playback speed"><option value="1" selected>Real time</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></div></div><div class="simlayout"><aside class="focus-recipe" aria-label="Brew recipe"><details class="focus-recipe-disclosure" open><summary class="focus-recipe-title">Recipe &amp; strength</summary><div class="focus-recipe-content"><div class="focus-selection"><div class="trainerDose simple"><div class="presets" aria-label="Coffee strength"><button id="simpleMild" aria-label="Delicate coffee strength" aria-pressed="false">Delicate</button><button id="simpleLevel2" aria-label="Bright coffee strength" aria-pressed="false">Bright</button><button id="simpleLevel3" aria-label="Classic coffee strength" aria-pressed="false">Classic</button><button id="simpleLevel4" aria-label="Rich coffee strength" aria-pressed="false">Rich</button><button id="simpleBold" aria-label="Intense coffee strength" aria-pressed="false">Intense</button></div><input id="trainerStrength" type="hidden" value="5"><p id="strengthReading" aria-live="polite"><span id="focusRecipeMass">15 g coffee · 250 g water</span><span class="focus-ratio-inline"> · <span id="focusRatio">1:16.7</span></span></p></div><p class="focus-target"><span>Target brew time</span><strong>2:40–2:55</strong></p></div><details class="focus-routine" open><summary>Recipe &amp; pouring details</summary><dl class="focus-facts" aria-label="Brewing and technique data"><div><dt>Water temperature</dt><dd id="focusTemp">94°C</dd></div><div><dt>Pour rate</dt><dd id="focusRate">10 g/s</dd></div><div><dt>Spout height</dt><dd id="focusHeight">6 cm</dd></div><div><dt>Pour pattern</dt><dd id="focusPattern">Circular</dd></div><div><dt>Circle diameter</dt><dd id="focusDiameter">50 mm</dd></div><div><dt>Rotation speed</dt><dd id="focusRotation">1 circle/s</dd></div><div><dt>First pour</dt><dd id="focusBloom">100 g · 10 s</dd></div><div><dt>Delay time</dt><dd id="focusBloomRest">60 s</dd></div><div><dt>Following pour(s)</dt><dd id="focusFollowing">150 g · 15 s</dd></div></dl></details><dl class="focus-extra advanced" aria-label="Additional timing"><div><dt>Pours after bloom</dt><dd id="focusPours">1</dd></div><div><dt>Pause between pours</dt><dd id="focusPause">0 s</dd></div><div><dt>Final drawdown</dt><dd id="focusDrawdown">85.5 s</dd></div><div><dt>Total brew time</dt><dd id="focusDuration">2:56</dd></div></dl><section class="advanced"><h2>Recipe settings</h2><p id="brewSummary" aria-live="polite"></p><p class="hint">Adjust your recipe, then replay. Changes restart the brew. Timing and bed movement are illustrative.</p><div id="simFields"></div><button id="resetCustom">Reset to foundation recipe</button></section><div class="simmetrics" aria-live="polite"><b id="simOutcome"></b><p id="simExplanation" class="hint advanced"></p><div class="advanced" id="simAdvanced"></div></div><p class="hint advanced">Changes restart the simulation. Dose changes bed depth. Water movement and drawdown are illustrative.</p></div></details></aside><div class="focus-playback"><div class="simstage"><div id="foundationPrompt" hidden><span class="foundation-kicker" id="guidePhase"></span><strong id="guideTarget"></strong><p id="guideText"></p><span id="guideNext"></span><div id="guideZoneLesson"><strong id="guideZoneTitle"></strong><p id="guideZoneText"></p><details class="zone-why"><summary>Why this matters</summary><p id="guideZoneWhy"></p></details></div><button id="guideHide" aria-label="Hide brewing guidance">Hide guidance</button></div><canvas id="brewerCanvas" width="850" height="780" role="img" aria-label="Animated FB45 cutaway with flat-bottom wave filter, coffee grounds, kettle stream and circulating water"></canvas><div id="pourAwareness" role="status" aria-live="polite" hidden><strong id="pourAwarenessTitle"></strong><b id="pourAwarenessCount"></b><span id="pourAwarenessText"></span></div><div class="brew-scale"><div><span>Scale · total water</span><strong id="brewScaleWeight">0 g</strong></div><p id="brewScaleTarget"></p></div><div class="progress"><i id="simProgress"></i></div><div class="simstatus"><b id="simPhase">Ready to bloom</b><span id="simClock">0:00</span><span id="simPoured">0 g poured</span></div></div><div class="pourCue advanced" id="pourCue" aria-live="polite"></div><label for="simScrub" class="hint focus-scrub-label">Brew timeline</label><input class="focus-scrub" id="simScrub" type="range" min="0" max="1000" value="0"><div id="simTimeline" class="simtimeline"></div><div class="focus-phase-labels" aria-hidden="true"><span>Pour 1</span><span>Drawdown 1</span><span>Pour 2</span><span>Drawdown 2</span></div><p class="hint advanced">Use the timeline to inspect each pour and drawdown. Water and bed movement are illustrative.</p></div></div></section><section class="trainerRecipe advanced"><small>15 g / 250 g · Foundation</small><h2>Two pours. One consistent routine.</h2><div class="trainerSteps"><article><b>01 / Bloom · 100 g</b><p>Pour at 94°C and 10 g/s. <span id="bloomTechnique">Use 50 mm circles.</span> For circles, complete one circle per second. Keep the spout parallel and 6 cm above the vessel’s top rim.</p></article><article><b>02 / Bloom delay · 60 seconds</b><p>After the first pour, allow a 60-second delay for the slurry front to descend. The wall layer grows behind it and the bottom completes as the front reaches the base, leaving only a small slurry cap.</p></article><article><b>03 / Finish · another 150 g</b><p>Repeat the same pouring action at 94°C and 10 g/s. Add the remaining 150 g in 15 seconds, stopping at 250 g total. Fresh water rotates into the bottom bed and up the sides.</p></article></div><div class="trainerTargets"><b>Intense extraction · 21.5–22.5% EY</b><b>TDS · 1.40–1.50% · aim 1.45%</b><b>Last drips · 2:40–2:55</b></div><h2>Dial in your grind</h2><p>Start a little finer than your normal pour-over grind. If the brew finishes before 2:40, grind finer. If it finishes after 2:55, grind coarser. Check the bloom drawdown as well as the final drip time.</p><p class="hint">These are recipe targets. The animation illustrates bed movement and timing; it does not measure or predict extraction yield or TDS.</p></section><section class="pourFooter advanced"><h2>Pouring technique</h2><div class="pourFooterGrid"><div class="pourFooterControls"><div class="field trainerPour advanced"><label for="pourPattern">Pouring pattern</label><select id="pourPattern" style="width:100%;padding:10px;margin-top:8px;border:1px solid var(--line);border-radius:6px;background:#f9f9f9"><option value="circle">Circular pour</option><option value="centre">Centre pour</option></select><p class="hint">Change technique before brewing or during playback. The brew continues from the same point.</p><div id="circleDiameterField" class="field"><label for="circleDiameter">Circle diameter <b id="circleDiameterVal">50 mm</b></label><input id="circleDiameter" type="range" min="10" max="60" step="5" value="50"><div class="ends"><span>10 mm · small</span><span>60 mm · large</span></div><p class="hint">Foundation recipe: large circles, 45–60 mm. Diameter is the full width of the circle. At 60 mm, the path reaches the bottom edges of the coffee bed in this illustration.</p></div></div><div class="field advanced" id="circleSpeedField"><label for="circlePeriod">Time to complete one circle <b id="circlePeriodVal">1 s · 1 circle/s</b></label><input id="circlePeriod" type="range" min="0.5" max="10" step="0.001" value="1"><div class="ends"><span>0.5 s · faster</span><span>10 s · slower</span></div><p class="hint">Foundation recipe: one second per circle (1 circle/s). This sets pouring speed; playback speed only changes how quickly you watch the brew.</p></div></div><div class="pourLesson"><svg viewBox="0 0 160 140" role="img" aria-label="Top view of the selected pouring path"><circle cx="80" cy="65" r="55" fill="#f6f5ed" stroke="#87978b"/><circle id="pourOrbit" cx="80" cy="65" r="25" fill="none" stroke="#c55b36" stroke-dasharray="4 4"/><circle id="pourMarker" cx="80" cy="65" r="5" fill="#213b35"/><text x="80" y="135" text-anchor="middle">TOP VIEW</text></svg><div><b id="pourTechnique" aria-live="polite"></b><p id="pourInstruction"></p></div></div></div></section><footer class="advanced">KODE × BARISTA HUSTLE · RECIPE TRAINER · Illustrative FB45 simulation</footer></main><script>document.addEventListener("DOMContentLoaded",()=>{['simple','advanced'].forEach((id,i)=>document.getElementById(id).onclick=()=>{document.getElementById('kob-app').classList.toggle('adv',!!i);window.setTrainerMode?.(!!i);['simple','advanced'].forEach(k=>{document.getElementById(k).classList.toggle('active',k===id);document.getElementById(k).setAttribute('aria-pressed',String(k===id))})});(()=>{'use strict';
 const by=id=>document.getElementById(id),canvas=by('brewerCanvas'),ctx=canvas.getContext('2d');
 let viewHeight=700;
@@ -2179,7 +2381,7 @@ const MODEL={maxFlow:10,baseEY:18,tempEffect:.23,turbulenceEffect:.7,pulseEffect
 const recipes={foundation:{dose:15,water:250,temp:94,turb:2,pulses:1,pause:0,bloom:60,rate:10,height:6,bloomMass:100,drawdown:85.5}};
 let foundationWater=250;
 function foundationCoffeeDose(water,strength){return Math.round((13+(strength-1)*.5)*(water/250)*100)/100;}
-function foundationRecipe(water=foundationWater,strength=+by('trainerStrength').value){const scale=water/250;return {...recipes.foundation,water,rate:window.kodeKettleType==='traditional'?(window.kodeTraditionalRate||15):10,height:window.kodeKettleType==='traditional'?3:6,bloom:60,dose:foundationCoffeeDose(water,strength),bloomMass:water*.4,drawdown:Math.round(recipes.foundation.drawdown*Math.pow(scale,.65)*2)/2};}
+function foundationRecipe(water=foundationWater,strength=+by('trainerStrength').value){const scale=water/250;return {...recipes.foundation,water,rate:window.kodeKettleType==='traditional'?(window.kodeTraditionalRate||15):10,height:window.kodeKettleType==='traditional'?3:6,bloom:60,dose:window.kodeScalePrecision==='1'?Math.round(foundationCoffeeDose(water,strength)):foundationCoffeeDose(water,strength),bloomMass:water*.4,drawdown:Math.round(recipes.foundation.drawdown*Math.pow(scale,.65)*2)/2};}
 function doseLabel(){return String(Math.round(settings.dose*10)/10)}
 function bloomRiseScale(){return Math.pow(settings.bloomMass/100,.65)}
 const definitions=[['dose','Coffee dose',11,25,.01,'g'],['water','Brewing water',180,400,5,'g'],['temp','Water temperature',90,100,1,'°C'],['rate','Pour flow rate',2,20,.5,'g/s'],['height','Spout distance from vessel',2,12,.5,'cm'],['bloomMass','Bloom water',20,200,1,'g'],['bloom','First drawdown after bloom',35,60,5,'s'],['pulses','Pours after bloom',1,8,1,''],['pause','Pause between pours',0,30,1,'s'],['drawdown','Final drawdown',30,150,.5,'s']];
@@ -2221,7 +2423,7 @@ window.getKodeBrewRecipeSnapshot=()=>{
  const current=activeSegment();
  let total=0;
  return {dose:doseLabel(),water:settings.water,temp:settings.temp,time,running,started:hasStarted,complete:time>=duration,
-  phases:segments.map(segment=>{total+=segment.mass;return {label:segment.label,type:segment.type,total,
+  phases:segments.map(segment=>{total+=segment.mass;return {label:segment.label,type:segment.type,mass:segment.mass,total,
    seconds:Math.round(segment.end-segment.start),active:segment===current,remaining:Math.max(0,Math.ceil(segment.end-time))};})};
 };
 function activeSegment(){return segments.find(s=>time>=s.start&&time<s.end)||segments[segments.length-1]}
@@ -2308,23 +2510,8 @@ ctx.strokeStyle='rgba(249,249,249,.9)';ctx.lineWidth=Math.max(.8,streamWidth*.25
 for(let i=0;i<8;i++){const a=time*6+i*2;ctx.fillStyle='rgba(127,170,177,.6)';ctx.beginPath();ctx.arc(jet+Math.sin(a)*energy*15,surface-5-Math.abs(Math.cos(a))*energy*10,1.5,0,7);ctx.fill()}}
 if(hasStarted&&time<duration&&drained>0){ctx.strokeStyle='#9d7442';ctx.lineWidth=2;ctx.setLineDash([4,8]);ctx.lineDashOffset=-time*13;ctx.beginPath();ctx.moveTo(425,490);ctx.lineTo(425,Math.min(750,758-serverLiquidHeight(drained)));ctx.stroke();ctx.setLineDash([])}// Enlarge about the support rim, which remains fixed beneath the brewer.
 ctx.restore();
-ctx.save();ctx.translate(425,465);ctx.scale(1.12,1.08);ctx.translate(-425,-465);
-// Varia Flow reference: open double-wall server, with its rim supporting the FB45.
-// The supporting top rim sits at the brewer's underside (y=464).
-function outerServer(){ctx.beginPath();ctx.moveTo(291,465);ctx.bezierCurveTo(295,483,294,510,291,545);ctx.bezierCurveTo(290,618,269,684,250,737);ctx.bezierCurveTo(236,777,254,793,282,795);ctx.quadraticCurveTo(425,806,568,795);ctx.bezierCurveTo(596,793,614,777,600,737);ctx.bezierCurveTo(581,684,560,618,559,545);ctx.bezierCurveTo(556,510,555,483,559,465);ctx.closePath()}
-function innerServer(){ctx.beginPath();ctx.moveTo(312,467);ctx.lineTo(312,736);ctx.quadraticCurveTo(312,754,333,755);ctx.quadraticCurveTo(425,764,517,755);ctx.quadraticCurveTo(538,754,538,736);ctx.lineTo(538,467);ctx.closePath()}
-
-ctx.lineWidth=2;ctx.strokeStyle='rgba(102,128,120,.8)';outerServer();ctx.fillStyle='rgba(241,249,245,.16)';ctx.fill();ctx.stroke();
-// Coffee is clipped exclusively to the inner chamber; insulating gap remains clear.
-ctx.save();innerServer();ctx.clip();const coffeeHeight=serverLiquidHeight(dilutionScene?dilutionScene.sourceMass+dilutionScene.amount:drained),coffeeTop=758-coffeeHeight;const coffee=ctx.createLinearGradient(0,coffeeTop,0,765);const dilutionFraction=dilutionScene?dilutionScene.amount/Math.max(1,dilutionScene.sourceMass+dilutionScene.amount):0;coffee.addColorStop(0,'rgba('+(120+Math.round(35*dilutionFraction))+','+(50+Math.round(25*dilutionFraction))+',22,.55)');coffee.addColorStop(1,'rgba('+(61+Math.round(40*dilutionFraction))+','+(23+Math.round(25*dilutionFraction))+',12,.8)');ctx.fillStyle=coffee;if((dilutionScene?dilutionScene.sourceMass+dilutionScene.amount:drained)>0){ctx.fillRect(306,coffeeTop,238,240);ctx.beginPath();ctx.ellipse(425,coffeeTop,113,4.5,0,0,Math.PI*2);ctx.fillStyle='rgba(145,84,41,.5)';ctx.fill();ctx.strokeStyle='rgba(178,130,82,.7)';ctx.lineWidth=1;ctx.stroke()}ctx.restore();
-innerServer();ctx.strokeStyle='rgba(110,138,129,.75)';ctx.lineWidth=1.7;ctx.stroke();
-// Glass wall highlights make the empty double-wall space legible.
-ctx.beginPath();ctx.moveTo(282,491);ctx.bezierCurveTo(302,565,272,689,260,735);ctx.strokeStyle='rgba(249,249,249,.8)';ctx.lineWidth=4;ctx.stroke();ctx.beginPath();ctx.moveTo(548,481);ctx.lineTo(548,733);ctx.strokeStyle='rgba(249,249,249,.65)';ctx.lineWidth=3;ctx.stroke();ctx.beginPath();ctx.moveTo(285,787);ctx.quadraticCurveTo(425,798,563,787);ctx.strokeStyle='rgba(153,174,162,.5)';ctx.lineWidth=2;ctx.stroke();
-// Continuous top rim: brewer rests on it; the centre outlet projects inside.
-ctx.beginPath();ctx.moveTo(291,465);ctx.quadraticCurveTo(425,458,559,465);ctx.quadraticCurveTo(425,472,291,465);ctx.strokeStyle='#8ba398';ctx.lineWidth=2.4;ctx.stroke();ctx.beginPath();ctx.moveTo(293,465);ctx.quadraticCurveTo(276,454,274,465);ctx.quadraticCurveTo(286,469,294,483);ctx.strokeStyle='#8ba398';ctx.lineWidth=2;ctx.stroke();
-
-ctx.restore();
-if(dilutionScene){drawDilutionPour();ctx.restore();return;}
+drawReceivingServer(ctx,dilutionScene?dilutionScene.sourceMass+dilutionScene.amount:drained,dilutionScene?.amount||0);
+if(dilutionScene){drawDilutionPour(ctx,dilutionScene);ctx.restore();return;}
 drawFoundationZone();
 if(guidanceVisible){
  const phase=activeSegment(),pouring=phase.type==='bloom'||phase.type==='pour';
@@ -2341,7 +2528,25 @@ ctx.restore();}
 // Shared glass calibration keeps the brewing and dilution scenes continuous.
 // Leave headroom for additions rather than filling the receiving glass to its rim.
 function serverLiquidHeight(mass){return Math.min(260,Math.max(0,mass)*260/500);}
-function drawDilutionPour(){if(!dilutionScene||dilutionScene.lift<.95)return;const jet=425,coffeeTop=758-serverLiquidHeight(dilutionScene.sourceMass+dilutionScene.amount),surface=465+(coffeeTop-465)*1.08,pourGeometry=pouringTrajectory(jet,surface,6,dilutionScene.rate||5,257/8,465);
+function drawReceivingServer(ctx,mass,addedWater){
+ctx.save();ctx.translate(425,465);ctx.scale(1.12,1.08);ctx.translate(-425,-465);
+// Varia Flow reference: open double-wall server, with its rim supporting the FB45.
+// The supporting top rim sits at the brewer's underside (y=464).
+function outerServer(){ctx.beginPath();ctx.moveTo(291,465);ctx.bezierCurveTo(295,483,294,510,291,545);ctx.bezierCurveTo(290,618,269,684,250,737);ctx.bezierCurveTo(236,777,254,793,282,795);ctx.quadraticCurveTo(425,806,568,795);ctx.bezierCurveTo(596,793,614,777,600,737);ctx.bezierCurveTo(581,684,560,618,559,545);ctx.bezierCurveTo(556,510,555,483,559,465);ctx.closePath()}
+function innerServer(){ctx.beginPath();ctx.moveTo(312,467);ctx.lineTo(312,736);ctx.quadraticCurveTo(312,754,333,755);ctx.quadraticCurveTo(425,764,517,755);ctx.quadraticCurveTo(538,754,538,736);ctx.lineTo(538,467);ctx.closePath()}
+
+ctx.lineWidth=2;ctx.strokeStyle='rgba(102,128,120,.8)';outerServer();ctx.fillStyle='rgba(241,249,245,.16)';ctx.fill();ctx.stroke();
+// Coffee is clipped exclusively to the inner chamber; insulating gap remains clear.
+ctx.save();innerServer();ctx.clip();const coffeeHeight=serverLiquidHeight(mass),coffeeTop=758-coffeeHeight;const coffee=ctx.createLinearGradient(0,coffeeTop,0,765);const dilutionFraction=addedWater/Math.max(1,mass);coffee.addColorStop(0,'rgba('+(120+Math.round(35*dilutionFraction))+','+(50+Math.round(25*dilutionFraction))+',22,.55)');coffee.addColorStop(1,'rgba('+(61+Math.round(40*dilutionFraction))+','+(23+Math.round(25*dilutionFraction))+',12,.8)');ctx.fillStyle=coffee;if((mass)>0){ctx.fillRect(306,coffeeTop,238,240);ctx.beginPath();ctx.ellipse(425,coffeeTop,113,4.5,0,0,Math.PI*2);ctx.fillStyle='rgba(145,84,41,.5)';ctx.fill();ctx.strokeStyle='rgba(178,130,82,.7)';ctx.lineWidth=1;ctx.stroke()}ctx.restore();
+innerServer();ctx.strokeStyle='rgba(110,138,129,.75)';ctx.lineWidth=1.7;ctx.stroke();
+// Glass wall highlights make the empty double-wall space legible.
+ctx.beginPath();ctx.moveTo(282,491);ctx.bezierCurveTo(302,565,272,689,260,735);ctx.strokeStyle='rgba(249,249,249,.8)';ctx.lineWidth=4;ctx.stroke();ctx.beginPath();ctx.moveTo(548,481);ctx.lineTo(548,733);ctx.strokeStyle='rgba(249,249,249,.65)';ctx.lineWidth=3;ctx.stroke();ctx.beginPath();ctx.moveTo(285,787);ctx.quadraticCurveTo(425,798,563,787);ctx.strokeStyle='rgba(153,174,162,.5)';ctx.lineWidth=2;ctx.stroke();
+// Continuous top rim: brewer rests on it; the centre outlet projects inside.
+ctx.beginPath();ctx.moveTo(291,465);ctx.quadraticCurveTo(425,458,559,465);ctx.quadraticCurveTo(425,472,291,465);ctx.strokeStyle='#8ba398';ctx.lineWidth=2.4;ctx.stroke();ctx.beginPath();ctx.moveTo(293,465);ctx.quadraticCurveTo(276,454,274,465);ctx.quadraticCurveTo(286,469,294,483);ctx.strokeStyle='#8ba398';ctx.lineWidth=2;ctx.stroke();
+
+ctx.restore();
+}
+function drawDilutionPour(ctx,dilutionScene){if(!dilutionScene||dilutionScene.lift<.95)return;const jet=425,coffeeTop=758-serverLiquidHeight(dilutionScene.sourceMass+dilutionScene.amount),surface=465+(coffeeTop-465)*1.08,pourGeometry=pouringTrajectory(jet,surface,6,dilutionScene.rate||5,257/8,465);
 ctx.save();ctx.translate(pourGeometry.tipX-jet-22,pourGeometry.tipY-97);
 // Hario photo reference: silver S-shaped gooseneck entering from the right.
 // The high rounded arch falls gently towards an oblique open lip.
@@ -2359,6 +2564,15 @@ ctx.beginPath();ctx.ellipse(jet+22,97,7,3.4,-1.12,0,Math.PI*2);ctx.fillStyle='#2
 ctx.restore();
 if(dilutionScene.pouring){ctx.beginPath();ctx.moveTo(pourGeometry.tipX,pourGeometry.tipY);ctx.quadraticCurveTo(pourGeometry.controlX,pourGeometry.controlY,jet,surface);ctx.strokeStyle='#82b4be';ctx.lineWidth=1.5+(dilutionScene.rate||5)*.3;ctx.stroke();ctx.strokeStyle='#e2f1ee';ctx.lineWidth=1.5;ctx.stroke();}
 }
+window.drawPetrolDilutionIllustration=(target,scene)=>{
+ const illustrationContext=target.getContext('2d');
+ illustrationContext.setTransform(1,0,0,1,0,0);
+ illustrationContext.clearRect(0,0,target.width,target.height);
+ const scale=target.width/560;
+ illustrationContext.setTransform(scale,0,0,scale,-200*scale,-250*scale);
+ drawReceivingServer(illustrationContext,scene.sourceMass+scene.amount,scene.amount);
+ drawDilutionPour(illustrationContext,scene);
+};
 window.setKodeDilutionScene=data=>{const first=!dilutionScene;if(first)dilutionPreviousView={showFullServer,viewHeight};dilutionScene=data;showFullServer=true;viewHeight=760;canvas.classList.add('serverExpanded');if(first)resizeBrewerCanvas();else draw();};
 window.clearKodeDilutionScene=()=>{if(!dilutionScene)return;dilutionScene=null;if(dilutionPreviousView){showFullServer=dilutionPreviousView.showFullServer;viewHeight=dilutionPreviousView.viewHeight;}dilutionPreviousView=null;canvas.classList.toggle('serverExpanded',showFullServer);resizeBrewerCanvas();};
 function loop(now){updateWaterPractice(now);const realDt=Math.min(.05,(now-last)/1000||0);last=now;if(running){try{const dt=realDt*learningPlaybackRate();for(let n=0;n<4&&running;n++)advanceFoundation(dt/4);if(time>=duration){running=false;by('simPlay').textContent='↻ Replay'}updateUI();draw();if(time>=duration)window.continueKodePlannedDilution?.()}catch(error){running=false;console.error(error);by('simPlay').textContent='▶ Continue';by('simPhase').textContent='Paused · '+(error&&error.message?error.message:'animation error')}}frameId=requestAnimationFrame(loop)}
@@ -2369,7 +2583,8 @@ by('trainerStrength').oninput=()=>{Object.entries(foundationRecipe()).forEach(([
 window.setFoundationBrewSize=water=>{if(![250,275,300,325,350].includes(+water)||hasStarted)return false;foundationWater=+water;Object.entries(foundationRecipe()).forEach(([k,v])=>{if(by('brew_'+k))by('brew_'+k).value=v});configure();syncStrength();return true;};
 window.getFoundationBrewSize=()=>foundationWater;
 window.isKodeFoundationRecipeAvailable=(water,strength)=>window.kodeScalePrecision!=='1'||[1,3,5].includes(Number(strength));
-window.isKodeFoundationDoseRounded=()=>false;
+window.isKodeFoundationDoseRounded=(water,strength)=>window.kodeScalePrecision==='1'&&!Number.isInteger(foundationCoffeeDose(water,strength));
+window.getKodeFoundationCoffeeDose=(water,strength)=>foundationRecipe(water,strength).dose;
 window.setKodeKettle=type=>{const next=type==='traditional'?'traditional':'gooseneck';const stamp=next+':'+(window.kodeTraditionalRate||15);if(by('kob-app').dataset.kettleConfig===stamp)return;by('kob-app').dataset.kettleConfig=stamp;window.kodeKettleType=next;by('kob-app').dataset.kettle=next;by('pourPattern').value=next==='traditional'?'centre':'circle';practiceRunning=false;practiceElapsed=0;choose();};
 for(const [id,level] of [['simpleMild',1],['simpleLevel2',2],['simpleLevel3',3],['simpleLevel4',4],['simpleBold',5]])by(id).onclick=()=>{by('trainerStrength').value=level;by('trainerStrength').oninput();for(const name of ['simpleMild','simpleLevel2','simpleLevel3','simpleLevel4','simpleBold']){by(name).classList.toggle('active',name===id);by(name).setAttribute('aria-pressed',String(name===id))}};
 let customSettings={...recipes.foundation};
@@ -2450,7 +2665,7 @@ function learningSteps() {
    ? '• Pour steadily towards the centre.\n• Keep the spout low without touching the brewer.\n• Ease off as you approach the scale target.'
    : '• Keep the kettle spout about 8 cm above the bed.\n• Pour in a smooth, continuous circle, about once per second.\n• Keep the circle around 5–6 cm, allowing it to rise with the coffee bed.', 'learn-pour'],
   ['See the illustrated brew process', 'Follow the four stages and their timings. The animated reference brew comes at the end.', 'learn-process'],
-  ['Grind and measure your coffee', 'Classic balanced recipe. Use 14 g of freshly ground coffee and 250 g of water. Grind towards the fine side of filter brewing. Finer grind lengthens drawdown. Aim for a total brew time of 2:30 to 3:00.', 'learn-grind'],
+  ['Brew your first Classic', 'Use 14 g of freshly ground coffee and 250 g of brew water. Grind towards the fine side of filter brewing. This cup is your reference for exploring strength.', 'learn-grind'],
   ['Add and distribute the grounds', 'Add all 14 g of coffee. Lift the FB45 clear and gently shake to distribute the grounds into an even, level bed.', 'learn-grounds'],
   ['Seat your brewer and zero your scale', 'Set the FB45 with its seated filter and coffee on the serving vessel. Put the assembled brewer on the scale and tare it to zero.', 'learn-seat'],
  ];
@@ -2648,9 +2863,12 @@ function returnToFoundationStart(clearStrength=false){
  by('foundationChoice').scrollIntoView({behavior:'smooth',block:'start'});
 }
 let referenceReturnStep = null;
+window.isKodeFirstClassicBrew = () => !window.kodeLearningRun && referenceReturnStep === 7 &&
+ window.kodeBrewPath === 'foundation' && Number(by('trainerStrength').value) === 3 && window.getFoundationBrewSize() === 250;
 window.startKodeFirstClassicBrew = () => {
  if (!window.kodeLearningRun || preparationStep !== 7) return;
  const lessonIndex = preparationStep;
+ window.kodeBrewPath = 'foundation';
  window.kodeJourney.make(true);
  referenceReturnStep = lessonIndex;
  window.setFoundationBrewSize(250);
@@ -2788,7 +3006,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  schedule();
 });
 </script>
-<script src="evo2.js?v=42"></script><script src="evo-stages.js?v=rollback1"></script><script src="viewport-fit.js"></script><script src="journey-review.js"></script><script src="learning-framework.js?v=7"></script><script src="user-settings.js?v=rollback1"></script><script src="saved-recipes.js?v=pro1"></script><script src="planned-dilution.js?v=33"></script><script src="petrol-v3/petrol-print-recipes.js?v=1"></script><script src="docked-recipe.js?v=3"></script><script src="timeline-controls.js"></script><script src="two-methods.js?v=34"></script><script src="strength-tracks.js?v=17"></script><script src="learning-slides.js?v=9"></script><script src="phone-functional.js?v=29"></script><script src="responsive-audit.js?v=1"></script><script src="existing-coffee.js?v=4"></script><script src="foundation-trials.js?v=13"></script><script>'use strict';
+<script src="evo2.js?v=64" data-petrol-dilution data-petrol-intro></script><script src="evo-stages.js?v=rollback1"></script><script src="viewport-fit.js"></script><script src="journey-review.js"></script><script src="learning-framework.js?v=7"></script><script src="user-settings.js?v=rollback1"></script><script src="saved-recipes.js?v=pro1"></script><script src="planned-dilution.js?v=33"></script><script src="petrol-v3/petrol-print-recipes.js?v=1"></script><script src="docked-recipe.js?v=3"></script><script src="timeline-controls.js"></script><script src="two-methods.js?v=34"></script><script src="strength-tracks.js?v=17"></script><script src="learning-slides.js?v=9"></script><script src="phone-functional.js?v=29"></script><script src="responsive-audit.js?v=1"></script><script src="existing-coffee.js?v=12" data-dilution-ticket></script><script src="foundation-trials.js?v=13"></script><script>'use strict';
 document.addEventListener('DOMContentLoaded', () => {
  const by = id => document.getElementById(id);
  const home = by('brewWelcome');
@@ -2805,7 +3023,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <h2>Meet EVO<span>.</span></h2>
   <p><strong>The brewing system designed for the FB45.</strong></p>
   <p>Brew to your taste. Get more from less coffee.</p>
-  <button type="button" class="station-link" data-open="homeWhyEvo">Why EVO?</button>
+  <button type="button" class="station-link" data-open="homeWhyEvo" aria-haspopup="dialog">The KODE of Brewing</button>
   <h3>Find your strength</h3>
   <p class="station-hint">Choose your destination.</p>
   <div class="station-rail" role="group" aria-label="Strength stations"></div>
@@ -2845,26 +3063,27 @@ document.addEventListener('DOMContentLoaded', () => {
  quick.hidden = true;
  quick.innerHTML = `
 
-  <div class="petrol-station-intro"><h2 tabindex="-1">Explore brews</h2></div>
+  <div class="petrol-station-intro"><h2 tabindex="-1">Explore brews</h2><button type="button" data-dilution-intro aria-haspopup="dialog" hidden>Two ways to brew</button></div>
   <div class="petrol-route-picker" hidden>
-   <div class="petrol-route-heading"><h3 class="petrol-choice-label">Choose your route</h3><button type="button" data-dilution-intro aria-haspopup="dialog" hidden>How does dilution work?</button></div>
-   <div class="petrol-ticket-routes" role="group" aria-label="Brew route"><button type="button" data-quick-foundation><strong>Foundation</strong><small>Brew straight to your strength</small></button><button type="button" data-quick-dilution><strong>Dilution</strong><small>Brew stronger, then add water</small></button></div>
-   <p data-quick-dilution-note hidden>Intense is only available through Foundation.</p>
-
+   <div class="petrol-route-heading"><h3 class="petrol-choice-label">Choose your route</h3></div>
+   <div class="petrol-ticket-routes" role="group" aria-label="Brew route"><button type="button" data-quick-foundation><strong>Foundation · Direct</strong><small>Brew to your chosen strength</small></button><button type="button" data-quick-dilution><strong>Dilution</strong><small>Brew strong, then add water</small></button></div>
   </div>
   <ol class="station-journey station-quick-journey" aria-label="Brew journey"></ol>
-  <div data-finished-picker hidden><h3 class="petrol-choice-label">Choose finished strength</h3><div class="station-rail" data-finished-rail role="group" aria-label="Finished strength"></div></div>
-  <div class="station-quick-heading"><h3 class="petrol-choice-label" data-station-heading>Find your strength</h3><div class="station-quick-via" hidden><strong data-quick-to></strong></div><div class="station-rail" role="group" aria-label="Strength stations"></div></div>
+  <p class="petrol-first-dilution" hidden>Choose your finished strength first. Your brew ticket shows how much water to add after drawdown.</p>
+  <div data-finished-picker hidden><h3 class="petrol-choice-label">Finished strength</h3><div class="station-rail" data-finished-rail role="group" aria-label="Finished strength"></div></div>
+  <div class="station-quick-heading"><h3 class="petrol-choice-label" data-station-heading>Strength</h3><div class="station-quick-via" hidden><strong data-quick-to></strong></div><div class="station-rail" role="group" aria-label="Strength stations"></div></div>
   <div class="petrol-water-choice">
-   <h3 class="petrol-choice-label" data-brew-volume-heading>Choose your size</h3><div class="petrol-size-options" role="group" aria-label="Brew water"></div>
+   <h3 class="petrol-choice-label">Brew water</h3><div class="petrol-size-options" role="group" aria-label="Brew water"></div>
   </div>
   <div class="station-ticket">
-   <div class="petrol-choice-label">Your brew ticket</div><div class="petrol-route-band" data-route-band></div><div class="petrol-ticket-head"><h4 class="station-destination"></h4><p class="station-route-summary" data-quick-route></p></div>
+   <div class="petrol-route-band" data-route-band></div><div class="petrol-ticket-head"><h4 class="station-destination"></h4><p class="station-route-summary" data-quick-route></p></div>
    <div class="station-quick-amounts">
     <div><span>COFFEE DOSE</span><strong><span data-quick-dose></span><sup data-quick-rounded hidden aria-label="Rounded for a 1 g scale">*</sup></strong></div>
     <div><span>BREW WATER</span><strong data-quick-water></strong></div>
    </div>
-   <div class="station-water-add" data-water-add hidden></div><p data-quick-yield></p>
+   <div class="station-water-add" data-water-add hidden>
+    <span>Add after drawdown</span><strong data-water-add-amount></strong>
+   </div><p data-quick-yield></p>
 
   </div>
   <button type="button" class="station-continue petrol-go-brew" data-quick-brew><span data-quick-brew-label>Go to brewing</span><span class="petrol-brew-arrow" aria-hidden="true">→</span></button>
@@ -2878,6 +3097,8 @@ document.addEventListener('DOMContentLoaded', () => {
  quickHome.className = 'petrol-quick-home';
  quickHome.textContent = '‹ Home';
  const header = by('kob-app').querySelector('header');
+ header.id = 'petrolAppHeader';
+ header.classList.add('petrol-shared-header');
  header.prepend(quickHome);
  quickHome.onclick = () => by('methodHome').click();
  let strengthChosen = false;
@@ -2929,13 +3150,24 @@ document.addEventListener('DOMContentLoaded', () => {
   chooseCompatible(sizes.some(value => available(value, finish)) ? finish : 3, water);
   renderSetup();
  };
+ const dilutionIntroKey = 'kode-petrol-dilution-intro-seen';
+ let dilutionIntroSeen = false;
+ try { dilutionIntroSeen = localStorage.getItem(dilutionIntroKey) === 'true'; } catch {}
+ let showFirstDilution = false;
  q('[data-quick-dilution]').onclick = () => {
   const strength = Number(by('trainerStrength').value);
-  if (!window.kodeDilutionEnabled || strength >= 5 || window.kodeBrewPath === 'dilution') return;
+  if (!window.kodeDilutionEnabled || window.kodeBrewPath === 'dilution') return;
   const water = window.getFoundationBrewSize();
   by('beginDilutionMethod').click();
   chooseCompatible(5, water);
-  setFinish(strength);
+  setFinish(strength === 5 ? 3 : strength);
+  strengthChosen = strength !== 5;
+  startingStationChosen = false;
+  if (window.kodeBrewPath === 'dilution' && !dilutionIntroSeen) {
+   showFirstDilution = true;
+   dilutionIntroSeen = true;
+   try { localStorage.setItem(dilutionIntroKey, 'true'); } catch {}
+  }
   renderSetup();
  };
  populateRail(quickRail, strength => {
@@ -2951,14 +3183,40 @@ document.addEventListener('DOMContentLoaded', () => {
   if (by('brewRecipeOverlay').open) by(action).click();
  }
  const dilutionOverview = document.createElement('dialog');
- dilutionOverview.className = 'petrol-dialog petrol-dilution-overview';
+ dilutionOverview.id = 'petrolBrewRoutesOverview';
+ dilutionOverview.className = 'petrol-dilution-overview';
  dilutionOverview.setAttribute('aria-labelledby','petrolDilutionOverviewTitle');
  dilutionOverview.innerHTML = `
-  <span class="foundation-kicker">EVO · DILUTION</span>
-  <h2 id="petrolDilutionOverviewTitle">How does dilution work?</h2>
-  <p>Choose how strong you want the finished cup. Start at a stronger station so you can bring it down to your chosen strength with water.</p>
-  <p>EVO uses your finished strength, starting station and brew volume to estimate how much water to add after brewing. Follow the amount on your brew ticket, then taste.</p>
-  <form method="dialog"><button type="submit" autofocus>Done</button></form>`;
+  <form method="dialog"><button type="submit" class="petrol-overview-back" aria-label="Back to Explore brews">‹ Back</button></form>
+  <h2 id="petrolDilutionOverviewTitle" tabindex="-1" autofocus>Two ways to brew</h2>
+  <p>Both use 250 g of brew water and finish at <strong>Classic strength</strong>.</p>
+  <div class="petrol-overview-routes">
+   <article>
+    <h3 class="petrol-overview-route-label">Foundation route <small>Classic</small></h3>
+    <ol class="petrol-overview-track">
+     <li class="petrol-overview-station" style="--bean:${colours[2]}"><div><strong>Brew Classic</strong>
+      <dl><div><dt>Coffee</dt><dd>14 g</dd></div><div><dt>Brew water</dt><dd>250 g</dd></div></dl></div></li>
+     <li class="petrol-overview-station" style="--bean:${colours[2]}"><strong>Taste Classic</strong></li>
+    </ol>
+    <p class="petrol-overview-yield">Estimated in cup <strong>222 g</strong></p>
+   </article>
+   <article data-overview-dilution>
+    <h3 class="petrol-overview-route-label">Dilution route <small>Classic via Intense</small></h3>
+    <ol class="petrol-overview-track">
+     <li class="petrol-overview-station" style="--bean:${colours[4]}"><div><strong>Brew Intense</strong>
+      <dl><div><dt>Coffee</dt><dd>15 g</dd></div><div><dt>Brew water</dt><dd>250 g</dd></div></dl></div></li>
+     <li class="petrol-overview-add"><strong>Add 18 g water</strong><small>After drawdown</small></li>
+     <li class="petrol-overview-station" style="--bean:${colours[2]}"><strong>Taste Classic</strong></li>
+    </ol>
+    <p class="petrol-overview-yield">Estimated in cup <strong>238 g</strong></p>
+   </article>
+  </div>
+  <details>
+   <summary>How does dilution work?</summary>
+   <p>Brew stronger than your target, then add the measured water after drawdown. The extra water lowers the strength to your target. Taste before and after to see which flavours stand out to you.</p>
+   <p><strong>Coffee.</strong> In a drip-brew study, later, less concentrated portions tasted sweeter. <a href="https://sca.coffee/sca-news/25-magazine/issue-11/less-strong-more-sweet-byd7r" target="_blank" rel="noopener noreferrer">SCA research overview ↗</a></p>
+   <p><strong>Whisky.</strong> Adding water changed which aromas stood out. It’s a tasting analogy from a different drink. <a href="https://www.mdpi.com/2304-8158/12/6/1276" target="_blank" rel="noopener noreferrer">Whisky aroma study ↗</a></p>
+  </details>`;
  by('kob-app').append(dilutionOverview);
  q('[data-dilution-intro]').onclick = () => dilutionOverview.showModal();
  q('[data-quick-brew]').onclick = () => openQuickRecipe('recipeContinue');
@@ -2967,6 +3225,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
  function renderSetup() {
   const dilution = window.kodeBrewPath === 'dilution';
+  if (!dilution) showFirstDilution = false;
+  q('.petrol-first-dilution').hidden = !showFirstDilution || !window.kodeDilutionEnabled;
   const finish = Number(by('planDilutionStrength').value);
   const plan = window.kodePlannedDilution;
   const simple = !window.kodeLearningRun && window.kodeEvoLevel === 1 && (!dilution || (finish >= 0 && finish < finishedNames.length && !!plan));
@@ -2982,21 +3242,18 @@ document.addEventListener('DOMContentLoaded', () => {
    title.textContent = destinationName;
    title.style.setProperty('--bean', dilution ? finishedColours[target] : colours[target - 1]);
    title.classList.toggle('petrol-delicate', target <= 1);
-   q('[data-route-band]').textContent = dilution ? 'Dilution' : 'Foundation · Direct';
+   q('[data-route-band]').textContent = dilution ? 'Dilution brew ticket' : 'Foundation brew ticket';
    quick.classList.toggle('petrol-dilution-route', dilution);
    q('[data-quick-route]').textContent = dilution ? names[selected - 1] + ' → ' + destinationName : 'Brew → Taste';
    q('.station-quick-via').hidden = true;
-   q('[data-station-heading]').textContent = dilution ? 'Choose your starting station' : 'Find your strength';
    q('.petrol-route-picker').hidden = !window.kodeDilutionEnabled;
    q('[data-quick-foundation]').setAttribute('aria-pressed', String(!dilution));
    q('[data-quick-dilution]').setAttribute('aria-pressed', String(dilution));
-   q('[data-quick-dilution]').disabled = !dilution && selected === 5;
-   q('[data-dilution-intro]').hidden = !dilution;
+   q('[data-dilution-intro]').hidden = !window.kodeDilutionEnabled;
    q('[data-finished-picker]').hidden = !dilution;
    markRail(finishedRail, finish);
-   q('[data-quick-dilution-note]').hidden = dilution || selected !== 5;
    q('[data-quick-to]').textContent = 'To ' + destinationName + ' · Via ' + names[selected - 1];
-   quickRail.setAttribute('aria-label', dilution ? 'Starting station' : 'Change strength');
+   quickRail.setAttribute('aria-label', dilution ? 'Starting strength' : 'Strength');
    [...quickRail.children].forEach((button, i) => {
     button.hidden = dilution && i + 1 <= target;
     button.disabled = !sizes.some(value => available(value, i + 1));
@@ -3010,10 +3267,9 @@ document.addEventListener('DOMContentLoaded', () => {
    const needsStrength = !available(water, selected);
    q('[data-quick-brew]').disabled = needsStrength;
    q('[data-quick-help]').disabled = needsStrength;
-   q('[data-station-heading]').textContent = needsStrength ? 'Choose another strength for your 1 g scale' : q('[data-station-heading]').textContent;
+   q('[data-station-heading]').textContent = needsStrength ? 'Choose another strength for your 1 g scale' : dilution ? 'Starting strength' : 'Strength';
    q('[data-quick-brew-label]').textContent = 'Brew ' + names[(dilution ? selected : target) - 1];
-   q('[data-brew-volume-heading]').textContent = dilution ? 'Choose your brew volume' : 'Choose your size';
-   const journey = dilution ? ['Finished strength', 'Starting station', 'Volume', 'Brew', 'Add water', 'Taste'] : ['Choose strength', 'Set size', 'Brew', 'Taste'];
+   const journey = dilution ? ['Finished strength', 'Starting strength', 'Brew water', 'Brew', 'Add water', 'Taste'] : ['Strength', 'Brew water', 'Brew', 'Taste'];
    const progress = dilution ? [strengthChosen, startingStationChosen || waterChosen, waterChosen] : [strengthChosen, waterChosen];
    const nextStep = progress.indexOf(false);
    q('.station-quick-journey').style.setProperty('--route-steps', journey.length);
@@ -3030,17 +3286,17 @@ document.addEventListener('DOMContentLoaded', () => {
    }));
    const add = q('[data-water-add]');
    add.hidden = !dilution;
-   add.textContent = dilution ? 'After brewing, add ' + plan.water + ' g water' : '';
+   q('[data-water-add-amount]').textContent = dilution ? plan.water + ' g water' : '';
    q('[data-quick-existing]').hidden = !window.kodeDilutionEnabled;
    q('[data-quick-help]').hidden = dilution;
    q('[data-quick-help]').disabled = !available(water, selected);
    q('[data-quick-water]').textContent = water + ' g';
    q('[data-quick-dose]').textContent = dose + ' g';
    q('[data-quick-rounded]').hidden = !window.isKodeFoundationDoseRounded(water, selected);
-   q('[data-quick-yield]').textContent = 'Estimated in cup: about ' + Math.round(water - 2 * dose + (dilution ? plan.water : 0)) + ' g';
+   q('[data-quick-yield]').textContent = 'Estimated in cup · ' + Math.round(water - 2 * dose + (dilution ? plan.water : 0)) + ' g';
   }
-  strengthTitle.textContent = dilution ? 'Choose your starting station' : 'Your strength station';
-  const steps = dilution ? ['Plan brew', 'Brew', 'Add water', 'Taste'] : ['Choose size', 'Brew', 'Taste'];
+  strengthTitle.textContent = dilution ? 'Starting strength' : 'Strength';
+  const steps = dilution ? ['Plan brew', 'Brew', 'Add water', 'Taste'] : ['Brew water', 'Brew', 'Taste'];
   progress.replaceChildren(...steps.map((step, i) => {
    const item = document.createElement('li');
    item.textContent = step;
@@ -3054,6 +3310,7 @@ document.addEventListener('DOMContentLoaded', () => {
    const water = window.getFoundationBrewSize();
    const selected = Number(by('trainerStrength').value);
    if (!available(water, selected)) strengthChosen = false;
+   else window.setFoundationBrewSize(water);
   }
   renderSetup();
  });
@@ -3119,7 +3376,7 @@ document.addEventListener('DOMContentLoaded', () => {
   find('.station-destination').textContent = name;
   find('.station-destination').style.setProperty('--bean', colours[destination - 1]);
   find('.station-route-summary').textContent = direct ? 'Foundation · Direct' : 'From Intense → To ' + name;
-  const steps = direct ? ['Choose size', 'Brew', 'Taste'] : ['Plan brew', 'Brew', 'Add water', 'Taste'];
+  const steps = direct ? ['Brew water', 'Brew', 'Taste'] : ['Plan brew', 'Brew', 'Add water', 'Taste'];
   find('.station-journey').replaceChildren(...steps.map(step => {
    const item = document.createElement('li');
    item.textContent = step;
@@ -3157,8 +3414,9 @@ document.addEventListener('DOMContentLoaded', () => {
  const choices = document.createElement('div');
  choices.className = 'petrol-choices';
  choices.innerHTML = `
-  <button type="button" data-petrol-start="learn"><strong>Learn EVO</strong><small>Learn the FB45 technique and watch a Classic reference brew.</small></button>
-  <button type="button" data-petrol-start="explore"><strong>Explore brews</strong><small>Find your strength and choose a size.</small></button>
+  <button type="button" data-petrol-start="learn"><strong>Learn EVO</strong><small>Learn the FB45 technique and brew your first Classic.</small></button>
+  <button type="button" data-petrol-start="learn-with"><strong>Learn with EVO</strong><small>Find the strength you enjoy and get more from your coffee.</small></button>
+  <button type="button" data-petrol-start="explore"><strong>Brew with EVO</strong><small>Go straight to the brew planner.</small></button>
   <button type="button" data-petrol-start="recipes"><strong>My recipes</strong><small>Open a saved recipe.</small></button>`;
 
  const icon = path => '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + path + '</svg>';
@@ -3182,6 +3440,7 @@ document.addEventListener('DOMContentLoaded', () => {
  const choiceIcons = [
   '<path d="M12 6C9 3 5 3 2 4v14c4-1 7 0 10 3 3-3 6-4 10-3V4c-3-1-7-1-10 2v15"/>',
   '<circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4z"/>',
+  '<path d="M4 19h16M7 15v-3m5 3V8m5 7V5"/>',
   '<path d="M6 4h12v16l-6-4-6 4z"/>'
  ];
  [...choices.children].forEach((button, index) => {
@@ -3206,56 +3465,110 @@ document.addEventListener('DOMContentLoaded', () => {
   const title = by('foundationChoice').querySelector('.petrol-station-intro h2');
   if (title?.getClientRects().length) title.focus({ preventScroll: true });
  }
- startPanel.innerHTML = '<div class="petrol-welcome-art" aria-hidden="true"><svg viewBox="0 0 360 130" focusable="false"><path d="M90 6 Q90 88 30 114" opacity="0.55"/><path d="M105 6 Q105 88 55 114" opacity="0.63"/><path d="M120 6 Q120 88 80 114" opacity="0.70"/><path d="M135 6 Q135 88 105 114" opacity="0.78"/><path d="M150 6 Q150 88 130 114" opacity="0.85"/><path d="M165 6 Q165 88 155 114" opacity="0.93"/><path d="M180 6 Q180 88 180 114" opacity="1.00"/><path d="M195 6 Q195 88 205 114" opacity="0.93"/><path d="M210 6 Q210 88 230 114" opacity="0.85"/><path d="M225 6 Q225 88 255 114" opacity="0.78"/><path d="M240 6 Q240 88 280 114" opacity="0.70"/><path d="M255 6 Q255 88 305 114" opacity="0.63"/><path d="M270 6 Q270 88 330 114" opacity="0.55"/></svg></div><div class="petrol-hero-mark" role="img" aria-label="EVO">' + wordmark + '</div><p class="petrol-eyebrow">Welcome to EVO · The FB45 brewing system</p>';
+ startPanel.innerHTML = '<div class="petrol-welcome-art" aria-hidden="true"><svg viewBox="0 0 360 130" focusable="false"><path d="M90 6 Q90 88 30 114" opacity="0.55"/><path d="M105 6 Q105 88 55 114" opacity="0.63"/><path d="M120 6 Q120 88 80 114" opacity="0.70"/><path d="M135 6 Q135 88 105 114" opacity="0.78"/><path d="M150 6 Q150 88 130 114" opacity="0.85"/><path d="M165 6 Q165 88 155 114" opacity="0.93"/><path d="M180 6 Q180 88 180 114" opacity="1.00"/><path d="M195 6 Q195 88 205 114" opacity="0.93"/><path d="M210 6 Q210 88 230 114" opacity="0.85"/><path d="M225 6 Q225 88 255 114" opacity="0.78"/><path d="M240 6 Q240 88 280 114" opacity="0.70"/><path d="M255 6 Q255 88 305 114" opacity="0.63"/><path d="M270 6 Q270 88 330 114" opacity="0.55"/></svg></div><div class="petrol-hero-mark" role="img" aria-label="EVO">' + wordmark + '</div>';
  const homeLinks = document.createElement('div');
  homeLinks.className = 'petrol-home-intro-links';
  const homeDiscover = support.querySelector('[data-open="welcomeDiscover"]');
  homeLinks.append(why, homeDiscover);
  const partners = document.createElement('footer');
  partners.className = 'petrol-home-partners';
- partners.innerHTML = '<p>Developed in partnership with</p>';
+ partners.innerHTML = '<p>In partnership with</p>';
  const partnerLogos = app.querySelector('header .brandLogos');
- if (partnerLogos) partners.append(partnerLogos.cloneNode(true));
+ if (partnerLogos) {
+  const footerLogos = partnerLogos.cloneNode(true);
+  footerLogos.querySelector(':scope > span').replaceWith(partners.firstElementChild);
+  partners.append(footerLogos);
+ }
  startPanel.append(heading, homeLinks, choices);
 
- const whyDialog = document.createElement('dialog');
- whyDialog.className = 'petrol-dialog petrol-why-dialog';
- whyDialog.setAttribute('aria-label', 'Why EVO?');
- whyDialog.innerHTML = `
-  <div data-why-page>
-   <p class="petrol-why-step">Why EVO? · 1 of 2</p>
-   <h2 tabindex="-1">Find the taste you want</h2>
-   <div class="petrol-why-point"><h3>Start with a reference brew</h3><p>Use the FB45 and Foundation to make a cup you can come back to.</p></div>
-   <div class="petrol-why-point"><h3>Choose your strength</h3><p>Taste the result and adjust towards the cup you enjoy.</p></div>
-   <div class="petrol-why-point"><h3>Use only the coffee you need</h3><p>Compare doses at the same brew size and find what works for your taste.</p></div>
-   <div class="petrol-why-actions"><button type="button" data-why-home>‹ Home</button><button type="button" data-why-next>See what adds up ›</button></div>
+ const kodeIntro = document.createElement('dialog');
+ kodeIntro.id = 'petrolKodeOfBrewing';
+ kodeIntro.className = 'learn-shared-navigation';
+ kodeIntro.setAttribute('aria-label', 'The KODE of Brewing');
+ kodeIntro.innerHTML = `
+  <div class="petrol-kode-header"><span role="img" aria-label="EVO">${wordmark}</span></div>
+  <div class="petrol-kode-body">
+   <p class="petrol-kode-kicker">The KODE of Brewing <span data-kode-count></span></p>
+   <section data-kode-page>
+    <h2 tabindex="-1">Two elements. One brewing system.</h2>
+    <div class="petrol-kode-photo"><img src="petrol-v3/art/28aa239b77e9cba5.png" alt="The black KODE FB45 brewer"></div>
+    <div class="petrol-kode-points petrol-kode-system">
+     <article><h3>KODE FB45</h3><strong>The engineering</strong><p>Swiss-engineered for even and consistent extraction.</p></article>
+     <article><h3>EVO</h3><strong>The brewing system</strong><p>Built around a simple, repeatable two-pour technique.</p></article>
+    </div>
+    <p>Together, challenging conventional brewing boundaries whilst simplifying the brewing experience.</p>
+   </section>
+   <section data-kode-page hidden>
+    <h2 tabindex="-1">Consistency facilitates optimisation.</h2>
+    <div class="petrol-kode-points">
+     <article><h3>Extraction</h3><p>How much we get out of the coffee.</p></article>
+     <article><h3>Strength</h3><p>How concentrated the coffee is in the cup.</p></article>
+    </div>
+    <p>Consistent extraction allows you to focus on strength and personal taste.</p>
+    <div class="petrol-recipe-ticket petrol-kode-example">
+     <div class="petrol-recipe-band">Same brew water. Different coffee doses.</div>
+     <ol class="petrol-kode-strength-rail" aria-label="Example Foundation doses">
+      <li style="--bean:#dfc7a5">Delicate<strong>13 g</strong></li>
+      <li style="--bean:#96643f">Classic<strong>14 g</strong></li>
+      <li style="--bean:#4e301f">Intense<strong>15 g</strong></li>
+     </ol>
+     <p><strong>250 g brew water</strong> for each recipe. Taste the cups to find the strength you enjoy.</p>
+    </div>
+   </section>
+   <section data-kode-page hidden>
+    <h2 tabindex="-1">Brew Smart.</h2>
+    <p>Get more from your coffee.</p>
+    <p class="petrol-kode-promise">Find the taste you want.<br>Use only the coffee you need.</p>
+    <div class="petrol-recipe-ticket petrol-kode-example">
+     <div class="petrol-recipe-band">Every gram counts</div>
+     <p>If you prefer Delicate to Intense, you use <strong>2 g less coffee per brew</strong>.</p>
+     <p><strong class="petrol-kode-saving">16 g</strong> less coffee over eight brews.</p>
+    </div>
+    <p>Start with a guided Classic in Learn EVO. Get to know the technique, then explore the strength that suits you.</p>
+   </section>
   </div>
-  <div data-why-page hidden>
-   <p class="petrol-why-step">Why EVO? · 2 of 2</p>
-   <h2 tabindex="-1">Small savings add up</h2>
-   <div class="petrol-why-saver"><small>Saver Ticket · Example</small><strong>16 g saved</strong><p>2 g less per brew × 8 brews</p></div>
-   <div class="petrol-why-point"><h3>For your pocket</h3><p>Using less coffee per cup makes each bag last longer.</p></div>
-   <div class="petrol-why-point"><h3>For the supply chain and environment</h3><p>Every dose represents coffee grown, processed, shipped and roasted. Using less makes more of that work and those resources.</p></div>
-   <div class="petrol-why-actions"><button type="button" data-why-back>‹ Back</button><button type="button" data-why-explore>Explore Foundation brews ›</button></div>
-  </div>`;
- app.append(whyDialog);
- const whyPages = [...whyDialog.querySelectorAll('[data-why-page]')];
- function showWhyPage(index) {
-  whyPages.forEach((page,i) => { page.hidden = i !== index; });
-  whyPages[index].querySelector('h2').focus();
+  <nav class="learn-shared-footer" aria-label="The KODE of Brewing slide navigation">
+   <button type="button" data-kode-back>‹ Back</button>
+   <div class="learn-shared-dots">
+    <button type="button" aria-label="Go to slide 1 of 3"></button>
+    <button type="button" aria-label="Go to slide 2 of 3"></button>
+    <button type="button" aria-label="Go to slide 3 of 3"></button>
+   </div>
+   <button type="button" class="learn-shared-forward" data-kode-next>Next →</button>
+  </nav>`;
+ app.append(kodeIntro);
+ const kodePages = [...kodeIntro.querySelectorAll('[data-kode-page]')];
+ const kodeDots = [...kodeIntro.querySelectorAll('.learn-shared-dots button')];
+ const kodeNext = kodeIntro.querySelector('[data-kode-next]');
+ let kodePage = 0;
+ function showKodePage(index) {
+  kodePage = index;
+  kodePages.forEach((page,i) => { page.hidden = i !== index; });
+  kodeDots.forEach((dot,i) => {
+   if (i === index) dot.setAttribute('aria-current','step');
+   else dot.removeAttribute('aria-current');
+  });
+  kodeIntro.querySelector('[data-kode-count]').textContent = '0' + (index + 1) + ' / 03';
+  kodeNext.textContent = index === kodePages.length - 1 ? 'Learn EVO →' : 'Next →';
+  kodeIntro.scrollTop = 0;
+  kodePages[index].querySelector('h2').focus({preventScroll:true});
  }
  why.onclick = () => {
-  whyPages[0].hidden = false;
-  whyPages[1].hidden = true;
-  whyDialog.showModal();
-  showWhyPage(0);
+  kodeIntro.showModal();
+  showKodePage(0);
  };
- whyDialog.querySelector('[data-why-home]').onclick = () => whyDialog.close();
- whyDialog.querySelector('[data-why-next]').onclick = () => showWhyPage(1);
- whyDialog.querySelector('[data-why-back]').onclick = () => showWhyPage(0);
- whyDialog.querySelector('[data-why-explore]').onclick = () => {
-  whyDialog.close();
-  openExplore();
+ kodeIntro.querySelector('[data-kode-back]').onclick = () => {
+  if (kodePage === 0) kodeIntro.close();
+  else showKodePage(kodePage - 1);
+ };
+ kodeDots.forEach((dot,index) => { dot.onclick = () => showKodePage(index); });
+ kodeNext.onclick = () => {
+  if (kodePage < kodePages.length - 1) {
+   showKodePage(kodePage + 1);
+   return;
+  }
+  kodeIntro.close();
+  choices.querySelector('[data-petrol-start="learn"]').click();
  };
  originalControls.append(...home.children);
  home.append(startPanel, originalControls, partners);
@@ -3445,27 +3758,39 @@ document.addEventListener('DOMContentLoaded', () => {
   window.selectKodeLearningSlide(Number(lessonSelect.value));
   syncLearnLayout();
  };
+ const liveLessonHeader = () => {
+  const appIcon = selector => app.querySelector(selector + ' svg')?.outerHTML || '';
+  return '<div class="practice-top"><button type="button" data-lesson-nav="prepBack">‹ Back</button>' +
+   '<button type="button" data-lesson-nav="methodHome" aria-label="Home">' + appIcon('.petrol-quick-home') + '</button>' +
+   '<span class="petrol-lesson-wordmark" aria-label="EVO" role="img">' + wordmark + '</span>' +
+   '<button type="button" data-lesson-nav="myRecipesButton" aria-label="My recipes">' + appIcon('#myRecipesButton') + '</button>' +
+   '<button type="button" data-lesson-nav="userSettingsButton" aria-label="Settings">' + appIcon('#userSettingsButton') + '</button></div>';
+ };
+ function connectLessonHeader(slide) {
+  slide.querySelectorAll('[data-lesson-nav]').forEach(button => {
+   button.onclick = () => by(button.dataset.lessonNav).click();
+  });
+ }
  const approvedSlide = document.createElement('section');
  approvedSlide.id = 'approvedLearnSlide';
  approvedSlide.hidden = true;
  approvedSlide.setAttribute('aria-label','Learn EVO · Meet your FB45');
  approvedSlide.innerHTML = `
-  <div class="approved-artwork">
-   <img src="petrol-v3/art/28aa239b77e9cba5.png" alt="Meet your FB45. A better cup by design. Swiss-engineered for even extraction, giving you the control to optimise every brew. Engineered for even extraction: The foundation for consistency. Designed for optimisation: Find the flavour and strength you want, using only the coffee you need. Brew smarter: Learn the technique and make every brew more intentional.">
-   <button type="button" data-approved-back>Back</button>
-   <button type="button" data-approved-home>Home</button>
-   <button type="button" data-approved-recipes>My recipes</button>
-   <button type="button" data-approved-settings>Settings</button>
-   <button type="button" data-approved-previous disabled>Previous</button>
-   <button type="button" data-open-discover>Get to know your FB45</button>
-   <button type="button" data-next-lesson>Next</button>
+  <div class="petrol-live-lesson">
+   ${liveLessonHeader()}
+   <div class="practice-kicker"><span>LEARN EVO</span><span>01 / 08</span></div>
+   <h2>Meet your FB45</h2>
+   <p class="practice-subtitle">A better cup by design.</p>
+   <ul class="petrol-meet-points">
+    <li><strong>Engineered for even extraction.</strong> Build consistency into every brew.</li>
+    <li><strong>Designed for optimisation.</strong> Find the flavour and strength you want, using only the coffee you need.</li>
+    <li><strong>Brew smarter.</strong> Learn the technique and make your first Classic.</li>
+   </ul>
+   <div class="petrol-kode-photo"><img src="petrol-v3/art/28aa239b77e9cba5.png" alt="Black KODE FB45 brewer"></div>
+   <button type="button" data-open-discover>Get to know your FB45 ›</button>
   </div>`;
  app.append(approvedSlide);
- for (const [action, target] of Object.entries({
-  back: 'prepBack', home: 'methodHome', recipes: 'myRecipesButton', settings: 'userSettingsButton'
- })) {
-  approvedSlide.querySelector('[data-approved-'+action+']').onclick = () => by(target).click();
- }
+ connectLessonHeader(approvedSlide);
  const approvedDiscover = approvedSlide.querySelector('[data-open-discover]');
  let returnFromDiscover = false;
  let discoverWasVisible = false;
@@ -3486,12 +3811,7 @@ document.addEventListener('DOMContentLoaded', () => {
    syncApprovedSlide();
   }
  };
- approvedSlide.querySelector('[data-next-lesson]').onclick = () => {
-  by('prepNext').click();
-  syncApprovedSlide();
-  by('prepTitle').setAttribute('tabindex','-1');
-  by('prepTitle').focus({preventScroll:true});
- };
+
  function returnToApprovedSlide() {
   returnFromDiscover = false;
   by('startLearning').click();
@@ -3504,6 +3824,24 @@ document.addEventListener('DOMContentLoaded', () => {
  discoverReturn.textContent = '‹ Back to Learn EVO';
  discoverReturn.hidden = true;
  discoverPanel.prepend(discoverReturn);
+ const skipDiscover = by('introSlideSkip');
+ const leaveDiscover = skipDiscover.onclick;
+ by('fb45IntroContinue').addEventListener('click', event => {
+  if (event.currentTarget.hasAttribute('data-petrol-intro-finish')) returnFromDiscover = false;
+ }, {capture:true});
+ let discoverFromHome = false;
+ homeDiscover.addEventListener('click', () => { discoverFromHome = true; }, {capture:true});
+ skipDiscover.onclick = event => {
+  if (returnFromDiscover) {
+   leaveDiscover.call(skipDiscover,event);
+   returnToApprovedSlide();
+  } else if (discoverFromHome) {
+   by('methodHome').click();
+   homeDiscover.focus();
+  } else {
+   leaveDiscover.call(skipDiscover,event);
+  }
+ };
  discoverReturn.onclick = () => {
   by('introSlideSkip').click();
   if (returnFromDiscover) returnToApprovedSlide();
@@ -3511,6 +3849,7 @@ document.addEventListener('DOMContentLoaded', () => {
  const approvedObserver = new MutationObserver(() => {
   if (returnFromDiscover && !discoverPanel.hidden) discoverWasVisible = true;
   if (returnFromDiscover && discoverWasVisible && discoverPanel.hidden) returnToApprovedSlide();
+  if (discoverPanel.hidden) discoverFromHome = false;
   discoverReturn.hidden = !returnFromDiscover;
   syncApprovedSlide();
  });
@@ -3577,9 +3916,6 @@ document.addEventListener('DOMContentLoaded', () => {
   app.classList.toggle('petrol-dilution-off', !window.kodeDilutionEnabled);
   const routeNote = by('petrolDilutionSettingsNote');
   if (routeNote) routeNote.hidden = !window.kodeDilutionEnabled;
-  const explore = choices.querySelector('[data-petrol-start="explore"]');
-  explore.querySelector('strong').textContent = window.kodeDilutionEnabled ? 'Explore brew routes' : 'Explore Foundation brews';
-  explore.querySelector('small').textContent = window.kodeDilutionEnabled ? 'Choose Foundation or Dilution.' : 'Find your strength and choose a size.';
  }
  window.syncKodeTrialMode = () => {
   syncDilution();
@@ -3592,7 +3928,10 @@ document.addEventListener('DOMContentLoaded', () => {
  meetButton.className = 'petrol-header-mark';
  meetButton.setAttribute('aria-label', 'EVO · Meet EVO');
  meetButton.innerHTML = wordmark;
- title.replaceChildren(meetButton);
+ const homeLockup = document.createElement('span');
+ homeLockup.className = 'petrol-home-lockup';
+ homeLockup.innerHTML = '<img src="kode-logo.png" alt="KODE"><span>FB45 | BREW SMARTER</span>';
+ title.replaceChildren(meetButton, homeLockup);
  meetButton.setAttribute('aria-expanded','false');
  meetButton.setAttribute('aria-controls',meet.id);
  meet.addEventListener('close', () => meetButton.setAttribute('aria-expanded','false'));
@@ -3607,6 +3946,170 @@ document.addEventListener('DOMContentLoaded', () => {
   meetButton.setAttribute('aria-expanded','true');
  };
 
+ const learnWithEvo = document.createElement('dialog');
+ learnWithEvo.id = 'petrolLearnWithEvo';
+ learnWithEvo.setAttribute('aria-labelledby', 'petrolLearnWithTitle');
+ learnWithEvo.innerHTML = `
+  <div class="petrol-learn-header">
+   <form method="dialog"><button type="submit" autofocus>‹ Back</button></form>
+   <span role="img" aria-label="EVO">${wordmark}</span>
+  </div>
+  <div class="petrol-learn-body">
+  <h2 id="petrolLearnWithTitle">Learn with EVO</h2>
+  <section data-dial-classic hidden>
+   <h3>Dial in Classic</h3>
+   <p>Did you follow the pour targets and bloom rest?</p>
+   <div class="petrol-learn-actions" role="group" aria-label="How did the technique go?">
+    <button type="button" data-technique="repeat" aria-pressed="false">I missed a target</button>
+    <button type="button" data-technique="followed" aria-pressed="false">I followed the technique</button>
+   </div>
+   <div data-classic-timing hidden>
+    <p data-classic-check></p>
+    <p class="petrol-learn-target" data-classic-target></p>
+    <div class="petrol-learn-actions" role="group" aria-label="How did your brew finish?">
+     <button type="button" data-timing="early" aria-pressed="false">Early</button>
+     <button type="button" data-timing="range" aria-pressed="false">In range</button>
+     <button type="button" data-timing="late" aria-pressed="false">Late</button>
+    </div>
+   </div>
+   <p data-classic-guidance role="status"></p>
+   <div class="petrol-learn-actions">
+    <button type="button" data-repeat-classic hidden>Brew Classic again</button>
+    <button type="button" data-find-range hidden>I’m happy with my Classic →</button>
+   </div>
+  </section>
+  <section data-strength-range hidden>
+   <h3>Taste the range</h3>
+   <p>Once Classic is dialled in, brew Delicate and Intense to taste what changing the dose does. Keep the coffee, grind, water temperature and pour the same.</p>
+   <div class="petrol-recipe-ticket petrol-reference-ticket">
+    <div class="petrol-recipe-band">Foundation strength scale</div>
+    <ol class="petrol-learn-rail" aria-label="Foundation strength scale from lightest to strongest">
+     <li style="--bean:#dfc7a5">Delicate<small>13 g</small></li>
+     <li style="--bean:#c29c72">Bright<small>13.5 g</small></li>
+     <li data-classic-reference style="--bean:#96643f" aria-label="Classic, your reference, 14 g">Classic<small>14 g</small></li>
+     <li style="--bean:#70472f">Rich<small>14.5 g</small></li>
+     <li style="--bean:#4e301f">Intense<small>15 g</small></li>
+    </ol>
+    <p class="petrol-range-constant"><strong>250 g brew water</strong> at every station</p>
+   </div>
+   <div class="petrol-endpoint-brews">
+    <div><button type="button" data-brew-endpoint="1">Brew Delicate →</button><p>A little too light? Try <strong>Bright</strong>.</p></div>
+    <div><button type="button" data-brew-endpoint="5">Brew Intense →</button><p>A little too strong? Try <strong>Rich</strong>.</p></div>
+   </div>
+   <p data-fine-dose-note hidden><small>A 0.1 g scale can measure the half-gram doses for Bright and Rich.</small></p>
+   <div class="petrol-learn-actions">
+    <button type="button" data-save-classic hidden>Save Classic</button>
+    <button type="button" data-learn-dilution hidden>Learn Dilution · Two ways to brew</button>
+   </div>
+  </section>
+  </div>`;
+ app.append(learnWithEvo);
+ const learnPart = selector => learnWithEvo.querySelector(selector);
+ const dialClassic = learnPart('[data-dial-classic]');
+ const findRange = learnPart('[data-strength-range]');
+ findRange.querySelectorAll('[data-brew-endpoint]').forEach(button => {
+  button.onclick = () => {
+   const strength = button.dataset.brewEndpoint;
+   learnWithEvo.close();
+   by('methodFoundation').click();
+   brewChoice.querySelector('[data-foundation-strength="' + strength + '"]').click();
+   window.setFoundationBrewSize(250);
+   by('choiceNext').click();
+  };
+ });
+ const timingChoices = [...learnWithEvo.querySelectorAll('[data-timing]')];
+ const classicGuidance = learnPart('[data-classic-guidance]');
+ const classicHandoff = document.createElement('div');
+ classicHandoff.className = 'petrol-learning-handoff';
+ classicHandoff.hidden = true;
+ classicHandoff.innerHTML = '<button type="button">Dial in Classic →</button>';
+ by('brewerSim').append(classicHandoff);
+ function showLearningPart(afterClassic, dialIn) {
+  dialClassic.hidden = !dialIn;
+  findRange.hidden = dialIn;
+  learnPart('[data-save-classic]').hidden = !afterClassic;
+  learnPart('[data-fine-dose-note]').hidden = window.kodeScalePrecision !== '1';
+  learnPart('[data-learn-dilution]').hidden = !window.kodeDilutionEnabled;
+ }
+ function openLearnWithEvo(afterClassic) {
+  showLearningPart(afterClassic, afterClassic);
+  const target = app.querySelector('.focus-target strong').textContent;
+  const hasTarget = /^\d+:\d+\s*[–-]\s*\d+:\d+$/.test(target);
+  learnPart('[data-classic-check]').textContent = hasTarget
+   ? 'Compare the time of the last drips with the recipe target, then taste your coffee.'
+   : 'Use the last drips and the taste of your cup to guide your next brew.';
+  learnPart('[data-classic-target]').textContent = hasTarget ? 'Target brew time · ' + target : 'Record when the last drips fall and taste your cup.';
+  const timingGroup = timingChoices[0].parentElement;
+  timingGroup.hidden = !hasTarget;
+  learnPart('[data-classic-timing]').hidden = true;
+  learnPart('[data-repeat-classic]').hidden = true;
+  learnPart('[data-find-range]').hidden = true;
+  learnWithEvo.querySelectorAll('[data-technique]').forEach(button => button.setAttribute('aria-pressed','false'));
+  timingChoices.forEach(button => button.setAttribute('aria-pressed', 'false'));
+  classicGuidance.textContent = '';
+  learnWithEvo.showModal();
+ }
+ const techniqueChoices = [...learnWithEvo.querySelectorAll('[data-technique]')];
+ techniqueChoices.forEach(button => {
+  button.onclick = () => {
+   const followed = button.dataset.technique === 'followed';
+   techniqueChoices.forEach(choice => choice.setAttribute('aria-pressed', String(choice === button)));
+   timingChoices.forEach(choice => choice.setAttribute('aria-pressed','false'));
+   const hasTarget = !timingChoices[0].parentElement.hidden;
+   learnPart('[data-classic-timing]').hidden = !followed;
+   learnPart('[data-repeat-classic]').hidden = followed && hasTarget;
+   learnPart('[data-find-range]').hidden = !followed || hasTarget;
+   classicGuidance.textContent = followed ? '' : 'Keep the grind the same. Practise the pour targets and bloom rest again.';
+  };
+ });
+ timingChoices.forEach(button => {
+  button.onclick = () => {
+   timingChoices.forEach(choice => choice.setAttribute('aria-pressed', String(choice === button)));
+   const guidance = {
+    early: 'Try grinding a little finer, then brew Classic again and taste it.',
+    range: 'Taste your Classic. If you’re happy with it as a reference, try a lighter or stronger brew.',
+    late: 'Try grinding a little coarser, then brew Classic again and taste it.'
+   };
+   classicGuidance.textContent = guidance[button.dataset.timing];
+   learnPart('[data-repeat-classic]').hidden = false;
+   learnPart('[data-find-range]').hidden = button.dataset.timing !== 'range';
+  };
+ });
+ classicHandoff.firstElementChild.onclick = () => openLearnWithEvo(true);
+ learnPart('[data-repeat-classic]').onclick = () => {
+  learnWithEvo.close();
+  by('simRestart').click();
+  by('simPlay').focus();
+ };
+ learnPart('[data-find-range]').onclick = () => {
+  showLearningPart(true, false);
+  learnPart('[data-brew-endpoint]').focus();
+ };
+ learnPart('[data-save-classic]').onclick = () => {
+  learnWithEvo.close();
+  by('saveRecipeButton').click();
+ };
+ learnPart('[data-learn-dilution]').onclick = () => {
+  if (!window.kodeDilutionEnabled) return;
+  const overview = by('petrolBrewRoutesOverview');
+  const back = overview.querySelector('.petrol-overview-back');
+  const plannerLabel = back.getAttribute('aria-label');
+  back.setAttribute('aria-label', 'Back to Learn with EVO');
+  overview.addEventListener('close', () => back.setAttribute('aria-label', plannerLabel), {once:true});
+  overview.showModal();
+ };
+ function syncClassicHandoff() {
+  classicHandoff.hidden = !window.isKodeFirstClassicBrew() || by('simPhase').textContent !== 'Brew complete' ||
+   !welcome.hidden || !prep.hidden || !brewChoice.hidden || brewSummary.hidden || app.classList.contains('inplace-dilution');
+ }
+ const classicHandoffObserver = new MutationObserver(syncClassicHandoff);
+ classicHandoffObserver.observe(by('simPhase'), {childList:true});
+ for (const element of [welcome, prep, brewChoice, brewSummary]) {
+  classicHandoffObserver.observe(element, {attributes:true,attributeFilter:['hidden']});
+ }
+ classicHandoffObserver.observe(app, {attributes:true,attributeFilter:['class']});
+ document.addEventListener('kode-path-change', syncClassicHandoff);
+
  home.addEventListener('click', event => {
   if (event.target.closest('[data-open="startLearning"]')) setCompact(false);
   const choice = event.target.closest('[data-petrol-start]')?.dataset.petrolStart;
@@ -3614,6 +4117,7 @@ document.addEventListener('DOMContentLoaded', () => {
    setCompact(false);
    by('startLearning').click();
   }
+  if (choice === 'learn-with') openLearnWithEvo(false);
   if (choice === 'explore' || (choice === 'usual' && !loadUsual())) openExplore();
   if (choice === 'recipes') {
    setCompact(read('compact'));
@@ -3754,7 +4258,7 @@ document.addEventListener('DOMContentLoaded', () => {
   dilutionJourney.hidden = !finished || !welcome.hidden || !brewChoice.hidden || !prep.hidden || brewSummary.hidden;
   dilutionSummary.hidden = dilutionJourney.hidden;
   if (dilutionJourney.hidden) return;
-  const copy = 'Dilution · ' + name + ' → ' + finished + ' · ' + by('brew_dose').value + ' g coffee · ' + by('brew_water').value + ' g water · ' + by('brew_temp').value + '°C';
+  const copy = 'Dilution · Finish at ' + finished;
   if (dilutionSummary.textContent !== copy) dilutionSummary.textContent = copy;
   const labels = ['Brew ' + name, 'Add ' + currentPlan.water + ' g water', 'Taste ' + finished];
   const step = done ? 2 : inPlace ? 1 : 0;
@@ -3815,29 +4319,41 @@ document.addEventListener('DOMContentLoaded', () => {
   const strengths = ['Tea-like','Delicate','Bright','Classic','Rich','Intense'];
   const strength = strengths[plan?.target ?? strengthIndex] ?? 'Classic';
   const signature = JSON.stringify([strength, strengthIndex, recipe.dose, recipe.water, recipe.temp, plan?.water,
-   recipe.phases.map(({label,type,total,seconds}) => [label,type,total,seconds])]);
+   recipe.phases.map(({label,type,mass,total,seconds}) => [label,type,mass,total,seconds])]);
   if (host.dataset.recipeSignature !== signature) {
    host.dataset.recipeSignature = signature;
-   host.innerHTML = '<div class="petrol-recipe-ticket"><small>Your brew ticket</small><div class="petrol-recipe-band"></div><h3></h3><div class="petrol-recipe-amounts"><div>Coffee dose<strong></strong></div><div>Brew water<strong></strong></div><div>Temperature<strong></strong></div></div><p class="petrol-recipe-dilution" hidden></p></div><h3 class="petrol-recipe-sequence-title">Brew sequence</h3><ol class="petrol-recipe-sequence"></ol>';
-   const band = host.querySelector('.petrol-recipe-band');
-   band.textContent = plan ? 'Dilution' : 'Foundation · Direct';
-   band.classList.toggle('is-dilution', !!plan);
-   host.querySelector('.petrol-recipe-ticket h3').textContent = strength;
+   const recipeInfo = live
+    ? '<p class="petrol-compact-recipe-strip"><span><strong></strong> coffee</span><span><strong></strong> brew water</span><span><strong></strong></span></p>'
+    : '<div class="petrol-recipe-ticket"><small>Your brew ticket</small><div class="petrol-recipe-band"></div><h3></h3><div class="petrol-recipe-amounts"><div>Coffee dose<strong></strong></div><div>Brew water<strong></strong></div><div>Temperature<strong></strong></div></div><p class="petrol-recipe-dilution" hidden></p></div>';
+   host.innerHTML = recipeInfo + '<h3 class="petrol-recipe-sequence-title">Brew sequence</h3><ol class="petrol-recipe-sequence"></ol>';
    const values = [recipe.dose + ' g', recipe.water + ' g', recipe.temp + '°C'];
-   host.querySelectorAll('.petrol-recipe-amounts strong').forEach((node,i) => { node.textContent = values[i]; });
-   const dilution = host.querySelector('.petrol-recipe-dilution');
-   dilution.hidden = !plan;
-   if (plan) dilution.textContent = strengths[strengthIndex] + ' → ' + strength + ' · Add ' + plan.water + ' g after brewing · About ' + Math.round(recipe.water - 2 * Number(recipe.dose) + plan.water) + ' g in cup';
+   host.querySelectorAll(':is(.petrol-compact-recipe-strip,.petrol-recipe-amounts) strong').forEach((node,i) => { node.textContent = values[i]; });
+   if (!live) {
+    const band = host.querySelector('.petrol-recipe-band');
+    band.textContent = plan ? 'Dilution' : 'Foundation · Direct';
+    band.classList.toggle('is-dilution', !!plan);
+    host.querySelector('.petrol-recipe-ticket h3').textContent = strength;
+    const dilution = host.querySelector('.petrol-recipe-dilution');
+    dilution.hidden = !plan;
+    if (plan) dilution.textContent = strengths[strengthIndex] + ' → ' + strength + ' · Add ' + plan.water + ' g water after drawdown · About ' + Math.round(recipe.water - 2 * Number(recipe.dose) + plan.water) + ' g in cup';
+   }
    const list = host.querySelector('ol');
+   const pourCount = recipe.phases.filter(phase => phase.type === 'pour').length;
+   let pourNumber = 0;
    for (const phase of recipe.phases) {
     const item = document.createElement('li');
     const copy = document.createElement('div');
     const name = document.createElement('strong');
     name.textContent = phase.label;
+    if (phase.type === 'pour') {
+     pourNumber++;
+     const label = pourCount === 1 ? 'Pour' : 'Pour ' + pourNumber;
+     name.textContent = label + ' · ' + Math.round(phase.mass) + ' g';
+    }
     copy.append(name);
     if (phase.type === 'bloom' || phase.type === 'pour') {
      const target = document.createElement('span');
-     target.textContent = 'Pour to ' + Math.round(phase.total) + ' g total';
+     target.textContent = 'To ' + Math.round(phase.total) + ' g total';
      copy.append(target);
     }
     const clock = document.createElement('b');
@@ -3845,14 +4361,6 @@ document.addEventListener('DOMContentLoaded', () => {
     list.append(item);
    }
   }
-  let ready = host.querySelector('.petrol-compact-ready');
-  if (live && !ready) {
-   ready = document.createElement('p');
-   ready.className = 'petrol-compact-ready';
-   ready.textContent = 'Ready to brew';
-   host.querySelector('ol').before(ready);
-  }
-  if (ready) ready.hidden = recipe.started;
   host.querySelectorAll('li').forEach((row,i) => {
    const phase = recipe.phases[i];
    const active = live && recipe.started && phase.active && !recipe.complete;
@@ -3980,7 +4488,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <p class="settings-speed-note">Changes to today’s brew are separate from your saved recipe.</p>`;
  const preferences = section('Brew preferences', ['settingSize', 'settingStrength', 'settingPrintSize', 'settingRemember']);
  const equipment = section('Equipment & setup', ['settingKettle', 'settingTraditionalRate']);
- equipment.insertAdjacentHTML('beforeend', '<label>Scale precision <select id="petrolScalePrecision"><option value="0.1">0.1 g increments</option><option value="1">1 g increments</option></select></label><p class="settings-speed-note" data-scale-note hidden>A 1 g scale limits strength to Delicate, Classic and Intense. EVO keeps the original recipe doses.</p>');
+ equipment.insertAdjacentHTML('beforeend', '<label>Scale precision <select id="petrolScalePrecision"><option value="0.1">0.1 g increments</option><option value="1">1 g increments</option></select></label><p class="settings-speed-note" data-scale-note hidden>A 1 g scale limits strength to Delicate, Classic and Intense. EVO rounds the dose for this brew to the nearest gram. Saved recipes keep their original doses.</p>');
  const scale = by('petrolScalePrecision');
  function syncScale(value) {
   window.kodeScalePrecision = value === '1' ? '1' : '0.1';
@@ -4005,29 +4513,42 @@ document.addEventListener('DOMContentLoaded', () => {
  equipmentSlide.id = 'learnEquipmentSlide';
  equipmentSlide.hidden = true;
  equipmentSlide.setAttribute('aria-label', 'Learn EVO · Choose your equipment · 02 of 09');
+ const gooseneckIcon = icon('<path d="M8 9h11v7a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3zM8 13C3 14 5 6 2 7m17 4c5-1 5 6 0 6M11 9V6h5v3"/>');
+ const kettleIcon = icon('<path d="M7 9h11l2 8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM7 10 2 9l4 6M8 9V6a4 4 0 0 1 8 0v3"/>');
+ const scaleIcon = icon('<rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 9h8m-8 5h8"/>');
  equipmentSlide.innerHTML = `
-  <div class="equipment-artwork">
-   <img src="petrol-v3/art/000a75d54d2ca734.png" alt="Choose your equipment. Tell EVO what you're using so guidance matches your setup. Pour guidance adapts to your kettle. 0.1 g: 5 strengths. 1 g: 3 strengths.">
-   <button type="button" data-action="back">Back</button>
-   <button type="button" data-action="home">Home</button>
-   <button type="button" data-action="recipes">My recipes</button>
-   <button type="button" data-action="settings">Settings</button>
-   <button type="button" data-choice="kettle" data-value="0" data-original>Gooseneck</button>
-   <button type="button" data-choice="kettle" data-value="1">Traditional</button>
-   <button type="button" data-choice="scale" data-value="0.1" data-original>0.1 g precision</button>
-   <button type="button" data-choice="scale" data-value="1">1 g precision</button>
-   <button type="button" data-action="why">Why does this matter?</button>
-   <button type="button" data-action="previous">Previous</button>
-   <button type="button" data-action="next">Next</button>
+  <div class="petrol-live-lesson petrol-equipment-options">
+   ${liveLessonHeader()}
+   <div class="practice-kicker"><span>LEARN EVO</span><span>02 / 08</span></div>
+   <h2>Choose your equipment</h2>
+   <p class="practice-subtitle">Tell EVO what you’re using so guidance matches your setup.</p>
+   <fieldset>
+    <legend>Kettle type</legend>
+    <div class="petrol-equipment-pair">
+     <button type="button" data-choice="kettle" data-value="0">${gooseneckIcon}Gooseneck</button>
+     <button type="button" data-choice="kettle" data-value="1">${kettleIcon}Traditional</button>
+    </div>
+    <p>Pour guidance adapts to your kettle.</p>
+   </fieldset>
+   <fieldset>
+    <legend>Scale precision</legend>
+    <div class="petrol-equipment-pair">
+     <button type="button" data-choice="scale" data-value="0.1">${scaleIcon}0.1 g precision</button>
+     <button type="button" data-choice="scale" data-value="1">${scaleIcon}1 g precision</button>
+    </div>
+    <p class="petrol-scale-summary">0.1 g: 5 strengths · 1 g: 3 strengths</p>
+   </fieldset>
+   <button type="button" data-action="why" aria-haspopup="dialog">Why does this matter?</button>
   </div>`;
  app.append(equipmentSlide);
+ connectLessonHeader(equipmentSlide);
  const equipmentHelpDialog = document.createElement('dialog');
- equipmentHelpDialog.className = 'petrol-dialog';
+ equipmentHelpDialog.className = 'petrol-dialog petrol-equipment-help';
  equipmentHelpDialog.setAttribute('aria-labelledby','equipmentHelpTitle');
  equipmentHelpDialog.innerHTML = `<form method="dialog"><button autofocus>Done</button></form>
   <h2 id="equipmentHelpTitle">Why does this matter?</h2>
   <p>Gooseneck guidance uses circular pours. Traditional kettle guidance uses a steady centre pour.</p>
-  <p>A 0.1 g scale can measure all five Classic-size strength doses. A 1 g scale can measure Delicate, Classic and Intense at 250 g. Bright and Rich need 13.5 g and 14.5 g. EVO preserves the original doses.</p>`;
+  <p>A 0.1 g scale can measure all five Classic-size strength doses. A 1 g scale can measure Delicate, Classic and Intense at 250 g. Bright and Rich need 13.5 g and 14.5 g. EVO rounds the dose for this brew to the nearest gram.</p>`;
  app.append(equipmentHelpDialog);
  const strengthPrompt = document.createElement('dialog');
  strengthPrompt.id = 'equipmentStrengthPrompt';
@@ -4063,15 +4584,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setting.value = button.dataset.value;
     setting.dispatchEvent(new Event('change', { bubbles:true }));
    }
-   refreshEquipmentSlide();
-  };
- }
- for (const [action,target] of Object.entries({
-  back:'prepBack', home:'methodHome', recipes:'myRecipesButton', settings:'userSettingsButton',
-  previous:'prepBack', next:'prepNext'
- })) {
-  equipmentSlide.querySelector('[data-action="'+action+'"]').onclick = () => {
-   by(target).click();
    refreshEquipmentSlide();
   };
  }
@@ -4370,8 +4882,8 @@ document.addEventListener('DOMContentLoaded', () => {
    '<p>See a full Classic brew before you brew for real.</p><ol class="matching-stages">'+classicStages.map(([key,title,detail]) =>
     '<li>'+matchingLessonImage(key,'')+'<div><strong>'+title+'</strong><span>'+detail+'</span></div></li>').join('')+
    '</ol><p><strong>Total brew time · 2:30–3:00</strong></p>'],
-  [grindSlide,6,'Grind and measure your coffee','Prepare for a Classic brew.',
-   '<section class="lesson-strength"><h3>Find your strength</h3><ol aria-label="Strength stations, from lightest to strongest"><li style="--bean:#dfc7a5">Delicate</li><li style="--bean:#c29c72">Bright</li><li style="--bean:#96643f" class="lesson-strength-classic">Classic<span class="lesson-strength-sr"> (this brew)</span></li><li style="--bean:#70472f">Rich</li><li style="--bean:#4e301f">Intense</li></ol><div class="petrol-strength-direction"><span>← Lighter</span><span>Stronger →</span></div><p>Start with Classic. After tasting, try a lighter or stronger station on your next brew.</p></section><section class="matching-recipe"><header><span>BREW TICKET</span><h3>Classic <small>Balanced</small></h3></header><dl><div><dt>Coffee</dt><dd>14 g</dd></div><div><dt>Brew water</dt><dd>250 g</dd></div><div><dt>Ratio</dt><dd>1:17.9</dd></div><div><dt>Target brew time</dt><dd>2:30–3:00</dd></div></dl><p><strong>Grind</strong><br>Towards the fine side of filter brewing.</p></section><ul class="matching-checklist"><li>Use fresh, newly ground coffee.</li><li>A finer grind gives a longer drawdown.</li><li>Adjust grind to stay within 2:30–3:00.</li></ul>'],
+  [grindSlide,6,'Brew your first Classic','Your reference for exploring strength.',
+   '<section class="matching-recipe"><header><h3>Classic</h3></header><dl><div><dt>Coffee dose</dt><dd>14 g</dd></div><div><dt>Brew water</dt><dd>250 g</dd></div><div><dt>Water temperature</dt><dd>94°C</dd></div></dl><p><strong>Grind</strong><br>Towards the fine side of filter brewing.</p></section><p>After the brew, check when the last drips fell and taste your Classic before exploring other strengths.</p>'],
   [groundsSlide,7,'Add and distribute the grounds','Add all the coffee first, then distribute it for an even brew.',
    '<p>Use a fresh dry filter if the practice filter is wet. Seat the filter before adding coffee.</p>'+
    matchingLessonImage('grounds','FB45 with mounded grounds, then with a level coffee bed')+
@@ -4405,11 +4917,13 @@ document.addEventListener('DOMContentLoaded', () => {
  numberedLessons.forEach((panel,index) => {
   panel.classList.add('learn-shared-navigation');
   const artwork = panel.firstElementChild;
-  const count = document.createElement('span');
-  count.className = 'learn-eight-count';
-  count.style.top = countPositions[index]+'%';
-  count.textContent = String(index+1).padStart(2,'0')+' / 08';
-  artwork.append(count);
+  if (!artwork.classList.contains('petrol-live-lesson')) {
+   const count = document.createElement('span');
+   count.className = 'learn-eight-count';
+   count.style.top = countPositions[index]+'%';
+   count.textContent = String(index+1).padStart(2,'0')+' / 08';
+   artwork.append(count);
+  }
   panel.setAttribute('aria-label',panel.getAttribute('aria-label').replace('of 09','of 08'));
 
   const footer = document.createElement('nav');
@@ -4439,7 +4953,7 @@ document.addEventListener('DOMContentLoaded', () => {
    if (step === index) dot.setAttribute('aria-current','step');
   });
   const last = index === numberedLessons.length-1;
-  const forward = addButton(footer,last?'Start your first brew →':'Next →',() => {
+  const forward = addButton(footer,last?'Start guided Classic →':index===5?'Prepare my Classic →':'Next →',() => {
    if (last) window.startKodeFirstClassicBrew();
    else by('prepNext').click();
   });
@@ -4457,7 +4971,7 @@ document.addEventListener('DOMContentLoaded', () => {
   </label>
   <label><input type="checkbox" data-settings-voice> Voice alerts</label>`);
  const routes = section('Brew routes', ['settingDilution']);
- routes.insertAdjacentHTML('beforeend', '<p id="petrolDilutionSettingsNote" class="settings-speed-note" hidden>Foundation and Dilution are available in Explore brew routes.</p>');
+ routes.insertAdjacentHTML('beforeend', '<p id="petrolDilutionSettingsNote" class="settings-speed-note" hidden>Foundation and Dilution are available in Brew with EVO.</p>');
  updateDilutionAvailability();
  form.insertBefore(display, preferences);
  form.insertBefore(routes, equipment);

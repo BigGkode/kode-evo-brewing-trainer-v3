@@ -147,19 +147,102 @@
 #kob-app #dilutionEntry .dilution-routes h3{font-size:22px!important;margin:0!important}
 #kob-app #dilutionEntry .dilution-routes p{font-size:14px!important;line-height:1.45!important;margin:0 0 5px!important}
 #kob-app #dilutionEntry .dilution-routes button{align-self:flex-start;margin:0!important;min-height:38px!important;font-size:13px!important}
-#kob-app #existingCoffeePicker{width:min(480px,calc(100vw - 24px));padding:20px;background:#fffdf7;border:1px solid #c5d2c8;border-radius:12px;color:#173f46}
-#kob-app #existingCoffeePicker>form{float:right;margin:0}
-#kob-app #existingCoffeePicker>form button{font-size:11px;padding:5px 8px;min-height:30px}
-#kob-app #existingCoffeePicker>h2{clear:both;font-size:26px;margin:10px 0}
-#kob-app #existingCoffeePicker>p{font-size:13px;line-height:1.4;margin:8px 0}
-#kob-app .existing-coffee-fields{display:grid;gap:10px;margin:15px 0}
-#kob-app .existing-coffee-fields label{display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:12px}
-#kob-app .existing-coffee-fields select{min-width:140px;padding:7px;border:1px solid #b5c7be;border-radius:5px;background:#fffdf7;color:#173f46}
-#kob-app #existingCoffeeResult{padding:10px;background:#e8eee8;border-radius:5px}
-#kob-app .existing-coffee-actions{display:flex;gap:8px;margin-top:14px}
-#kob-app .existing-coffee-actions button{flex:1;font-size:12px;min-height:38px;padding:7px 9px}
+#kob-app #existingCoffeePicker {
+ box-sizing:border-box; width:min(480px,calc(100vw - 24px)); max-height:calc(100dvh - 24px);
+ padding:18px; overflow:auto; background:var(--petrol-preview,#08292f);
+ border:1px solid #52747e; border-radius:14px; color:#fffdf7;
+}
+#kob-app #existingCoffeePicker::backdrop {background:#03171bc2}
+#kob-app #existingCoffeePicker>form {float:right; margin:0}
+#kob-app #existingCoffeePicker>form button {
+ min-height:36px; padding:4px 8px; background:transparent; color:#a9dbe5; border:1px solid #52747e;
+}
+#kob-app #existingCoffeePicker>.foundation-kicker {display:inline-block; color:#a9dbe5; margin-top:8px}
+#kob-app #existingCoffeePicker>h2 {clear:both; font-size:25px; margin:12px 0 16px; color:inherit}
+#kob-app .existing-coffee-fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+#kob-app .existing-coffee-fields label {display:grid; gap:5px; min-width:0; color:#a9dbe5; font-size:13px; font-weight:700}
+#kob-app .existing-coffee-fields select {
+ width:100%; min-width:0; min-height:44px; padding:6px 8px; border:1px solid #52747e;
+ border-radius:7px; background:var(--petrol-panel,#10343b); color:#fffdf7; color-scheme:dark; font:inherit; font-size:16px;
+}
+#kob-app #existingCoffeePicker select:focus-visible {
+ border-color:#f16b60; outline:2px solid #f16b60; outline-offset:1px;
+}
+@supports (appearance:base-select) and selector(::picker(select)) {
+ #kob-app .existing-coffee-fields select,
+ #kob-app .existing-coffee-fields select::picker(select) {appearance:base-select}
+ #kob-app .existing-coffee-fields select::picker(select) {
+  margin-block:4px; padding:4px; border:1px solid #52747e; border-radius:8px;
+  background:var(--petrol-preview,#08292f); color:#fffdf7;
+ }
+ #kob-app .existing-coffee-fields option {
+  min-block-size:40px; padding:7px 8px; border-radius:5px;
+  background:var(--petrol-preview,#08292f); color:#fffdf7;
+ }
+ #kob-app .existing-coffee-fields option:checked {font-weight:700}
+ #kob-app .existing-coffee-fields option::checkmark {color:#f16b60}
+ #kob-app .existing-coffee-fields option:is(:checked,:hover,:focus-visible,:active) {
+  background:var(--petrol-panel,#10343b);
+ }
+ #kob-app .existing-coffee-fields option:is(:hover,:focus-visible,:active) {
+  outline:2px solid #f16b60; outline-offset:-2px;
+ }
+}
+#kob-app .existing-coffee-source {position:relative; display:block}
+#kob-app .existing-coffee-source::before,
+#kob-app #existingCoffeeFinish::after {
+ content:""; display:inline-block; width:12px; height:12px; border-radius:50%; background:var(--swatch);
+}
+#kob-app .existing-coffee-source::before {
+ position:absolute; inset-inline-start:10px; top:50%; transform:translateY(-50%);
+ border:1px solid #c7e4e9; pointer-events:none;
+}
+#kob-app #existingCoffeeSource {padding-inline-start:30px}
+#kob-app .existing-coffee-strengths {border:0; min-inline-size:0; padding:0; margin:16px 0}
+#kob-app .existing-coffee-strengths legend {padding:0; color:#a9dbe5; font-size:15px; font-weight:700}
+#kob-app .existing-coffee-strengths>div {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); margin-top:6px}
+#kob-app .existing-coffee-strengths label {position:relative; text-align:center; font-size:12px; cursor:pointer}
+#kob-app .existing-coffee-strengths input {position:absolute; opacity:0; pointer-events:none}
+#kob-app .existing-coffee-strengths label span {display:grid; justify-items:center; gap:5px; padding:5px 0}
+#kob-app .existing-coffee-strengths label span::before {
+ content:""; width:24px; height:24px; border:2px solid #c7e4e9; border-radius:50%; background:var(--swatch);
+}
+#kob-app .existing-coffee-strengths input:checked+span::before {outline:2px solid #f16b60; outline-offset:2px}
+#kob-app .existing-coffee-strengths input:checked+span {font-weight:700}
+#kob-app .existing-coffee-strengths input:focus-visible+span {outline:2px solid #a9dbe5; border-radius:5px}
+#kob-app .existing-coffee-strengths input:disabled+span {color:#adc5ca; cursor:default}
+#kob-app .existing-coffee-strengths input:disabled+span::before {opacity:.4}
+#kob-app #existingCoffeeResult {
+ display:grid; grid-template-columns:1fr auto; align-items:baseline; column-gap:8px; row-gap:3px;
+ padding:12px; background:var(--petrol-paper,#f8ecd5); color:#10343b; border-radius:8px;
+}
+#kob-app #existingCoffeeResult>span:first-child {grid-column:1 / -1; font-size:12px}
+#kob-app #existingCoffeeFinish {display:flex; align-items:center; gap:8px; font-size:22px}
+#kob-app #existingCoffeeRoute {font-size:12px}
+#kob-app #existingCoffeeAddition {grid-column:1 / -1; padding-top:6px; border-top:1px dotted #a1937d}
+#kob-app #existingCoffeeResult:has(.dilution-instructions) #existingCoffeeAddition {
+ font-size:clamp(22px,6vw,30px); line-height:1.15;
+}
+#kob-app :is(#existingCoffeeResult,#petrolDilutionFlow) .dilution-instructions {
+ grid-column:1 / -1; display:grid; gap:6px; margin:8px 0 0; padding-inline-start:20px;
+ font-size:14px; line-height:1.4;
+}
+#kob-app .existing-coffee-help {margin-top:8px}
+#kob-app .existing-coffee-help details {margin:0; padding:0; border-top:1px solid #456671}
+#kob-app .existing-coffee-help summary {min-height:44px; padding:10px 0; color:#a9dbe5; text-decoration:underline}
+#kob-app .existing-coffee-help p {margin:0 0 10px; color:#fffdf7}
+#kob-app #existingCoffeeIllustration {
+ min-height:44px; padding:6px 0; background:transparent; border:0; color:#a9dbe5; text-decoration:underline;
+}
+#kob-app .existing-coffee-actions {display:grid; gap:4px; margin-top:12px}
+#kob-app .existing-coffee-actions button {min-height:44px; padding:7px 9px}
+#kob-app #existingCoffeeContinue {
+ background:var(--petrol-panel,#10343b); border:2px solid #f16b60; color:#fffdf7; font-weight:700;
+}
+#kob-app #existingCoffeeMeasured {background:transparent; border:0; color:#a9dbe5; text-decoration:underline}
+
 @media(min-width:601px){#kob-app #foundationUtilities{position:absolute!important;right:20px!important;top:16px!important}#kob-app #foundationChoice .choice-heading{padding-right:295px!important}}
-@media(max-width:600px){#kob-app #dilutionEntry{padding:15px!important}#kob-app #dilutionEntry>.dilution-routes{flex-direction:column!important}#kob-app #dilutionEntry .dilution-routes>article{padding:12px!important}#kob-app #existingCoffeePicker{padding:15px!important}#kob-app #existingCoffeePicker>h2{font-size:23px!important}#kob-app .existing-coffee-fields label{font-size:13px}#kob-app .existing-coffee-actions{flex-direction:column}#kob-app .shared-method-links>button{font-size:12px!important}}
+@media(max-width:600px){#kob-app #dilutionEntry{padding:15px!important}#kob-app #dilutionEntry>.dilution-routes{flex-direction:column!important}#kob-app #dilutionEntry .dilution-routes>article{padding:12px!important}#kob-app .shared-method-links>button{font-size:12px!important}}
 
 #kob-app #foundationChoice .foundation-cups.station-choices>button>span{color:#173f46!important;opacity:1!important}
 #kob-app #foundationChoice .foundation-cups.station-choices>button:nth-child(n+3) strong,#kob-app #foundationChoice .foundation-cups.station-choices>button:nth-child(n+3) .route-station,#kob-app #foundationChoice .foundation-cups.station-choices>button:nth-child(n+3)>span{color:#fffdf7!important;opacity:1!important}
