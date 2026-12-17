@@ -1,0 +1,940 @@
+/* Approved home: everyday brewing first; recipes live in the header. */
+#kob-app .petrol-start-panel{background:var(--petrol-preview)!important;padding:18px 18px 12px!important;width:100%;max-width:460px;}
+#kob-app .petrol-start-panel .petrol-welcome-art{display:none!important;}
+#kob-app .petrol-start-panel .petrol-hero-mark svg{width:108px!important;height:42px!important;margin:0 auto 10px!important;color:var(--petrol-blue)!important;}
+#kob-app .petrol-start-panel>h2{font:700 clamp(23px,6vw,29px)/1.15 Arial,sans-serif!important;margin:0!important;}
+#kob-app .petrol-start-panel .petrol-home-tagline{margin:9px 0 20px!important;color:var(--petrol-blue)!important;}
+#kob-app .petrol-start-panel .petrol-choices{display:grid;grid-auto-rows:1fr;gap:12px;margin:0!important;}
+#kob-app .petrol-start-panel .petrol-choices>button{display:grid!important;grid-template-columns:28px minmax(0,1fr) 16px;gap:13px;border:1px solid #6b8a91!important;border-radius:0!important;padding:12px!important;min-height:76px;background:var(--petrol-panel)!important;color:#FFFFFF!important;text-align:left;}
+#kob-app .petrol-start-panel .petrol-choices>button[data-petrol-start="explore"]{border:2px solid #CC1A25!important;}
+#kob-app .petrol-start-panel .petrol-choices>button>svg{width:26px;height:26px;color:var(--petrol-blue);}
+#kob-app .petrol-start-panel .petrol-choices>button strong{font:700 18px/1.2 Arial,sans-serif!important;}
+#kob-app .petrol-start-panel .petrol-choices>button small{font:400 13px/1.4 Arial,sans-serif!important;color:var(--petrol-blue)!important;margin-top:5px;text-transform:none;letter-spacing:0;}
+#kob-app .petrol-start-panel .petrol-home-intro-links{display:flex;justify-content:space-between;gap:14px;margin-top:22px;font-size:12px;}
+#kob-app .petrol-start-panel .petrol-home-intro-links button{text-decoration:underline;padding:0;min-height:38px;color:var(--petrol-blue);font-size:12px;}
+#kob-app .petrol-start-panel .petrol-home-purpose{color:var(--petrol-blue);font:600 14px/1.3 Arial,sans-serif;margin:12px 0 0;}
+#kob-app #evoChoicesIntroduction{position:fixed!important;inset:0!important;width:100%!important;max-width:none!important;height:100%!important;max-height:none!important;margin:0!important;padding:0!important;background:var(--petrol-preview)!important;color:#FFFFFF!important;border:0!important;border-radius:0!important;overflow-y:auto;}
+#kob-app #evoChoicesIntroduction::backdrop{background:var(--petrol-preview);}
+#evoChoicesIntroduction .ec-shell{max-width:440px;min-height:100%;margin:auto;display:flex;flex-direction:column;padding:0 18px;}
+#kob-app #evoChoicesIntroduction header{display:flex;padding:4px 0;min-height:48px;align-items:center;justify-content:space-between;border-bottom:1px solid #416169;background:var(--petrol-preview)!important;color:var(--petrol-blue)!important;}
+#kob-app #evoChoicesIntroduction button{border-radius:0;color:#FFFFFF;background:transparent;min-height:44px;}
+#kob-app #evoChoicesIntroduction header button{border:0!important;padding:0!important;font-size:13px;color:var(--petrol-blue)!important;background:transparent!important;}
+#evoChoicesIntroduction .ec-mark{display:block;width:72px;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-mark svg{width:72px;max-height:36px;}
+#evoChoicesIntroduction .ec-meta{display:flex;justify-content:space-between;margin:18px 0;color:var(--petrol-blue);font:11px Arial,sans-serif;}
+#evoChoicesIntroduction .ec-body{flex:1;}
+#kob-app #evoChoicesIntroduction h2{font:700 clamp(26px,7vw,33px)/1.12 Arial,sans-serif;margin:0 0 12px;color:#FFFFFF;}
+#evoChoicesIntroduction .ec-sub{color:var(--petrol-blue);font-size:17px;margin:0 0 24px;}
+#evoChoicesIntroduction p{font:15px/1.45 Arial,sans-serif;}
+#evoChoicesIntroduction h3{font:700 21px/1.2 Arial,sans-serif;margin:25px 0 10px;}
+#evoChoicesIntroduction .ec-ticket{padding:15px;background:var(--petrol-paper);color:var(--petrol-preview);margin:24px 0;font-size:19px;}
+#evoChoicesIntroduction .ec-ticket p{margin:10px 0 0;}
+#evoChoicesIntroduction .ec-routes>div{padding:18px 0;border-bottom:4px solid currentColor;display:grid;gap:5px;}
+#evoChoicesIntroduction .ec-routes>div:first-child{color:#CC1A25;}
+#evoChoicesIntroduction .ec-routes>div:nth-child(2){color:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-routes>div:last-child{color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-routes span{font-size:13px;color:#FFFFFF;}
+#evoChoicesIntroduction .ec-efficiency>div{position:relative;margin:20px 0;padding-bottom:18px;}
+#evoChoicesIntroduction .ec-efficiency b{float:right;}
+#evoChoicesIntroduction .ec-efficiency i{position:absolute;bottom:0;left:0;display:block;width:var(--amount);height:6px;background:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-destinations{display:flex;justify-content:space-between;gap:6px;margin:35px 0;color:var(--petrol-blue);border-bottom:2px solid;padding-bottom:15px;font-size:13px;}
+#kob-app #evoChoicesIntroduction details{padding:12px 0;margin-top:22px;font-size:13px;}
+#evoChoicesIntroduction nav{padding:18px 0;}
+#evoChoicesIntroduction nav button{width:100%;text-align:left;border:2px solid #CC1A25!important;font-weight:bold;padding:12px!important;}
+#kob-app #evoChoicesIntroduction footer{border-top:1px solid #416169;color:var(--petrol-blue);padding:15px 0;margin:0;font-size:12px;}
+#evoChoicesIntroduction header{gap:12px;}
+#evoChoicesIntroduction header button svg{width:20px;height:20px;}
+#evoChoicesIntroduction .ec-mark{margin:auto;}
+#evoChoicesIntroduction footer .brandLogos{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+#evoChoicesIntroduction footer .brandLogos img{max-height:25px;max-width:80px;}
+#evoChoicesIntroduction .ec-journey-art{position:relative;aspect-ratio:376/220;margin:18px 0 14px;}
+#evoChoicesIntroduction .ec-route-lines{position:absolute;inset:0;width:100%;height:100%;}
+#evoChoicesIntroduction .ec-route-lines path{fill:none;stroke-width:11;stroke-linecap:round;}
+#evoChoicesIntroduction .ec-vehicle{position:absolute;left:0;width:66%;height:23%;padding:6px;display:flex;align-items:center;gap:7px;background:var(--petrol-panel);border:1px solid #416169;color:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-car{top:0;color:#CC1A25;}
+#evoChoicesIntroduction .ec-bus{top:30%;}
+#evoChoicesIntroduction .ec-train{top:60%;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-vehicle>svg{width:34px;height:30px;flex-shrink:0;}
+#evoChoicesIntroduction .ec-vehicle>span{flex:1;min-width:0;border-left:1px solid #416169;padding-left:8px;}
+#evoChoicesIntroduction .ec-vehicle b{font:700 clamp(12px,3.5vw,15px)/1.15 Arial,sans-serif;white-space:nowrap;}
+#evoChoicesIntroduction .ec-vehicle small{display:block;font:11px/1.4 Arial,sans-serif;color:#FFFFFF;margin-top:3px;text-transform:none;letter-spacing:0;}
+#evoChoicesIntroduction .ec-vehicle em{font:700 17px Arial,sans-serif;padding:3px 7px;background:currentColor;position:relative;isolation:isolate;}
+#evoChoicesIntroduction .ec-vehicle em{background:var(--petrol-paper);color:var(--petrol-preview);}
+#evoChoicesIntroduction .ec-car em{background:#CC1A25;}
+#evoChoicesIntroduction .ec-train em{background:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-cup{position:absolute;right:0;top:36%;width:25%;text-align:center;color:var(--petrol-preview);font:700 12px/1.15 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-cup svg{display:block;width:25px;height:25px;margin:0 auto 4px;}
+#evoChoicesIntroduction .ec-brew-entry{position:relative;background:var(--petrol-paper);color:var(--petrol-preview);padding:10px 12px;margin-top:6px;}
+#evoChoicesIntroduction .ec-brew-entry::before,#evoChoicesIntroduction .ec-brew-entry::after{content:"";position:absolute;top:47px;width:12px;height:12px;border-radius:50%;background:var(--petrol-preview);}
+#evoChoicesIntroduction .ec-brew-entry::before{left:-6px;}
+#evoChoicesIntroduction .ec-brew-entry::after{right:-6px;}
+#evoChoicesIntroduction .ec-brew-entry h3{font:700 clamp(17px,4.6vw,20px)/1.2 Arial,sans-serif;margin:0 0 12px;padding:7px 8px;background:var(--petrol-blue);color:var(--petrol-preview);}
+#kob-app #evoChoicesIntroduction .ec-saved{padding:0!important;margin:0!important;border:1px solid #416169;}
+#evoChoicesIntroduction .ec-saved summary{min-height:42px;display:flex;align-items:center;justify-content:center;gap:8px;font:700 13px Arial,sans-serif;cursor:pointer;}
+#evoChoicesIntroduction .ec-saved summary svg{width:17px;height:17px;}
+#evoChoicesIntroduction .ec-saved>label,#evoChoicesIntroduction .ec-saved>p{padding:8px;}
+#evoChoicesIntroduction .ec-or{text-align:center;font-size:12px;margin:10px 0;padding-top:8px;border-top:1px dotted #a9a38f;}
+#evoChoicesIntroduction .ec-fields{display:grid;grid-template-columns:1fr 1.1fr .8fr;gap:8px;}
+#evoChoicesIntroduction .ec-fields label{font-size:12px;font-weight:bold;min-width:0;}
+#evoChoicesIntroduction .ec-fields label+label{border-left:1px solid #d9cfbb;padding-left:8px;}
+#evoChoicesIntroduction .ec-brew-entry select{display:block;min-height:40px;width:100%;min-width:0;background:var(--petrol-paper);color:var(--petrol-preview);font:14px Arial,sans-serif;border:1px solid #416169;border-radius:0;padding:7px 4px;margin-top:5px;}
+#evoChoicesIntroduction .ec-size-note{font-size:11px;text-align:center;margin:9px 0 0;}
+#evoChoicesIntroduction .ec-example-note{font-size:11px;color:var(--petrol-blue);margin:9px 0 0;}
+#evoChoicesIntroduction.ec-opening .ec-meta{margin:14px 0;}
+#evoChoicesIntroduction.ec-opening .ec-sub{font-size:16px;margin-bottom:0;}
+#evoChoicesIntroduction.ec-opening nav{padding:12px 0;}
+#evoChoicesIntroduction .ec-approved-journey{position:relative;margin:16px 0 18px;width:100%;}
+#evoChoicesIntroduction .ec-approved-journey img{display:block;width:100%;height:auto;aspect-ratio:591/323;}
+#evoChoicesIntroduction .ec-approved-destination{position:absolute;left:77.4%;top:48.5%;width:18%;height:13%;display:grid;place-content:center;background:#f9e9d6;color:#1C343F;text-align:center;font:700 clamp(10px,2.8vw,13px)/1.15 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-selected-ticket{position:relative;background:var(--petrol-paper);color:var(--petrol-preview);padding:9px 12px;margin:18px 0;}
+#evoChoicesIntroduction .ec-selected-ticket::before,#evoChoicesIntroduction .ec-selected-ticket::after{content:"";position:absolute;top:50px;width:12px;height:12px;border-radius:50%;background:var(--petrol-preview);}
+#evoChoicesIntroduction .ec-selected-ticket::before{left:-6px;}
+#evoChoicesIntroduction .ec-selected-ticket::after{right:-6px;}
+#evoChoicesIntroduction .ec-ticket-band{background:var(--petrol-blue);padding:6px 8px;font:700 15px/1.2 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-ticket-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0 8px;border-bottom:1px dotted #9a9a86;}
+#evoChoicesIntroduction .ec-ticket-heading>strong{font:700 23px/1.1 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-ticket-heading i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:50%;background:#96643f;}
+#evoChoicesIntroduction .ec-ticket-heading>span{font:600 12px/1.2 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-ticket-quantities{display:grid;grid-template-columns:1fr 1fr;padding:10px 0;}
+#evoChoicesIntroduction .ec-ticket-quantities>div+div{padding-left:14px;border-left:1px solid #cfc8b6;}
+#evoChoicesIntroduction .ec-ticket-quantities small{font:11px/1.2 Arial,sans-serif;letter-spacing:.4px;text-transform:uppercase;}
+#evoChoicesIntroduction .ec-ticket-quantities b{display:block;font:700 25px/1.15 Arial,sans-serif;margin-top:5px;}
+#evoChoicesIntroduction .ec-ticket-yield{font:12px/1.3 Arial,sans-serif;margin:0;border-top:1px solid #cfc8b6;padding-top:7px;}
+#evoChoicesIntroduction .ec-ticket-add{display:flex;justify-content:space-between;gap:8px;background:var(--petrol-blue);font:12px/1.3 Arial,sans-serif;padding:5px;margin-bottom:6px;}
+#evoChoicesIntroduction .ec-efficiency-title h3{font:700 24px/1.15 Arial,sans-serif;margin:20px 0 4px;}
+#evoChoicesIntroduction .ec-efficiency-title p{font:15px/1.3 Arial,sans-serif;color:var(--petrol-blue);margin:0 0 13px;}
+#evoChoicesIntroduction .ec-comparison{display:grid;gap:10px;}
+#evoChoicesIntroduction .ec-comparison-row{display:grid;grid-template-columns:54px minmax(0,1fr);align-items:center;gap:12px;border-bottom:1px solid #416169;padding:10px 0;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-comparison-row.ec-bus-row{color:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-comparison-row.ec-car-row{color:#CC1A25;}
+#kob-app #evoChoicesIntroduction .ec-transport-icon{display:block;width:54px;height:42px;overflow:hidden;}
+#evoChoicesIntroduction .ec-comparison-value{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;border-left:1px solid #416169;padding-left:12px;}
+#evoChoicesIntroduction .ec-comparison-value>span{font:700 clamp(15px,4.3vw,19px)/1.15 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-comparison-value>strong{font:700 25px/1 Arial,sans-serif;color:#FFFFFF;}
+#evoChoicesIntroduction .ec-bar-track{grid-column:1/-1;background:#ffffff20;height:8px;}
+#evoChoicesIntroduction .ec-bar-track>i{display:block;height:100%;background:currentColor;}
+#evoChoicesIntroduction .ec-efficiency-message{font:700 16px/1.35 Arial,sans-serif;margin:19px 0 9px;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-notes{font-size:12px;margin:9px 0 0;padding:8px 0;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-meta{margin:12px 0;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-sub{margin-bottom:0;font-size:16px;}
+#evoChoicesIntroduction.ec-efficiency-page nav{padding:10px 0 14px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-selected-ticket{padding:8px 12px;margin:12px 0;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-band{padding:5px 8px;font-size:14px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-heading{padding:7px 0 6px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-heading>strong{font-size:21px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-quantities{padding:7px 0;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-quantities b{font-size:23px;margin-top:3px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-yield{padding-top:5px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-efficiency-title h3{margin-top:12px;font-size:22px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-efficiency-title p{font-size:14px;margin-bottom:10px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-comparison{gap:6px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-comparison-row{padding:7px 0;}
+#kob-app #evoChoicesIntroduction.ec-efficiency-page .ec-transport-icon{height:35px;}
+#evoChoicesIntroduction.ec-efficiency-page .ec-efficiency-message{font-size:15px;margin:13px 0 5px;}
+#evoChoicesIntroduction.ec-annual-page .ec-meta{margin:12px 0;}
+#evoChoicesIntroduction.ec-annual-page .ec-sub{font-size:15px;line-height:1.3;margin:0;}
+#evoChoicesIntroduction.ec-annual-page .ec-selected-ticket{margin:13px auto;width:90%;padding:7px 10px;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-band{padding:4px 7px;font-size:13px;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-heading{padding:6px 0;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-heading>strong{font-size:21px;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-quantities{padding:7px 0;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-quantities b{font-size:23px;margin-top:3px;}
+#evoChoicesIntroduction.ec-annual-page .ec-ticket-yield{padding-top:5px;font-size:11px;}
+#evoChoicesIntroduction .ec-annual-inputs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;}
+#evoChoicesIntroduction .ec-annual-inputs label{border:1px solid #99C4E0;padding:7px;font:700 12px/1.2 Arial,sans-serif;min-width:0;}
+#kob-app #evoChoicesIntroduction .ec-annual-inputs input{display:block;width:100%;min-width:0;min-height:36px;background:var(--petrol-blue);color:var(--petrol-preview);font:700 22px/1.1 Arial,sans-serif;border:0;border-radius:0;margin-top:6px;padding:5px;}
+#evoChoicesIntroduction .ec-annual-title{font:700 21px/1.2 Arial,sans-serif;margin:16px 0 7px;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-annual-row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;align-items:center;border-bottom:1px solid #78969a;padding:10px 0;}
+#kob-app #evoChoicesIntroduction .ec-annual-row .ec-transport-icon{width:70px;height:43px;}
+#evoChoicesIntroduction .ec-annual-row>div{border-left:1px solid #99C4E0;padding-left:13px;}
+#evoChoicesIntroduction .ec-annual-row strong{display:block;font:700 30px/1.1 Arial,sans-serif;}
+#evoChoicesIntroduction .ec-annual-row span{display:block;color:var(--petrol-blue);font:600 12px/1.3 Arial,sans-serif;margin-top:3px;}
+#evoChoicesIntroduction .ec-annual-note{font:11px/1.3 Arial,sans-serif;text-align:center;margin:10px 0 4px;}
+#kob-app #evoChoicesIntroduction .ec-annual-details{font-size:12px;text-align:center;margin:0;padding:5px 0;}
+#evoChoicesIntroduction .ec-annual-details p{text-align:left;font-size:12px;}
+#evoChoicesIntroduction .ec-annual-message{font:700 18px/1.25 Arial,sans-serif;margin:13px 0 0;}
+#evoChoicesIntroduction.ec-annual-page nav{padding:12px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-meta{margin:12px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-sub{font-size:16px;line-height:1.25;margin:0;}
+#evoChoicesIntroduction.ec-lighter-page h2{font-size:29px;margin-bottom:8px;}
+#evoChoicesIntroduction .ec-lighter-art{display:flex;align-items:center;justify-content:center;gap:17px;color:var(--petrol-blue);height:82px;margin:5px 0;}
+#evoChoicesIntroduction .ec-lighter-art svg{width:50px;height:58px;stroke-width:1.2;}
+#evoChoicesIntroduction .ec-lighter-art>b{font:400 23px Arial,sans-serif;color:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-plus-stations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;margin:23px 0 19px;}
+#evoChoicesIntroduction .ec-plus-stations::before{content:"";position:absolute;top:15px;left:12%;right:12%;height:2px;background:var(--petrol-blue);}
+#kob-app #evoChoicesIntroduction .ec-plus-stations button{position:relative;display:grid;justify-items:center;gap:8px;border:0;padding:0;background:transparent;color:#FFFFFF;font:600 12px/1.2 Arial,sans-serif;min-height:56px;}
+#evoChoicesIntroduction .ec-plus-stations i{display:block;width:30px;height:30px;background:var(--petrol-blue);border:2px solid var(--petrol-blue);border-radius:50%;}
+#evoChoicesIntroduction .ec-plus-stations button:first-child i{background:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-plus-stations button[aria-pressed=true] i{outline:2px solid #CC1A25;outline-offset:3px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-selected-ticket{margin:10px 0 9px;padding:7px 10px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-band{padding:5px 7px;font-size:14px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-heading{padding:7px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-heading>strong{font-size:23px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-heading>span{font-size:11px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-quantities{grid-template-columns:1fr 1fr 1fr;padding:8px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-quantities>div+div{padding-left:10px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-ticket-quantities b{font-size:22px;white-space:nowrap;margin-top:4px;}
+#evoChoicesIntroduction .ec-lighter-price{font:600 14px/1.3 Arial,sans-serif;color:var(--petrol-blue);text-align:center;margin:10px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-annual-title{margin:13px 0 5px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-annual-row{padding:8px 0;}
+#evoChoicesIntroduction.ec-lighter-page .ec-annual-evo strong{font-size:25px;}
+#evoChoicesIntroduction.ec-lighter-page .ec-annual-note{font-size:11px;text-align:left;line-height:1.35;margin:9px 0 3px;}
+#kob-app #evoChoicesIntroduction .ec-lighter-details{padding:6px 0;margin:0;font-size:12px;}
+#evoChoicesIntroduction .ec-lighter-details p{font-size:12px;}
+#evoChoicesIntroduction.ec-lighter-page nav{padding:12px 0;}
+#evoChoicesIntroduction.ec-purpose-page .ec-meta{margin:12px 0;}
+#evoChoicesIntroduction.ec-purpose-page .ec-sub{font:700 18px/1.25 Arial,sans-serif;margin:0;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-purpose-art{width:100%;max-width:300px;margin:14px auto 10px;color:var(--petrol-blue);}
+#kob-app #evoChoicesIntroduction .ec-purpose-art svg{display:block;width:100%;height:124px;}
+#evoChoicesIntroduction .ec-purpose-section{border-top:1px solid #78969a;padding:14px 0;}
+#evoChoicesIntroduction .ec-purpose-section h3{font:700 27px/1.1 Arial,sans-serif;margin:0 0 8px;color:var(--petrol-paper);}
+#evoChoicesIntroduction .ec-purpose-section p{font:15px/1.35 Arial,sans-serif;margin:7px 0 0;}
+#evoChoicesIntroduction .ec-purpose-section .ec-purpose-lead{font-weight:700;color:var(--petrol-blue);}
+#evoChoicesIntroduction .ec-purpose-close{border-top:1px solid #78969a;padding-top:15px;font:700 31px/1.1 Arial,sans-serif;margin:0;color:var(--petrol-paper);}
+#evoChoicesIntroduction.ec-purpose-page nav{padding:18px 0 14px;}
+@media(max-height:750px){#evoChoicesIntroduction.ec-purpose-page h2{font-size:28px;}#kob-app #evoChoicesIntroduction.ec-purpose-page .ec-purpose-art svg{height:100px;}#evoChoicesIntroduction.ec-purpose-page .ec-purpose-art{margin:10px auto;}#evoChoicesIntroduction.ec-purpose-page .ec-purpose-section{padding:12px 0;}#evoChoicesIntroduction.ec-purpose-page .ec-purpose-section h3{font-size:25px;}#evoChoicesIntroduction.ec-purpose-page .ec-purpose-close{font-size:28px;}}
+@media(max-height:750px){#evoChoicesIntroduction.ec-lighter-page h2{font-size:26px;}#evoChoicesIntroduction .ec-lighter-art{height:65px;}#evoChoicesIntroduction .ec-lighter-art svg{height:48px;width:43px;}#evoChoicesIntroduction.ec-lighter-page .ec-annual-row{padding:6px 0;}#evoChoicesIntroduction.ec-lighter-page .ec-ticket-quantities b{font-size:20px;}#evoChoicesIntroduction .ec-plus-stations{margin:18px 0 13px;}}
+@media(max-height:750px){#evoChoicesIntroduction.ec-annual-page h2{font-size:27px;}#evoChoicesIntroduction.ec-annual-page .ec-selected-ticket{margin:10px auto;}#evoChoicesIntroduction.ec-annual-page .ec-annual-row{padding:7px 0;}#evoChoicesIntroduction.ec-annual-page .ec-annual-message{font-size:16px;margin-top:8px;}#evoChoicesIntroduction.ec-annual-page .ec-annual-title{margin-top:12px;font-size:20px;}}
+@media(max-height:750px){#evoChoicesIntroduction.ec-efficiency-page .ec-selected-ticket{margin:12px 0;}#evoChoicesIntroduction.ec-efficiency-page h2{font-size:27px;}#evoChoicesIntroduction.ec-efficiency-page .ec-comparison{gap:6px;}#evoChoicesIntroduction.ec-efficiency-page .ec-efficiency-message{margin-top:13px;}#evoChoicesIntroduction.ec-efficiency-page .ec-ticket-quantities{padding:8px 0;}}
+@media(max-height:750px){#evoChoicesIntroduction.ec-opening h2{font-size:27px;}#evoChoicesIntroduction.ec-opening .ec-journey-art{max-height:200px;margin:12px 0;}#evoChoicesIntroduction.ec-opening .ec-brew-entry{padding:11px;}#evoChoicesIntroduction.ec-opening .ec-meta{margin:10px 0;}}
+@media(max-height:750px){#kob-app .petrol-start-panel{padding-top:12px!important;}#kob-app .petrol-start-panel .petrol-hero-mark svg{height:34px!important;margin-bottom:6px!important;}#kob-app .petrol-start-panel .petrol-home-tagline{margin-bottom:14px!important;}#kob-app .petrol-start-panel .petrol-choices{gap:9px;}#kob-app .petrol-start-panel .petrol-choices>button{min-height:70px;padding:10px!important;}#kob-app .petrol-start-panel .petrol-home-intro-links{margin-top:14px;}}
+
+/* One shared phone-height composition for the six approved Choices screens.
+   Keep overflow available for accessibility; never crop content to hide it. */
+#kob-app #evoChoicesIntroduction .ec-shell{position:relative;display:grid;grid-template-rows:46px 30px minmax(min-content,1fr) 60px 38px;height:100dvh;min-height:100dvh;width:100%;max-width:440px;padding:0 16px;box-sizing:border-box;gap:0;}
+#kob-app #evoChoicesIntroduction .ec-shell>header{height:46px;min-height:46px;padding:0;gap:10px;box-sizing:border-box;}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-meta{height:30px;display:flex;align-items:center;margin:0;font:11px/1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-body{min-height:0;padding:0;margin:0;}
+#kob-app #evoChoicesIntroduction .ec-body>h2{font:700 28px/1.08 Arial,sans-serif;letter-spacing:-.5px;margin:6px 0 8px;}
+#kob-app #evoChoicesIntroduction .ec-body>.ec-sub{font:500 15px/1.25 Arial,sans-serif;margin:0 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-shell>nav{display:flex;align-items:center;padding:7px 0;margin:0;height:60px;}
+#kob-app #evoChoicesIntroduction .ec-shell>nav>button{box-sizing:border-box;min-height:46px;width:100%;margin:0;padding:10px 12px!important;font:700 14px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-shell>footer{height:38px;min-height:38px;box-sizing:border-box;padding:7px 0;margin:0;font:11px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction footer .brandLogos{height:24px;gap:10px;}
+#kob-app #evoChoicesIntroduction footer :is(p,span){margin:0;padding:0;font-size:10px;}
+#kob-app #evoChoicesIntroduction footer .brandLogos img{max-height:24px;max-width:72px;object-fit:contain;}
+
+/* Opening: retain the supplied transport artwork at its own proportions. */
+#kob-app #evoChoicesIntroduction .ec-approved-journey{width:100%;margin:12px 0;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry{padding:10px 12px;margin:0;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry h3{font:700 18px/1.2 Arial,sans-serif;margin:0 0 10px;padding:6px 7px;}
+#kob-app #evoChoicesIntroduction .ec-saved summary{min-height:40px;font-size:13px;}
+#kob-app #evoChoicesIntroduction .ec-or{font:12px/1.2 Arial,sans-serif;margin:8px 0;padding-top:7px;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry select{min-height:38px;margin-top:5px;font-size:14px;padding:7px 4px;}
+#kob-app #evoChoicesIntroduction .ec-size-note{margin:7px 0 0;font:11px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-example-note{margin:8px 0 0;font:11px/1.25 Arial,sans-serif;}
+
+/* Compact ticket landmarks stay consistent from efficiency to EVO+. */
+#kob-app #evoChoicesIntroduction .ec-selected-ticket{width:100%;padding:7px 10px;margin:10px 0 12px;}
+#kob-app #evoChoicesIntroduction .ec-ticket-band{padding:4px 7px;font:700 14px/1.15 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-ticket-heading{padding:6px 0;gap:8px;}
+#kob-app #evoChoicesIntroduction .ec-ticket-heading>strong{font:700 21px/1.1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-ticket-heading>span{font:600 11px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-ticket-quantities{padding:6px 0;}
+#kob-app #evoChoicesIntroduction .ec-ticket-quantities small{font:11px/1.1 Arial,sans-serif;letter-spacing:0;text-transform:uppercase;}
+#kob-app #evoChoicesIntroduction .ec-ticket-quantities b{font:700 23px/1.1 Arial,sans-serif;margin-top:3px;}
+#kob-app #evoChoicesIntroduction .ec-ticket-yield{padding-top:5px;margin:0;font:11px/1.25 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-ticket-add{font:11px/1.2 Arial,sans-serif;padding:4px;margin-bottom:5px;}
+#kob-app #evoChoicesIntroduction .ec-selected-ticket::before,#kob-app #evoChoicesIntroduction .ec-selected-ticket::after{top:42px;}
+
+/* Efficiency: full-width proportional bars, never reduced text to make room. */
+#kob-app #evoChoicesIntroduction .ec-efficiency-title h3{font:700 22px/1.15 Arial,sans-serif;margin:13px 0 3px;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-title p{font:14px/1.2 Arial,sans-serif;margin:0 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-comparison{gap:7px;}
+#kob-app #evoChoicesIntroduction .ec-comparison-row{padding:8px 0;grid-template-columns:54px minmax(0,1fr);}
+#kob-app #evoChoicesIntroduction .ec-comparison-value{gap:6px;}
+#kob-app #evoChoicesIntroduction .ec-comparison-value>span{font:700 17px/1.15 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-comparison-value>strong{font:700 25px/1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-comparison-row .ec-transport-icon{height:35px;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-message{font:700 15px/1.3 Arial,sans-serif;margin:16px 0 6px;}
+
+/* Annual comparison and the two lighter routes use identical result rows. */
+#kob-app #evoChoicesIntroduction .ec-annual-inputs{gap:8px;}
+#kob-app #evoChoicesIntroduction .ec-annual-inputs label{padding:6px;font:700 11px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-annual-inputs input{font:700 22px/1.1 Arial,sans-serif;min-height:34px;height:34px;padding:4px;margin-top:5px;}
+#kob-app #evoChoicesIntroduction .ec-annual-title{font:700 21px/1.15 Arial,sans-serif;margin:12px 0 5px;}
+#kob-app #evoChoicesIntroduction .ec-annual-row{padding:8px 0;grid-template-columns:65px minmax(0,1fr);gap:10px;}
+#kob-app #evoChoicesIntroduction .ec-annual-row .ec-transport-icon{height:38px;width:62px;}
+#kob-app #evoChoicesIntroduction .ec-annual-row>div{padding-left:12px;}
+#kob-app #evoChoicesIntroduction .ec-annual-row strong{font:700 29px/1.05 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-annual-evo strong{font-size:25px;}
+#kob-app #evoChoicesIntroduction .ec-annual-row span{font:600 12px/1.2 Arial,sans-serif;margin-top:3px;}
+#kob-app #evoChoicesIntroduction .ec-annual-note{font:11px/1.25 Arial,sans-serif;margin:8px 0 3px;}
+#kob-app #evoChoicesIntroduction .ec-annual-message{font:700 17px/1.2 Arial,sans-serif;margin:11px 0 0;}
+#kob-app #evoChoicesIntroduction .ec-lighter-art{height:65px;margin:5px 0;}
+#kob-app #evoChoicesIntroduction .ec-lighter-art svg{width:45px;height:49px;}
+#kob-app #evoChoicesIntroduction .ec-plus-stations{margin:20px 0 14px;}
+#kob-app #evoChoicesIntroduction .ec-plus-stations button{min-height:54px;font-size:12px;}
+#kob-app #evoChoicesIntroduction .ec-lighter-price{font:600 14px/1.25 Arial,sans-serif;margin:9px 0;}
+
+/* Optional comparison details open over the page, preserving the six-slide fit. */
+#kob-app #evoChoicesIntroduction :is(.ec-efficiency-notes,.ec-annual-details,.ec-lighter-details){font:12px/1.3 Arial,sans-serif;padding:5px 0;margin:0;}
+#kob-app #evoChoicesIntroduction :is(.ec-efficiency-notes,.ec-annual-details,.ec-lighter-details)[open]{position:absolute;z-index:5;inset:25% 16px 100px;padding:16px;background:var(--petrol-panel);border:1px solid var(--petrol-blue);overflow:auto;text-align:left;}
+#kob-app #evoChoicesIntroduction :is(.ec-efficiency-notes,.ec-annual-details,.ec-lighter-details)[open] summary{padding-bottom:12px;border-bottom:1px solid #416169;}
+#kob-app #evoChoicesIntroduction .ec-saved[open]{position:absolute;z-index:5;top:26%;left:16px;right:16px;padding:14px!important;background:var(--petrol-paper);max-height:52%;overflow:auto;}
+
+/* Purpose: artwork and sections are sized together with the rest of Choices. */
+#kob-app #evoChoicesIntroduction .ec-purpose-art{margin:0 auto 8px;max-width:330px;}
+#kob-app #evoChoicesIntroduction .ec-purpose-art svg{height:130px;}
+#kob-app #evoChoicesIntroduction .ec-purpose-section{padding:12px 0;}
+#kob-app #evoChoicesIntroduction .ec-purpose-section h3{font:700 25px/1.1 Arial,sans-serif;margin:0 0 7px;}
+#kob-app #evoChoicesIntroduction .ec-purpose-section p{font:15px/1.3 Arial,sans-serif;margin:6px 0 0;}
+#kob-app #evoChoicesIntroduction .ec-purpose-close{font:700 29px/1.05 Arial,sans-serif;padding-top:13px;margin:0;}
+#kob-app #evoChoicesIntroduction:is(.ec-annual-page,.ec-lighter-page) .ec-annual-row{padding:6px 0;}
+#kob-app #evoChoicesIntroduction:is(.ec-annual-page,.ec-lighter-page) .ec-annual-row strong{font-size:28px;line-height:1;}
+#kob-app #evoChoicesIntroduction:is(.ec-annual-page,.ec-lighter-page) .ec-annual-row span{font-size:12px;line-height:1.15;margin-top:2px;}
+#kob-app #evoChoicesIntroduction .ec-annual-evo>div{display:flex;align-items:center;gap:10px;}
+#kob-app #evoChoicesIntroduction .ec-annual-evo strong{font-size:24px!important;white-space:nowrap;}
+#kob-app #evoChoicesIntroduction .ec-annual-evo span{max-width:150px;}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-annual-note{display:inline-block;width:calc(100% - 115px);vertical-align:top;margin:8px 0 0;text-align:left;}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-annual-details{display:inline-block;width:110px;vertical-align:top;margin:7px 0 0;font-size:11px;}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-annual-details[open]{display:block;width:auto;}
+
+@media(max-height:750px){
+ #kob-app #evoChoicesIntroduction .ec-shell{grid-template-rows:44px 26px minmax(min-content,1fr) 54px 30px;padding:0 14px;}
+ #kob-app #evoChoicesIntroduction .ec-shell>header{height:44px;min-height:44px;}
+ #kob-app #evoChoicesIntroduction .ec-shell>.ec-meta{height:26px;}
+ #kob-app #evoChoicesIntroduction .ec-shell>footer{height:30px;min-height:30px;padding:3px 0;}
+ #kob-app #evoChoicesIntroduction .ec-shell>nav{height:54px;padding:4px 0;}
+ #kob-app #evoChoicesIntroduction .ec-body>h2{font-size:26px;margin-top:4px;}
+ #kob-app #evoChoicesIntroduction .ec-body>.ec-sub{font-size:14px;margin-bottom:8px;}
+ #kob-app #evoChoicesIntroduction .ec-approved-journey{margin:9px 0;}
+ #kob-app #evoChoicesIntroduction .ec-selected-ticket{margin:8px 0 10px;}
+ #kob-app #evoChoicesIntroduction .ec-annual-row{padding:7px 0;}
+ #kob-app #evoChoicesIntroduction .ec-annual-message{font-size:16px;margin-top:8px;}
+ #kob-app #evoChoicesIntroduction .ec-lighter-art{height:36px;margin:3px 0;}
+ #kob-app #evoChoicesIntroduction .ec-lighter-art svg{height:34px;width:36px;}
+ #kob-app #evoChoicesIntroduction.ec-lighter-page .ec-lighter-price{margin:6px 0;}
+ #kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-title{margin-top:8px;}
+ #kob-app #evoChoicesIntroduction .ec-plus-stations{margin:15px 0 10px;}
+ #kob-app #evoChoicesIntroduction .ec-purpose-art svg{height:90px;}
+ #kob-app #evoChoicesIntroduction .ec-purpose-section{padding:10px 0;}
+ #kob-app #evoChoicesIntroduction .ec-purpose-section h3{font-size:23px;}
+ #kob-app #evoChoicesIntroduction .ec-purpose-close{font-size:27px;}
+}
+
+/* Runtime fitting measures this flow against the reserved body track. */
+#kob-app #evoChoicesIntroduction .ec-shell{grid-template-rows:44px 26px minmax(0,1fr) 56px 32px;height:100dvh;min-height:0;}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-body{height:100%;min-height:0;overflow:visible;}
+#kob-app #evoChoicesIntroduction .ec-flow{display:flow-root;transform-origin:top left;}
+#kob-app #evoChoicesIntroduction .ec-flow>h2{font:700 28px/1.05 Arial,sans-serif;letter-spacing:-.4px;margin:4px 0 7px;}
+#kob-app #evoChoicesIntroduction .ec-flow>.ec-sub{font:500 15px/1.2 Arial,sans-serif;margin:0 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-shell>header{height:44px;min-height:44px;}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-meta{height:26px;}
+#kob-app #evoChoicesIntroduction .ec-shell>nav{height:56px;padding:5px 0;}
+#kob-app #evoChoicesIntroduction .ec-shell>footer{height:32px;min-height:32px;padding:4px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-flow>h2{font-size:26px;margin:2px 0 6px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-flow>.ec-sub{font-size:14px;margin-bottom:7px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-selected-ticket{padding:6px 9px;margin:8px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-ticket-heading{padding:5px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-ticket-quantities{padding:5px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-ticket-quantities b{font-size:22px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-ticket-yield{padding-top:4px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-title{font-size:20px;margin:9px 0 4px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-row{padding:5px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-row strong{font-size:27px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-row .ec-transport-icon{height:32px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-row>div{min-height:32px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-evo>div{min-height:32px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-note{margin:5px 0 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-annual-message{font-size:16px;margin:8px 0 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-lighter-art{height:33px;margin:2px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-lighter-art svg{height:32px;width:34px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-lighter-price{margin:5px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-plus-stations{margin:12px 0 10px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-purpose-art{margin:8px auto 6px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-purpose-art svg{height:83px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-purpose-section{padding:9px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-purpose-section h3{font-size:23px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-purpose-close{font-size:27px;padding-top:10px;}
+
+/* One fixed comparison continues from the example into the overview. */
+#kob-app #evoChoicesIntroduction .ec-options-table{background:var(--petrol-paper);color:var(--petrol-preview);padding:9px 10px;margin:13px 0;}
+#kob-app #evoChoicesIntroduction .ec-options-table table{width:100%;border-collapse:collapse;font:13px/1.25 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-options-table thead{background:var(--petrol-blue);}
+#kob-app #evoChoicesIntroduction .ec-options-table th,#kob-app #evoChoicesIntroduction .ec-options-table td{padding:8px 5px;border-bottom:1px solid #cfc8b6;text-align:right;font-variant-numeric:tabular-nums;}
+#kob-app #evoChoicesIntroduction .ec-options-table th:first-child{text-align:left;}
+#kob-app #evoChoicesIntroduction .ec-options-table tbody th{font-weight:600;}
+#kob-app #evoChoicesIntroduction .ec-options-table td:last-child{font-weight:700;font-size:16px;}
+#kob-app #evoChoicesIntroduction .ec-options-table .ec-selected-option{background:#99C4E04d;}
+#kob-app #evoChoicesIntroduction .ec-options-table p{font:12px/1.3 Arial,sans-serif;margin:8px 0 0;}
+#kob-app #evoChoicesIntroduction .ec-overview-options{display:grid;grid-template-columns:40px repeat(4,minmax(0,1fr));align-items:center;gap:3px;background:var(--petrol-blue);color:var(--petrol-preview);padding:3px 6px;margin:12px 0;}
+#kob-app #evoChoicesIntroduction .ec-overview-options>b{font-size:14px;}
+#kob-app #evoChoicesIntroduction .ec-overview-options button{font:12px/1.2 Arial,sans-serif;border:0!important;padding:4px 2px!important;min-height:44px;color:var(--petrol-preview);background:transparent;}
+#kob-app #evoChoicesIntroduction .ec-overview-options button[aria-pressed=true]{text-decoration:underline;text-decoration-color:#CC1A25;text-decoration-thickness:3px;text-underline-offset:5px;font-weight:700;}
+#kob-app #evoChoicesIntroduction .ec-overview-result p{margin:0;padding:9px 0;border-bottom:1px solid #78969a;}
+#kob-app #evoChoicesIntroduction .ec-overview-result strong{display:block;font:700 23px/1.15 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-overview-result span{font:14px/1.25 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-continuity{font:12px/1.3 Arial,sans-serif;color:var(--petrol-blue);margin:10px 0 4px;}
+#kob-app #evoChoicesIntroduction.ec-overview-page .ec-flow>h2{font-size:28px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-options-table th,#kob-app #evoChoicesIntroduction.ec-tight .ec-options-table td{padding:6px 5px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-options-table{margin:9px 0;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-overview-result strong{font-size:21px;}
+#kob-app #evoChoicesIntroduction.ec-purpose-page .ec-purpose-close{font-size:23px;line-height:1.15;color:#CC1A25;}
+#kob-app #evoChoicesIntroduction .ec-options-table thead th{font-size:12px;line-height:1.2;}
+#kob-app #evoChoicesIntroduction .ec-options-table td{font-weight:700;font-size:16px;}
+#kob-app #evoChoicesIntroduction .ec-cost-detail-table{width:100%;border-collapse:collapse;font:12px/1.3 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-cost-detail-table th,#kob-app #evoChoicesIntroduction .ec-cost-detail-table td{padding:7px 4px;border-bottom:1px solid #416169;text-align:right;}
+#kob-app #evoChoicesIntroduction .ec-cost-detail-table th:first-child{text-align:left;}
+#kob-app #evoChoicesIntroduction .ec-options-table td>strong{display:block;color:var(--petrol-preview);font:700 19px/1.1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-savings-percent{display:block;color:#CC1A25;font:700 12px/1.2 Arial,sans-serif;margin-top:4px;white-space:nowrap;}
+#kob-app #evoChoicesIntroduction .ec-options-table tbody td{padding-top:9px;padding-bottom:9px;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-options-table tbody td{padding-top:7px;padding-bottom:7px;}
+#kob-app #evoChoicesIntroduction .ec-classic-tealike-line{margin:12px auto 0;text-align:center;width:100%;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-strength-line-title{font:600 13px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-two-stations{display:flex;align-items:center;width:70%;margin:8px auto;}
+#kob-app #evoChoicesIntroduction .ec-two-stations i{display:block;width:18px;height:18px;border-radius:50%;background:var(--petrol-paper);flex-shrink:0;}
+#kob-app #evoChoicesIntroduction .ec-two-stations i:last-child{background:var(--petrol-blue);}
+#kob-app #evoChoicesIntroduction .ec-two-stations span{display:block;flex:1;height:4px;background:var(--petrol-blue);}
+#kob-app #evoChoicesIntroduction .ec-classic-tealike-line figcaption{font:12px/1.25 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction.ec-tight .ec-classic-tealike-line{margin-top:8px;}
+#kob-app #evoChoicesIntroduction .ec-dynamic-journey{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;}
+#kob-app #evoChoicesIntroduction .ec-dynamic-journey text{fill:var(--petrol-preview);font:700 17px Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-dynamic-journey .ec-fixed-label{fill:#FFFFFF;font:400 18px Arial,sans-serif;}
+/* Explain the example before offering personal recipe input. */
+#kob-app #evoChoicesIntroduction .ec-opening-explanation{font-size:17px;line-height:1.4;margin:18px 0 12px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-opening-prompt{font-size:15px;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-reference-choice{display:grid;gap:8px;text-align:left;width:100%;min-height:86px;padding:13px;margin:12px 0;background:#FFF1E1;color:#1C343F;border:1px solid #99C4E0;border-radius:0;font:14px/1.3 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-reference-choice strong{font-size:17px}
+#kob-app #evoChoicesIntroduction .ec-reference-choice[aria-pressed=true]{outline:2px solid #CC1A25;outline-offset:-2px}
+#kob-app #evoChoicesIntroduction.ec-personal-page .ec-saved{border:0!important;background:transparent}
+#kob-app #evoChoicesIntroduction.ec-personal-page .ec-saved>summary{justify-content:flex-start;color:#99C4E0;text-decoration:underline;font-size:14px}
+#kob-app #evoChoicesIntroduction.ec-personal-page .ec-saved[open]{background:#FFF1E1;color:#1C343F}
+#kob-app #evoChoicesIntroduction.ec-personal-page .ec-saved[open]>summary{color:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-personal-current{font-size:12px;color:#99C4E0;margin:7px 0 16px;overflow-wrap:anywhere}
+#kob-app #evoChoicesIntroduction.ec-personal-page .ec-annual-inputs{margin:10px 0 18px}
+#kob-app #evoChoicesIntroduction .ec-recreate{margin:15px 0;font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-recreate>summary{cursor:pointer;color:#99C4E0;min-height:36px}
+#kob-app #evoChoicesIntroduction .ec-recreate[open]{position:absolute;inset:0;z-index:6;margin:0;padding:16px;background:#FFF1E1;color:#1C343F;overflow:auto}
+#kob-app #evoChoicesIntroduction .ec-recreate[open]>summary{color:#1C343F;font-weight:700;margin-bottom:16px}
+#kob-app #evoChoicesIntroduction .ec-recreate[open] .ec-fields{margin-top:10px}
+#kob-app #evoChoicesIntroduction .ec-recreate[open] .ec-size-note{color:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-annual-context{font-size:13px;color:#99C4E0;margin:8px 0 14px}
+#kob-app #evoChoicesIntroduction .ec-discovery-sub{font-weight:700;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-discovery-intro{font-size:14px;line-height:1.3;margin:0 0 10px}
+#kob-app #evoChoicesIntroduction.ec-overview-page .ec-plus-stations{margin:12px 0 7px}
+#kob-app #evoChoicesIntroduction.ec-overview-page .ec-plus-stations i{background:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-discovery-help{font-size:12px;line-height:1.25;color:#99C4E0;margin:0 0 10px}
+#kob-app #evoChoicesIntroduction .ec-discovery-savings{margin:8px 0;padding:9px 10px}
+#kob-app #evoChoicesIntroduction .ec-discovery-savings h3{font-size:17px;color:#1C343F;margin:9px 0 5px}
+#kob-app #evoChoicesIntroduction .ec-discovery-saving{display:grid;grid-template-columns:70px minmax(0,1fr) 65px;gap:7px;align-items:center;padding:9px 0;border-bottom:1px solid #c4c6b3;color:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-discovery-saving strong{font-size:27px;line-height:1.1}
+#kob-app #evoChoicesIntroduction .ec-discovery-saving>span{font-size:12px;line-height:1.2}
+#kob-app #evoChoicesIntroduction .ec-discovery-saving .ec-savings-percent{font-size:12px;text-align:right;margin:0}
+#kob-app #evoChoicesIntroduction .ec-discovery-savings>p{font-size:12px;margin:8px 0 0;color:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-discovery-assumptions{font-size:12px;color:#99C4E0;margin:7px 0}
+#kob-app #evoChoicesIntroduction .ec-discovery-details{margin:3px 0;font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-discovery-details>summary{min-height:30px;cursor:pointer;color:#99C4E0;font-weight:600}
+#kob-app #evoChoicesIntroduction .ec-discovery-details[open]{position:absolute;inset:0;z-index:6;padding:12px;margin:0;background:#1C343F;overflow:auto}
+#kob-app #evoChoicesIntroduction .ec-discovery-details[open]>summary{margin-bottom:12px}
+#kob-app #evoChoicesIntroduction .ec-discovery-close{font-size:13px;font-weight:600;margin:10px 0 0;padding-top:9px;border-top:1px solid #52747e}
+@media(max-height:750px){#kob-app #evoChoicesIntroduction .ec-discovery-intro{font-size:13px;margin-bottom:7px}#kob-app #evoChoicesIntroduction .ec-discovery-saving{padding:7px 0}#kob-app #evoChoicesIntroduction .ec-discovery-savings{margin:5px 0}#kob-app #evoChoicesIntroduction .ec-discovery-close{margin-top:6px;padding-top:6px}}
+#kob-app #evoChoicesIntroduction .ec-approved-destination{z-index:1;}
+#kob-app #evoChoicesIntroduction h3.ec-favourite-heading{font:700 19px/1.2 Arial,sans-serif;color:#FFFFFF;background:transparent;padding:0;margin:12px 0 9px;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry>.ec-saved{border:0!important;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry>.ec-saved>summary{justify-content:flex-start;min-height:36px;padding:7px 8px;background:var(--petrol-blue);color:var(--petrol-preview);font-size:14px;}
+#kob-app #evoChoicesIntroduction .ec-brew-entry::before,#kob-app #evoChoicesIntroduction .ec-brew-entry::after{top:43px;}
+#kob-app #evoChoicesIntroduction.ec-tight h3.ec-favourite-heading{margin:9px 0 7px;font-size:18px;}
+#kob-app #evoChoicesIntroduction .ec-ticket-outside{color:#FFFFFF;font-size:16px;margin:8px 0 6px}
+#kob-app #evoChoicesIntroduction .ec-ticket-badge{float:right;font-size:11px;border:1px solid currentColor;padding:0 4px}
+#kob-app #evoChoicesIntroduction .ec-finish-strip{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#99C4E0;color:#1C343F;margin-top:7px;padding:6px;font-size:11px}
+#kob-app #evoChoicesIntroduction .ec-finish-strip b{display:block;font-size:21px;line-height:1.1}
+#kob-app #evoChoicesIntroduction .ec-finish-strip>span:last-child{text-align:right}
+#kob-app #evoChoicesIntroduction .ec-unified-stations h3{color:#99C4E0;font-size:15px;margin:7px 0}
+#kob-app #evoChoicesIntroduction .ec-unified-stations .ec-plus-stations{margin:6px 0}
+#kob-app #evoChoicesIntroduction .ec-classic-tealike-line{margin:7px 0}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions{font-size:12px;color:#99C4E0;margin:8px 0}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions summary{cursor:pointer;min-height:28px}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]{position:absolute;inset:0;z-index:7;background:#1C343F;padding:14px;overflow:auto}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-row{padding-block:6px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-row strong{font-size:27px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-row span{font-size:12px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-title{margin:8px 0 5px;font-size:20px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-lighter-details[open]{position:absolute;inset:0;z-index:7;background:#1C343F;padding:14px;overflow:auto}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-lighter-details[open]>summary{margin-bottom:12px}
+#kob-app #evoChoicesIntroduction .ec-subsection-back{display:block;color:#99C4E0;background:transparent;border:1px solid #52747e;border-radius:0;min-height:38px;padding:7px 10px;margin:8px 0 14px;font-size:14px}
+#kob-app #evoChoicesIntroduction details:not([open])>.ec-subsection-back{display:none}
+#kob-app #evoChoicesIntroduction .ec-research{font:13px/1.3 Arial,sans-serif;margin:6px 0;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-research button{display:inline;color:#99C4E0;background:transparent;border:0;padding:4px 0;text-decoration:underline;font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-taste-invitation{font:13px/1.25 Arial,sans-serif;margin:5px 0;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-research-details[open]{position:absolute;inset:0;background:#1C343F;border:1px solid #99C4E0;z-index:9;padding:14px;overflow:auto}
+#kob-app #evoChoicesIntroduction .ec-research-details a{color:#99C4E0}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-evo{display:none}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-lighter-price{font-size:12px;margin:5px 0}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-ticket-outside{margin-top:6px}
+#kob-app #evoChoicesIntroduction .ec-ticket-quantities{grid-template-columns:repeat(3,minmax(0,1fr))}
+#kob-app #evoChoicesIntroduction [data-back]{grid-column:1;white-space:nowrap}
+#kob-app #evoChoicesIntroduction .ec-shell>header{display:grid;grid-template-columns:46px 24px 1fr 86px 1fr 24px 24px;gap:5px;align-items:center}
+#kob-app #evoChoicesIntroduction [data-home]{grid-column:2}
+#kob-app #evoChoicesIntroduction .ec-mark{grid-column:4}
+#kob-app #evoChoicesIntroduction [data-external="myRecipesButton"]{grid-column:6}
+#kob-app #evoChoicesIntroduction [data-external="userSettingsButton"]{grid-column:7}
+#kob-app #evoChoicesIntroduction .ec-story-efficiency h3{font-size:21px;color:#FFFFFF;margin:8px 0 3px}
+#kob-app #evoChoicesIntroduction .ec-story-efficiency>p{font-size:12px;color:#99C4E0;margin:0 0 5px}
+#kob-app #evoChoicesIntroduction .ec-efficiency-endpoints{display:flex;justify-content:space-between;margin-left:60px;color:#99C4E0;font-size:10px}
+#kob-app #evoChoicesIntroduction .ec-story-score{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;margin:5px 0 9px}
+#kob-app #evoChoicesIntroduction .ec-story-score svg{width:48px;height:33px}
+#kob-app #evoChoicesIntroduction .ec-story-score>div{display:grid;grid-template-columns:1fr auto;gap:4px}
+#kob-app #evoChoicesIntroduction .ec-story-score span{font-size:14px;font-weight:700}
+#kob-app #evoChoicesIntroduction .ec-story-score b{font-size:21px;line-height:1}
+#kob-app #evoChoicesIntroduction .ec-score-track{grid-column:1/-1;height:8px;background:#345860;overflow:hidden}
+#kob-app #evoChoicesIntroduction .ec-score-track i{display:block;height:100%;background:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-score-bus i{background:#FFF1E1}
+#kob-app #evoChoicesIntroduction .ec-score-car i{background:#CC1A25}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey{margin:9px 0;max-height:200px}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey img{max-height:200px;object-fit:contain}
+#kob-app #evoChoicesIntroduction .ec-ticket-count{font-size:12px;color:#99C4E0;margin:3px 0 6px}
+#kob-app #evoChoicesIntroduction .ec-cost-name{color:#FFFFFF;font-weight:700;font-size:12px}
+#kob-app #evoChoicesIntroduction .ec-cost-row strong{margin:3px 0}
+#kob-app #evoChoicesIntroduction .ec-cost-row .ec-extra-cost{color:#CC1A25;font-weight:700}
+#kob-app #evoChoicesIntroduction :is(.ec-lighter-details,.ec-research-details)[open]{inset:0;padding:16px;background:#1C343F;border:1px solid #52747e;text-align:left;font:15px/1.45 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-simple-facts h3{font:700 23px/1.2 Arial,sans-serif;color:#FFFFFF;margin:14px 0 6px}
+#kob-app #evoChoicesIntroduction .ec-simple-facts h4{font:700 16px/1.2 Arial,sans-serif;color:#99C4E0;margin:20px 0 6px}
+#kob-app #evoChoicesIntroduction .ec-simple-facts p{font:15px/1.4 Arial,sans-serif;margin:6px 0 12px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-simple-facts dl{margin:8px 0}
+#kob-app #evoChoicesIntroduction .ec-simple-facts dl>div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #345860}
+#kob-app #evoChoicesIntroduction .ec-simple-facts dd{font-weight:700;margin:0;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-simple-facts .ec-fact-note{font-size:12px;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-calculation-detail{position:static!important;inset:auto!important;border:0!important;background:transparent!important;padding:8px 0!important;margin-top:15px;font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-calculation-detail>summary{min-height:36px;color:#99C4E0;cursor:pointer}
+#kob-app #evoChoicesIntroduction .ec-calculation-detail p{font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-research{font:14px/1.35 Arial,sans-serif;margin:8px 0 5px}
+#kob-app #evoChoicesIntroduction .ec-research strong{display:block;font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;margin:0 0 5px}
+#kob-app #evoChoicesIntroduction .ec-research>span{display:block;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-research button{font-family:Arial,sans-serif;font-size:13px;min-height:30px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page h2{font:700 30px/1.08 Arial,sans-serif;margin-bottom:9px}
+#kob-app #evoChoicesIntroduction .ec-possibilities{font:15px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 6px}
+#kob-app #evoChoicesIntroduction .ec-research-quiet{margin:0 0 8px}
+#kob-app #evoChoicesIntroduction .ec-research-quiet button{font-size:12px;min-height:30px;text-align:left}
+#kob-app #evoChoicesIntroduction.ec-personal-story h2{font:700 34px/1.05 Arial,sans-serif;margin:7px 0 10px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction.ec-personal-story h2 span{color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-personal-discovery{font:14px/1.35 Arial,sans-serif;margin:0 0 5px}
+#kob-app #evoChoicesIntroduction .ec-mellow-journey{margin:10px 0 16px;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-mellow-journey svg{display:block;width:100%;height:134px}
+#kob-app #evoChoicesIntroduction .ec-mellow-journey figcaption{display:flex;justify-content:space-between;color:#FFFFFF;font:12px/1.1 Arial,sans-serif;margin:-20px 3px 0}
+#kob-app #evoChoicesIntroduction .ec-personal-invitation h3{font:700 22px/1.15 Arial,sans-serif;margin:0 0 7px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-personal-invitation p{font:16px/1.3 Arial,sans-serif;margin:0;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-personal-author{font:14px/1.2 Arial,sans-serif;margin:15px 0 12px}
+#kob-app #evoChoicesIntroduction .ec-personal-author small{display:block;font:11px/1.3 Arial,sans-serif;margin-top:3px;color:#99C4E0;text-transform:none;letter-spacing:0}
+#kob-app #evoChoicesIntroduction .ec-personal-research{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;border-block:1px solid #52747e;padding:12px 0;margin:0 0 12px}
+#kob-app #evoChoicesIntroduction .ec-personal-research>b{font:700 40px/1 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-personal-research p{font:12px/1.3 Arial,sans-serif;margin:0 0 4px}
+#kob-app #evoChoicesIntroduction .ec-personal-research button{font:12px/1.3 Arial,sans-serif;text-decoration:underline;color:#99C4E0;border:0;background:transparent;min-height:28px;padding:2px 0}
+#kob-app #evoChoicesIntroduction .ec-personal-philosophy{font:700 15px/1.35 Arial,sans-serif;margin:0}
+#kob-app #evoChoicesIntroduction .ec-personal-philosophy span{color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-my-stop{font:14px/1.3 Arial,sans-serif;color:#99C4E0;margin:7px 0 9px}
+#kob-app #evoChoicesIntroduction .ec-ticket-outside:has(.ec-route-map-link){display:flex;align-items:center;justify-content:space-between;gap:8px}
+#kob-app #evoChoicesIntroduction .ec-ticket-outside .ec-route-map-link{margin:0;flex-shrink:0;white-space:nowrap;font:12px Arial,sans-serif;min-height:32px}
+#kob-app #evoChoicesIntroduction .ec-journey-stations{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;padding-top:20px;margin:4px 0 7px}
+#kob-app #evoChoicesIntroduction .ec-journey-stations:before{content:'';position:absolute;left:10%;right:10%;top:34px;height:2px;background:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-journey-stations button,#kob-app #evoChoicesIntroduction .ec-fixed-start{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 0 5px;min-width:0;border:0;background:transparent;color:#FFFFFF;font:11px/1.2 Arial,sans-serif;border-radius:0;min-height:60px}
+#kob-app #evoChoicesIntroduction .ec-journey-stations i{display:block;width:28px;height:28px;box-sizing:border-box;flex-shrink:0;background:#99C4E0;border:2px solid #99C4E0;border-radius:50%;z-index:1}
+#kob-app #evoChoicesIntroduction .ec-fixed-start i{background:#4e301f;border-color:#FFF1E1}
+#kob-app #evoChoicesIntroduction .ec-fixed-start small{position:absolute;top:-19px;color:#99C4E0;font:700 9px Arial,sans-serif;letter-spacing:.7px}
+#kob-app #evoChoicesIntroduction .ec-journey-stations button[aria-pressed=true] i{outline:3px solid #CC1A25;outline-offset:2px}
+#kob-app #evoChoicesIntroduction .ec-journey-stations button[aria-pressed=true] span{font-weight:700;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-ticket-outside .ec-journey-link{display:inline-flex;align-items:center;gap:5px;font-weight:700;min-height:36px;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-journey-link svg{width:20px;height:20px;flex-shrink:0}
+#kob-app #evoChoicesIntroduction .ec-journey-hint{font:12px/1.3 Arial,sans-serif;color:#99C4E0;margin:4px 0 7px}
+#kob-app #evoChoicesIntroduction .ec-compare-method{position:static;margin:9px 0 0;font:13px/1.35 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-compare-method>summary{cursor:pointer;color:#99C4E0;min-height:32px}
+#kob-app #evoChoicesIntroduction .ec-compare-method[open]{position:absolute;inset:0;z-index:3;background:#1C343F;padding:14px;overflow:auto}
+#kob-app #evoChoicesIntroduction .ec-compare-method[open]>summary{position:sticky;top:0;background:#1C343F;padding:8px 0 12px;border-bottom:1px solid #52747e}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-lighter-details[open]>.ec-subsection-back{position:sticky;top:0;background:#1C343F;z-index:2;margin:5px 0 10px;min-height:36px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-options-table{padding:9px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-options-table th,#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-options-table td{padding:8px 5px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-options-table p{font:11px/1.25 Arial,sans-serif;margin:8px 0 0}
+#kob-app #evoChoicesIntroduction .ec-compare-open{display:block;min-height:32px;padding:4px 0;border:0;background:transparent;color:#99C4E0;font:700 12px Arial,sans-serif;text-decoration:underline}
+#kob-app #evoChoicesIntroduction .ec-compare-panel{position:absolute;inset:76px 16px 38px;z-index:10;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:8px 0;background:#1C343F;box-sizing:border-box;overflow:hidden;font:14px/1.35 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-compare-panel>h3{font:700 22px/1.15 Arial,sans-serif;margin:4px 0 8px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-compare-content{min-height:0;overflow:auto}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-options-table{margin:0;padding:9px}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-options-table :is(th,td){padding:9px 5px;font-size:13px}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-options-table strong{font-size:19px}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-savings-percent{font-size:11px;margin-top:4px}
+#kob-app #evoChoicesIntroduction .ec-compare-controls{display:grid;gap:9px;padding-top:8px;background:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-compare-controls button{min-height:36px;border:0;background:transparent;color:#99C4E0;font:13px Arial,sans-serif;text-align:left;padding:5px 0}
+#kob-app #evoChoicesIntroduction .ec-compare-controls .ec-compare-return{min-height:44px;border:2px solid #CC1A25;text-align:center;color:#FFFFFF;font-weight:700;border-radius:0}
+#kob-app #evoChoicesIntroduction.ec-comparing .ec-shell>nav{visibility:hidden}
+@media(max-height:750px){#kob-app #evoChoicesIntroduction .ec-compare-panel{inset:70px 14px 30px}#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-options-table :is(th,td){padding:7px 5px}}
+@media(max-height:750px){#kob-app #evoChoicesIntroduction.ec-personal-story h2{font-size:31px}#kob-app #evoChoicesIntroduction .ec-mellow-journey svg{height:112px}#kob-app #evoChoicesIntroduction .ec-personal-author{margin:10px 0}#kob-app #evoChoicesIntroduction .ec-personal-research{padding:9px 0}}
+
+/* Comparison replaces the slide inside the reserved phone grid. */
+#kob-app #evoChoicesIntroduction.ec-comparing .ec-shell>.ec-body,#kob-app #evoChoicesIntroduction.ec-comparing .ec-shell>nav{display:none!important}
+#kob-app #evoChoicesIntroduction .ec-compare-panel{position:relative;inset:auto;grid-column:1;grid-row:3 / 5;min-height:0;height:100%;width:100%;margin:0}
+
+#kob-app #evoChoicesIntroduction .ec-personal-philosophy+.ec-personal-invitation{margin-top:18px}
+
+/* Annual ticket: efficiency first, additional costs prominent, baseline quiet. */
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket .ec-annual-row{padding:12px 0;grid-template-columns:62px minmax(0,1fr);gap:12px}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket .ec-cost-name{font:700 13px/1.2 Arial,sans-serif;color:#99C4E0;margin:0 0 4px}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket strong{font:700 27px/1.12 Arial,sans-serif;margin:0;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket .ec-efficient-evo strong{font-size:23px;max-width:245px}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-baseline-note{font:11px/1.35 Arial,sans-serif;color:#99C4E0;margin:9px 0 4px}
+@media(max-width:380px){#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket strong{font-size:24px}#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket .ec-efficient-evo strong{font-size:21px}}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-efficient-ticket .ec-efficient-evo strong{font-size:clamp(14px,4vw,17px);line-height:1.25;white-space:nowrap;max-width:none;letter-spacing:-.2px}
+/* Keep the opening Choices screen within the phone frame. */
+#kob-app #evoChoicesIntroduction.ec-opening .ec-shell{display:grid;height:100%;max-height:100%;min-height:0;box-sizing:border-box;grid-template-rows:50px 26px minmax(0,1fr) 56px 32px}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-body{height:auto;min-height:0}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-shell>nav,#kob-app #evoChoicesIntroduction.ec-opening .ec-shell>footer{box-sizing:border-box}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey{max-height:180px;margin:8px 0}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey img{max-height:180px;width:100%;object-fit:contain}
+
+#kob-app #evoChoicesIntroduction .ec-direct-recipe-impact section{border-top:1px solid #52747e;padding:12px 0}
+#kob-app #evoChoicesIntroduction .ec-direct-recipe-impact h3{font-size:20px;margin:0 0 7px;color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-direct-recipe-impact section>div{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#99C4E0}
+#kob-app #evoChoicesIntroduction .ec-direct-recipe-impact p{font-size:18px;font-weight:bold;margin:8px 0}
+#kob-app #evoChoicesIntroduction .ec-direct-recipe-impact small{font-size:12px;line-height:1.4;color:#99C4E0}
+
+/* Single phone viewport; only expanded detail content may scroll. */
+#kob-app #evoChoicesIntroduction{inset:0!important;height:100%!important;max-height:100%!important;overflow:hidden!important;background:#1C343F!important;--petrol-preview:#1C343F;--petrol-panel:#1C343F;--petrol-blue:#99C4E0;--petrol-paper:#FFF1E1}
+#kob-app #evoChoicesIntroduction .ec-shell{display:grid!important;height:100%!important;max-height:100%!important;min-height:0!important;box-sizing:border-box!important;grid-template-rows:50px 30px minmax(0,1fr) 56px 36px!important}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-body{height:auto!important;min-height:0!important;overflow:auto;position:relative}
+#kob-app #evoChoicesIntroduction .ec-shell>header,#kob-app #evoChoicesIntroduction .ec-shell>nav,#kob-app #evoChoicesIntroduction .ec-shell>footer{box-sizing:border-box!important;min-height:0!important}
+#kob-app #evoChoicesIntroduction .ec-shell>footer{height:36px!important;padding:4px 0!important}
+#kob-app #evoChoicesIntroduction .ec-flow h2,#kob-app #evoChoicesIntroduction .ec-flow h3{color:#FFFFFF}
+#kob-app #evoChoicesIntroduction .ec-flow>.ec-sub,#kob-app #evoChoicesIntroduction .ec-meta{color:#99C4E0}
+#kob-app #evoChoicesIntroduction.ec-annual-page .ec-ticket-band{background:#CC1A25!important;color:#FFFFFF!important}
+#kob-app #evoChoicesIntroduction .ec-ticket-badge{display:flex;align-items:center;border:0;padding:0;width:46px;height:20px;color:inherit}
+#kob-app #evoChoicesIntroduction .ec-ticket-badge svg{width:46px;height:20px}
+#kob-app #evoChoicesIntroduction footer .brandLogos img{filter:brightness(0) invert(1)}
+#kob-app #evoChoicesIntroduction .ec-approved-journey{max-height:170px!important;margin:8px 0!important}
+#kob-app #evoChoicesIntroduction .ec-approved-journey img{width:100%;height:auto;max-height:170px!important;object-fit:contain}
+
+#kob-app #evoChoicesIntroduction .ec-score-train .ec-score-track i{background:#99C4E0!important}
+#kob-app #evoChoicesIntroduction .ec-score-bus .ec-score-track i{background:#FFF1E1!important}
+#kob-app #evoChoicesIntroduction .ec-score-car .ec-score-track i{background:#CC1A25!important}
+#kob-app #evoChoicesIntroduction .ec-score-track{background:#46616C!important}
+#kob-app #evoChoicesIntroduction .ec-flow h2,#kob-app #evoChoicesIntroduction .ec-flow h3,#kob-app #evoChoicesIntroduction .ec-story-score span,#kob-app #evoChoicesIntroduction .ec-story-score b{color:#FFFFFF!important}
+
+/* Keep the approved artwork at the content width and constrain the modal grid. */
+html:has(#evoChoicesIntroduction[open]),body:has(#evoChoicesIntroduction[open]){overflow:hidden!important}
+#kob-app #evoChoicesIntroduction{width:100vw!important;height:100dvh!important;max-height:100dvh!important;min-height:0!important;min-width:0!important;box-sizing:border-box!important;overflow:hidden!important}
+#kob-app #evoChoicesIntroduction .ec-shell{width:100%!important;min-width:0!important;grid-template-columns:minmax(0,1fr)!important}
+#kob-app #evoChoicesIntroduction .ec-shell>*{min-width:0!important;max-width:100%;}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-body{overflow-x:hidden;overflow-y:auto;}
+#kob-app #evoChoicesIntroduction .ec-flow{width:100%;min-width:0;overflow-wrap:break-word;}
+#kob-app #evoChoicesIntroduction .ec-approved-journey{width:100%;max-height:none!important;margin:8px 0!important;}
+#kob-app #evoChoicesIntroduction .ec-approved-journey img{width:100%!important;height:auto!important;max-height:none!important;object-fit:initial;}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-efficient-evo strong{white-space:normal;}
+
+/* Branding links retain their 44px targets inside a fully reserved footer. */
+#kob-app #evoChoicesIntroduction .ec-shell{grid-template-rows:50px 30px minmax(0,1fr) 56px 52px!important;}
+#kob-app #evoChoicesIntroduction .ec-shell>footer{height:52px!important;padding:4px 0!important;}
+#kob-app #evoChoicesIntroduction footer .brandLogos{height:44px;margin:0;padding:0;flex-wrap:nowrap;}
+#kob-app #evoChoicesIntroduction footer .brandLogos a{height:44px;min-height:44px;display:flex;align-items:center;}
+
+/* Cost editing occupies the content area without scaling or showing the slide behind it. */
+#kob-app #evoChoicesIntroduction .ec-body:has(.ec-cost-assumptions[open]) .ec-flow{display:contents;zoom:1!important;}
+#kob-app #evoChoicesIntroduction .ec-body:has(.ec-cost-assumptions[open]) .ec-flow>*:not(.ec-cost-assumptions){display:none!important;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]{position:absolute;inset:0;margin:0;padding:12px 0;display:flex;flex-direction:column;gap:20px;border:0;overflow-y:auto;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary{font-size:0;list-style:none;min-height:30px;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary::after{content:'Coffee cost';font:700 26px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary::-webkit-details-marker{display:none;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs label{font:700 15px/1.3 Arial,sans-serif;padding:0;border:0;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs input{height:48px;min-height:48px;margin-top:7px;padding:10px;font-size:22px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>[data-sub-back]{order:2;margin:4px 0 0;min-height:46px;border:2px solid #CC1A25;color:#FFFFFF;font:700 15px Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction:has(.ec-cost-assumptions[open]) .ec-shell>nav{visibility:hidden;}
+
+#kob-app #evoChoicesIntroduction .ec-recipe-basis{font:700 13px/1.3 Arial,sans-serif;color:#99C4E0;margin:12px 0 8px;}
+
+/* Expanded explanations replace the slide within the reserved content area. */
+#kob-app #evoChoicesIntroduction .ec-body:has(.ec-flow>details[open]) .ec-flow{display:contents;zoom:1!important;}
+#kob-app #evoChoicesIntroduction .ec-body:has(.ec-flow>details[open]) .ec-flow>*:not(details[open]){display:none!important;}
+#kob-app #evoChoicesIntroduction .ec-body .ec-flow>details[open]:not(.ec-cost-assumptions){position:absolute!important;inset:0!important;width:100%;height:100%;box-sizing:border-box;margin:0!important;padding:12px 16px!important;background:#1C343F!important;border:0!important;overflow-x:hidden;overflow-y:auto;}
+#kob-app #evoChoicesIntroduction:has(.ec-flow>details[open]) .ec-shell>nav{visibility:hidden;}
+
+/* Compact cost form: related bag fields together, one completion action below. */
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]{display:block;padding:12px 0;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary{margin:0 0 10px;padding:0;border:0;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-cost-help{font:15px/1.4 Arial,sans-serif;color:#99C4E0;margin:0 0 24px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs label:last-child{grid-column:1/-1;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs input{height:46px;min-height:46px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>[data-cost-done]{display:block;width:100%;min-height:46px;margin:26px 0 0;padding:10px;border:2px solid #CC1A25;color:#FFFFFF;font:700 15px Arial,sans-serif;}
+
+/* Make personalising the comparison an explicit action beneath the ticket. */
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions:not([open])>summary{display:block;list-style:none;padding:0;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions:not([open])>summary::-webkit-details-marker{display:none;}
+#kob-app #evoChoicesIntroduction .ec-cost-entry{display:flex;align-items:center;justify-content:center;min-height:44px;padding:9px 12px;border:1px solid #99C4E0;color:#FFFFFF;font:700 15px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-cost-current{display:block;margin:7px 0 0;color:#99C4E0;font:12px/1.3 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary>span{display:none;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>summary::after{content:'Your coffee use';}
+
+/* KODE cost controls: petrol surfaces, blue rules, white values, red action. */
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs label{color:#FFFFFF;font:700 14px/1.3 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs input{background:#1C343F!important;color:#FFFFFF!important;border:1px solid #99C4E0!important;border-radius:0;box-shadow:none;font:700 22px/1.2 Arial,sans-serif;padding:10px 12px;caret-color:#99C4E0;color-scheme:dark;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-annual-inputs input:focus-visible{outline:2px solid #99C4E0;outline-offset:3px;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open] .ec-cost-help{font-weight:400;}
+#kob-app #evoChoicesIntroduction .ec-cost-assumptions[open]>[data-cost-done]{background:#1C343F;border-color:#CC1A25;}
+
+#kob-app #evoChoicesIntroduction .ec-efficiency-intro{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-bh-context{border-bottom:1px solid #416169;padding-bottom:16px;margin-bottom:16px;}
+#kob-app #evoChoicesIntroduction .ec-bh-context a{color:#99C4E0;font:14px/1.4 Arial,sans-serif;text-decoration:underline;}
+
+/* Opening story: familiar and competition routes, with the BH evidence in view. */
+#kob-app #evoChoicesIntroduction .ec-history-routes{margin:18px 0;display:grid;gap:18px;}
+#kob-app #evoChoicesIntroduction .ec-history-route{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;}
+#kob-app #evoChoicesIntroduction .ec-history-route>div{min-width:0;}
+#kob-app #evoChoicesIntroduction .ec-history-route h3{font:700 19px/1.2 Arial,sans-serif;margin:0 0 4px;}
+#kob-app #evoChoicesIntroduction .ec-history-route p{font:13px/1.3 Arial,sans-serif;color:#99C4E0;margin:0 0 8px;}
+#kob-app #evoChoicesIntroduction .ec-history-route strong{font:700 15px/1.2 Arial,sans-serif;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-history-line{height:7px;width:78%;background:#FFF1E1;margin:0 0 7px;}
+#kob-app #evoChoicesIntroduction .ec-history-competition .ec-history-line{width:100%;background:#CC1A25;}
+#kob-app #evoChoicesIntroduction .ec-bh-quote{margin:20px 0;padding:10px 0 10px 14px;border-left:3px solid #CC1A25;}
+#kob-app #evoChoicesIntroduction .ec-bh-quote p{font:700 17px/1.35 Arial,sans-serif;color:#FFFFFF;margin:0 0 9px;}
+#kob-app #evoChoicesIntroduction .ec-bh-quote cite{font:13px/1.35 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-bh-quote a{color:#99C4E0;text-decoration:underline;}
+#kob-app #evoChoicesIntroduction .ec-bh-quote small{display:block;position:static;letter-spacing:0;text-transform:none;font:11px/1.35 Arial,sans-serif;color:#99C4E0;margin-top:7px;}
+#kob-app #evoChoicesIntroduction .ec-history-alternative h3{font:700 20px/1.2 Arial,sans-serif;margin:0 0 6px;}
+#kob-app #evoChoicesIntroduction .ec-history-alternative p{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:0;}
+
+#kob-app #evoChoicesIntroduction .ec-history-evidence{margin:12px 0 0;color:#99C4E0;font:700 13px/1.3 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-history-evidence>summary{min-height:36px;cursor:pointer;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence h3{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;margin:22px 0 9px;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence p{font:14px/1.45 Arial,sans-serif;color:#FFFFFF;margin:0 0 12px;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence a{color:#99C4E0;font:14px/1.4 Arial,sans-serif;text-decoration:underline;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence table{border-collapse:collapse;width:100%;font:12px/1.35 Arial,sans-serif;margin:14px 0;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence th{text-align:left;color:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence :is(th,td){padding:9px 3px;border-bottom:1px solid #416169;}
+#kob-app #evoChoicesIntroduction .ec-source-evidence .ec-source-note{font-size:12px;color:#99C4E0;}
+
+/* Give the BH quotation prominence by consolidating the surrounding copy. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>.ec-sub{font:14px/1.35 Arial,sans-serif;margin-bottom:12px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-routes{margin:14px 0;gap:14px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote{margin:18px 0;padding:10px 0 10px 14px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote p{font:700 21px/1.3 Arial,sans-serif;margin:0 0 12px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-alternative h3{font-size:20px;}
+
+/* Preserve the historical introduction and larger quotation; recover space in route spacing. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-routes{margin:12px 0;gap:12px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-route p{margin-bottom:5px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote{margin:14px 0;padding-block:8px;}
+
+#kob-app #evoChoicesIntroduction .ec-history-footnote{font:11px/1.35 Arial,sans-serif;color:#99C4E0;margin:8px 0;}
+
+/* Lead with the coffee-dose consequence, retaining the approved transport icons. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-dose-comparison{display:block;margin:18px 0;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);gap:8px;align-items:center;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair>div{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair .ec-transport-icon{width:52px;height:35px;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair span{font:700 13px/1.2 Arial,sans-serif;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair strong{font:700 34px/1.1 Arial,sans-serif;color:#FFFFFF;white-space:nowrap;}
+#kob-app #evoChoicesIntroduction .ec-dose-pair .ec-dose-arrow{font-size:27px;color:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-dose-comparison figcaption{display:flex;flex-direction:column;gap:4px;text-align:center;margin:16px 0 0;padding:12px 0;border-block:1px solid #416169;}
+#kob-app #evoChoicesIntroduction .ec-dose-comparison figcaption strong{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-dose-comparison figcaption span{font:14px/1.3 Arial,sans-serif;color:#99C4E0;}
+
+#kob-app #evoChoicesIntroduction .ec-bh-context-label{font:13px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 8px;}
+
+#kob-app #evoChoicesIntroduction .ec-dose-context{font:14px/1.3 Arial,sans-serif;color:#99C4E0;text-align:center;margin-top:2px;}
+#kob-app #evoChoicesIntroduction .ec-dose-context strong{color:#FFFFFF;}
+
+/* Use the available opening-slide space for reading size and clear section gaps. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>h2{font-size:30px;line-height:1.08;margin:4px 0 12px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>.ec-sub{font:16px/1.4 Arial,sans-serif;margin:0 0 18px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-routes{margin:18px 0 20px;gap:20px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-route h3{font-size:20px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-route p{font-size:14px;line-height:1.3;margin-bottom:8px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-route strong{font-size:16px;line-height:1.25;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-traditional .ec-history-line{width:84.6%;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-competition .ec-history-line{width:100%;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-dose-context{font-size:15px;margin-top:0;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote{margin:20px 0;padding-block:10px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-alternative{margin:20px 0 16px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-alternative p{font-size:15px;}
+
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-traditional .ec-history-line{width:100%;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-competition .ec-history-line{width:84.6%;}
+#kob-app #evoChoicesIntroduction .ec-route-score{display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
+#kob-app #evoChoicesIntroduction .ec-route-score span{white-space:nowrap;font:700 21px/1.1 Arial,sans-serif;color:#FFFFFF;}
+
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-competition .ec-history-line{width:84.210526%;}
+
+/* Opening content fits the reserved body without shrinking the reading text. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>h2{margin:2px 0 10px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>.ec-sub{margin:0 0 12px;line-height:1.35;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-routes{margin:12px 0;gap:16px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-route h3{margin:0 0 8px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote{margin:14px 0;padding-block:6px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote p{margin-bottom:9px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-alternative{margin:14px 0 10px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-evidence{margin-top:8px;}
+
+/* Distribute spare opening-slide height across the content instead of leaving a bottom gap. */
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow{display:flex;flex-direction:column;justify-content:space-between;min-height:100%;box-sizing:border-box;gap:10px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>h2{margin:2px 0 0;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-flow>.ec-sub{font-size:17px;line-height:1.35;margin:0;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-routes{margin:0;gap:18px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-bh-quote{margin:0;padding-block:8px;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-alternative{margin:0;}
+#kob-app #evoChoicesIntroduction.ec-history-page .ec-history-evidence{margin:0;}
+
+/* Evidence is a section menu and individually paged screens inside the phone. */
+#kob-app #evoChoicesIntroduction .ec-body .ec-flow>.ec-history-evidence[open]{display:grid!important;grid-template-rows:0 44px minmax(0,1fr);gap:10px;padding:8px 0!important;overflow:hidden!important;}
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>summary{visibility:hidden;height:0;min-height:0;padding:0;margin:0;overflow:hidden;}
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>[data-sub-back]{justify-self:start;margin:0;min-height:44px;padding:8px 10px;font:700 14px Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-evidence-browser{height:100%;min-height:0;position:relative;}
+#kob-app #evoChoicesIntroduction .ec-evidence-browser [hidden]{display:none!important;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu h3{font:700 25px/1.2 Arial,sans-serif;margin:8px 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu>p{font:15px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 20px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu>button{display:grid;grid-template-columns:minmax(0,1fr) 18px;gap:7px 10px;width:100%;min-height:88px;padding:16px 0;border:0;border-bottom:1px solid #416169;text-align:left;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu>button strong{font:700 18px/1.25 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu>button span{font:14px/1.35 Arial,sans-serif;color:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu>button b{grid-column:2;grid-row:1/3;align-self:center;color:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page{display:grid;grid-template-rows:minmax(0,1fr) 46px;height:100%;min-height:0;gap:10px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence{min-height:0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence h3:first-child{margin-top:6px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence h3{font-size:22px;margin:16px 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence p{font-size:14px;line-height:1.4;margin-bottom:12px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence table{font-size:11px;margin:10px 0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence :is(th,td){padding:7px 3px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid #416169;padding-top:5px;font:13px Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button{font:700 14px Arial,sans-serif;padding:6px;border:1px solid #99C4E0;min-height:40px;}
+
+/* Details uses an internal content wrapper: anchor the evidence viewport explicitly. */
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>.ec-evidence-browser{position:absolute;inset:68px 0 0;height:auto;min-height:0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-browser>.ec-evidence-page{position:absolute;inset:0;display:block;height:auto;min-height:0;padding:0 0 62px;box-sizing:border-box;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>.ec-source-evidence{position:relative;width:100%;height:auto;min-height:0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{position:absolute!important;top:auto!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;height:52px!important;margin:0!important;padding:6px 0!important;box-sizing:border-box!important;transform:none!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;background:#1C343F;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button{width:auto!important;min-width:0;min-height:40px!important;margin:0!important;border:1px solid #99C4E0!important;}
+#kob-app #evoChoicesIntroduction .ec-evidence-menu{padding-top:4px;}
+
+/* Match KODE's header Back and bottom Back / count / primary action pattern. */
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>[data-sub-back]{display:none!important;}
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>.ec-evidence-browser{inset:8px 0 0;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr)!important;gap:10px;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button{border-radius:8px!important;text-align:center;font:700 14px/1.2 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button:last-child{border:2px solid #CC1A25!important;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav>span{text-align:center;color:#99C4E0;}
+
+/* Integrate efficiency percentages with the routes, freeing space for the next idea. */
+#kob-app #evoChoicesIntroduction .ec-efficiency-art{position:relative;padding-right:48px;box-sizing:border-box;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages{position:absolute;top:0;right:0;bottom:0;width:46px;display:grid;grid-template-rows:repeat(3,1fr);padding:8px 0 10px;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{display:flex;align-items:center;justify-content:flex-end;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages strong{display:none;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font:700 20px/1 Arial,sans-serif;color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-new-possibilities{margin:18px 0;}
+#kob-app #evoChoicesIntroduction .ec-new-possibilities h3{font:700 25px/1.12 Arial,sans-serif;color:#FFFFFF;margin:0 0 12px;}
+#kob-app #evoChoicesIntroduction .ec-new-possibilities p{font:16px/1.4 Arial,sans-serif;color:#99C4E0;margin:0;}
+
+#kob-app #evoChoicesIntroduction .ec-efficiency-art{padding-right:62px;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages{width:60px;right:0;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font-size:18px;white-space:nowrap;}
+
+/* Keep image and percentages in real columns rather than clipping absolute labels. */
+#kob-app #evoChoicesIntroduction .ec-approved-journey.ec-efficiency-art{display:grid!important;grid-template-columns:minmax(0,1fr) 54px;gap:8px;align-items:stretch;padding:0!important;width:100%!important;min-width:0;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-art>img{grid-column:1;width:100%!important;min-width:0;height:auto!important;display:block;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-art>.ec-route-percentages{position:static!important;inset:auto!important;width:auto!important;height:auto!important;min-width:0;display:grid;grid-template-rows:repeat(3,minmax(0,1fr));padding:8px 0 10px;box-sizing:border-box;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{min-width:0;justify-content:center;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font:700 18px/1 Arial,sans-serif!important;white-space:nowrap;}
+
+/* Full-size artwork; percentages replace the A/C/E badges at their marked positions. */
+#kob-app #evoChoicesIntroduction .ec-approved-journey.ec-efficiency-art{display:block!important;position:relative;grid-template-columns:none;gap:0;padding:0!important;width:100%!important;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-art>img{width:100%!important;height:auto!important;}
+#kob-app #evoChoicesIntroduction .ec-efficiency-art>.ec-route-percentages{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;display:block!important;pointer-events:none;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{position:absolute;left:54.55%;width:9.8%;height:11.7%;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,76% 0,100% 50%,76% 100%,0 100%);padding-right:5%;box-sizing:content-box;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(1){top:10.1%;background:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(2){top:39.5%;background:#FFF1E1;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(3){top:70%;background:#CC1A25;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font:700 13px/1 Arial,sans-serif!important;color:#1C343F;white-space:nowrap;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(3) b{color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{width:9.8%;padding-right:1%;box-sizing:border-box;}
+
+/* Preserve each route's grade alongside its relative efficiency percentage. */
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{height:14%;flex-direction:column;gap:1px;padding-right:1%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(1){top:9%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(2){top:38.5%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(3){top:69%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages em{font:700 14px/1 Arial,sans-serif;color:#1C343F;font-style:normal;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font:700 10px/1 Arial,sans-serif!important;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(3) em{color:#FFFFFF;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-flow{display:flex;flex-direction:column;justify-content:space-between;min-height:100%;gap:12px;box-sizing:border-box;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-new-possibilities{margin:10px 0;}
+
+/* Selected option: stacked grade/value badges and consistent category colours. */
+#kob-app #evoChoicesIntroduction .ec-efficiency-art{container-type:inline-size;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div{left:54%;width:11%;height:18%;padding-right:1%;gap:2px;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(1){top:7%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(2){top:36.5%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages>div:nth-child(3){top:67%;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages em{font:700 17px/1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-route-percentages b{font:700 11px/1 Arial,sans-serif!important;}
+#kob-app #evoChoicesIntroduction .ec-art-route-names{position:absolute;inset:0;pointer-events:none;}
+#kob-app #evoChoicesIntroduction .ec-art-route-names span{position:absolute;left:21.7%;width:32%;height:9%;display:flex;align-items:center;background:#1C343F;font:700 4.05cqw/1 Arial,sans-serif;}
+#kob-app #evoChoicesIntroduction .ec-art-route-names span:nth-child(1){top:7.5%;color:#99C4E0;}
+#kob-app #evoChoicesIntroduction .ec-art-route-names span:nth-child(2){top:37.5%;color:#FFF1E1;}
+#kob-app #evoChoicesIntroduction .ec-art-route-names span:nth-child(3){top:67.5%;color:#CC1A25;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-flow{display:block;min-height:0;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-flow>h2{font-size:28px;margin-bottom:10px;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-flow>.ec-sub{margin-bottom:14px;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-efficiency-art{margin:0 0 22px!important;}
+#kob-app #evoChoicesIntroduction.ec-opening .ec-new-possibilities{margin:0 0 20px;}
+#kob-app #evoChoicesIntroduction .ec-efficient-evo .ec-cost-name{color:#99C4E0!important;}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-annual-row:nth-child(2) .ec-cost-name{color:#FFF1E1!important;}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-annual-row:nth-child(3) .ec-cost-name{color:#CC1A25!important;}
+
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey.ec-efficiency-art{width:calc(100% + 16px)!important;max-width:none!important;margin-left:-8px!important;}
+
+/* EVO+ introduction: research, personal experience, then the shared challenge. */
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-flow{display:flex;flex-direction:column;gap:10px}
+#kob-app #evoChoicesIntroduction.ec-personal-story h2{font-size:28px;line-height:1.12;margin:0}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-research{grid-template-columns:88px minmax(0,1fr);gap:12px;margin:0;padding:10px 0}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-research>b{white-space:nowrap;font-size:44px;line-height:1}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-mellow-journey{margin:0}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-mellow-journey svg{height:110px}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-author,#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-discovery{margin:0}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-discovery{font-size:14px;line-height:1.4}
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-personal-invitation h3{font-size:21px;line-height:1.2}
+#kob-app #evoChoicesIntroduction.ec-personal-story [data-ec-next]{display:flex;align-items:center;gap:8px}
+#kob-app #evoChoicesIntroduction .ec-plus-wordmark{width:82px;height:28px;color:#99C4E0;flex:none}
+#kob-app #evoChoicesIntroduction.ec-personal-story [data-ec-next]>span:last-child{margin-left:auto}
+
+#kob-app #evoChoicesIntroduction.ec-personal-story .ec-informed-choice{margin:0;color:#99C4E0;font:14px/1.35 Arial,sans-serif}
+
+/* Shared model details and comparison figures stay readable on one screen. */
+#kob-app #evoChoicesIntroduction .ec-plus-method{display:grid;gap:8px}
+#kob-app #evoChoicesIntroduction .ec-plus-method h4{margin:0;color:#99C4E0;font:700 15px/1.2 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-plus-method p{margin:0;color:#FFFFFF;font:13px/1.35 Arial,sans-serif}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-savings-percent{color:#1C343F}
+#kob-app #evoChoicesIntroduction .ec-compare-panel .ec-options-table p{white-space:normal;line-height:1.3}
+
+/* EVO+ reuses the compact four-value dilution ticket. */
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-band{display:flex;align-items:center;gap:6px;font-size:12px}
+#kob-app #evoChoicesIntroduction .ec-ticket-via{border:2px solid #CC1A25;padding:3px 5px;font:11px Arial,sans-serif;white-space:nowrap}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-badge{margin-left:auto}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:14px 0 9px}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities>div{border:0;padding:0;min-width:0}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities small{font:9px/12px Arial,sans-serif;white-space:nowrap}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities b{font:700 20px/24px Arial,sans-serif;white-space:nowrap;letter-spacing:-.5px;margin-top:7px}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-add{border-bottom:4px solid #99C4E0!important;padding-bottom:4px!important}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-cup{text-align:right}
+
+/* Added water uses the shared underline, never a filled block. */
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities{align-items:start}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities>div{display:grid;grid-template-rows:12px 24px;align-content:start;gap:7px;background:transparent!important;padding:0 0 4px!important}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities small{margin:0!important;height:12px}
+#kob-app #evoChoicesIntroduction .ec-shared-dilution-ticket .ec-ticket-quantities b{margin:0!important;line-height:24px!important}
+
+/* EVO+ slides 2–3: use the available content space and shared KODE actions. */
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-journey-stations button span{font-size:14px}
+#kob-app #evoChoicesIntroduction.ec-lighter-page .ec-annual-row span{font-size:14px;line-height:1.25}
+#kob-app #evoChoicesIntroduction.ec-purpose-page .ec-flow{min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:12px;padding-bottom:18px}
+@layer evoAppPresentation {
+#kob-app #evoChoicesIntroduction:is(.ec-personal-story,.ec-lighter-page,.ec-purpose-page) .ec-shell>nav{position:absolute!important;left:0!important;right:0!important;bottom:0!important;display:grid!important;grid-template-columns:136px minmax(0,1fr) 136px!important;gap:6px!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 8px!important;height:66px!important;box-sizing:border-box!important}
+#kob-app #evoChoicesIntroduction:is(.ec-personal-story,.ec-lighter-page,.ec-purpose-page) .ec-shell>nav>button{width:136px!important;min-width:0!important;height:44px!important;min-height:44px!important;padding:6px!important;border-radius:9px!important;font:600 12px/1.15 Arial,sans-serif!important;white-space:normal!important}
+#kob-app #evoChoicesIntroduction:is(.ec-personal-story,.ec-lighter-page,.ec-purpose-page) .ec-page-dots{width:auto!important;min-width:0!important;justify-self:center!important}
+}
+@layer evoAppPresentation {
+ #kob-app {
+  --evo-tea-like:#386779;
+  --evo-mellow:#699BB7;
+  --evo-light:#99C4E0;
+  --evo-ultra-light:#BFE2F5;
+ }
+ #kob-app :is([data-finish="Tea-like"],[data-ec-lighter="Tea-like"]) i {background:var(--evo-tea-like)!important}
+ #kob-app :is([data-finish="Mellow"],[data-ec-lighter="Mellow"]) i {background:var(--evo-mellow)!important}
+ #kob-app :is([data-finish="Light"],[data-ec-lighter="Light"]) i {background:var(--evo-light)!important}
+ #kob-app :is([data-finish="Ultra light"],[data-ec-lighter="Ultra light"]) i {background:var(--evo-ultra-light)!important}
+}

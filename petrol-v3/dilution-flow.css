@@ -1,0 +1,335 @@
+#kode-dilution-five header{display:grid;grid-template-columns:48px 35px 1fr 35px 35px;gap:4px;height:50px}
+#kode-dilution-five header>*{min-width:0;text-align:center}
+dialog.evo-dilution-lesson #kode-dilution-five .meta{font-size:16px;font-weight:600;line-height:1.3;padding:14px 0 16px;letter-spacing:0;text-transform:none;align-items:center}
+dialog.evo-dilution-lesson #kode-dilution-five .meta [data-count]{white-space:nowrap;font-variant-numeric:tabular-nums}
+#kode-dilution-five header svg{width:21px;height:21px;fill:none;stroke:currentColor}
+#kode-dilution-five header img{max-width:90px;max-height:30px}
+#kode-dilution-five header .petrol-header-mark{font-size:24px}
+#kode-dilution-five .water-relationship svg{height:100px!important}
+#kode-dilution-five .water-relationship strong{font-size:26px;margin:3px 0 5px}
+#kode-dilution-five .strength-picks{margin:10px 0 12px}
+#kode-dilution-five .finished-example{display:grid;grid-template-columns:90px minmax(0,1fr);justify-content:normal;align-items:center;gap:12px;margin-top:10px;padding-top:8px;min-height:80px}
+#kode-dilution-five .finished-example>svg{width:90px;justify-self:start}
+#kode-dilution-five .finished-example>div{min-width:0;text-align:left}
+#kode-dilution-five .finished-example strong{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:21px}
+#kode-dilution-five .water-relationship strong,#kode-dilution-five .live-ticket-facts strong{font-variant-numeric:tabular-nums}
+dialog.evo-dilution-lesson #kode-dilution-five .finished-example{display:grid;grid-template-columns:minmax(0,1fr) 68px;justify-content:stretch;align-items:center;gap:12px;min-height:76px}
+dialog.evo-dilution-lesson #kode-dilution-five .finished-example>svg{grid-column:2;grid-row:1;width:68px!important;height:54px!important;justify-self:end}
+dialog.evo-dilution-lesson #kode-dilution-five .finished-example>div{grid-column:1;grid-row:1;width:100%;min-width:0;text-align:left}
+dialog.evo-dilution-lesson #kode-dilution-five .finished-example strong{font-size:21px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#kode-dilution-five .live-ticket{padding:7px;margin:10px 0 6px}
+dialog.evo-dilution-lesson #kode-dilution-five [data-page="2"]>.live-ticket{margin:14px 0 18px}
+#kode-dilution-five .note{font-size:11px;line-height:1.3}
+#kode-dilution-five .lesson-ticket-stub{position:relative;border-bottom:1px dashed #52747e;margin-bottom:8px}
+#kode-dilution-five .lesson-ticket-stub:before,#kode-dilution-five .lesson-ticket-stub:after{content:'';position:absolute;width:12px;height:12px;bottom:-6px;background:#1C343F;border-radius:50%}
+#kode-dilution-five .lesson-ticket-stub:before{left:-6px}#kode-dilution-five .lesson-ticket-stub:after{right:-6px}
+#kode-dilution-five .ticket-tear{position:relative;border-top:1px dashed #52747e;margin:8px -9px 0;height:0}
+#kode-dilution-five .ticket-tear:before,#kode-dilution-five .ticket-tear:after{content:'';position:absolute;top:-6px;width:12px;height:12px;border-radius:50%;background:#1C343F}
+#kode-dilution-five .ticket-tear:before{left:-6px}#kode-dilution-five .ticket-tear:after{right:-6px}
+#kode-dilution-five .ticket-tear+.equation{margin-top:0}
+#kode-dilution-five .process-labels .ticket-top-label{background:#FFF1E1;color:#1C343F;padding:4px 3px;border-radius:0;font-size:11px}
+#kode-dilution-five .process-labels .ticket-bottom-label{background:#99C4E0;color:#1C343F;padding:4px 3px;border-radius:0;font-size:11px}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"]>svg{height:105px!important}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"] .ticket{margin:8px 0 10px}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"] .facts{margin:8px 0}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"] .equation{padding:7px}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"] .summary{margin:10px 0}
+dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"] .note{margin:8px 0}
+@media(max-height:750px){dialog.evo-dilution-lesson #kode-dilution-five [data-lesson-slide="3"]>svg{height:85px!important}}
+dialog.evo-dilution-lesson #kode-dilution-five .direct-start-ticket{margin:16px 0 14px;padding:9px}
+#kode-dilution-five .direct-ticket-facts{display:grid;grid-template-columns:1fr 1fr;padding:10px 0}
+#kode-dilution-five .direct-ticket-facts>div{font-size:12px;padding:0 8px}
+#kode-dilution-five .direct-ticket-facts>div+div{border-left:1px solid #d2c7b1}
+#kode-dilution-five .direct-ticket-facts strong{display:block;font-size:23px;margin-top:3px}
+#kode-dilution-five .direct-ticket-yield{display:flex;justify-content:space-between;border-top:1px solid #c8bfae;padding:7px 8px 0;font-size:13px}
+#kode-dilution-five .direct-ticket-yield strong{font-size:18px}
+#kode-dilution-five .quantity-illustrations{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}
+#kode-dilution-five .quantity-illustrations>div+div{border-left:1px solid #416169;padding-left:16px}
+#kode-dilution-five .quantity-illustrations svg{display:block;height:145px;width:100%;color:#99C4E0}
+#kode-dilution-five .quantity-illustrations small{font-size:12px;color:#99C4E0}
+#kode-dilution-five .quantity-illustrations strong{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+#kode-dilution-five .dilution-result-ticket{background:#99C4E0;color:#1C343F;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) 72px;align-items:center;gap:12px;margin:16px 0 12px}
+#kode-dilution-five .dilution-result-ticket h3{font-size:18px;margin:0 0 5px}
+#kode-dilution-five .dilution-result-ticket strong{display:block;font-size:25px}
+#kode-dilution-five .dilution-result-ticket small{color:#1C343F;font-size:12px}
+#kode-dilution-five .dilution-result-ticket svg{width:72px;height:60px;color:#1C343F}
+@media(max-height:750px){#kode-dilution-five .quantity-illustrations svg{height:120px}}
+dialog.evo-dilution-lesson #kode-dilution-five .brewed-coffee-output{font-size:13px;line-height:1.35}
+dialog.evo-dilution-lesson #kode-dilution-five .brewed-coffee-output b{display:block;color:#FFFFFF;font-size:19px;font-variant-numeric:tabular-nums}
+dialog.evo-dilution-lesson #kode-dilution-five .dilution-mass-balance{font-size:12px;line-height:1.4;color:#99C4E0;margin:10px 0}
+#kode-dilution-five .dilution-references{margin:16px 0 10px}
+#kode-dilution-five .intro-coffee-labels{display:grid;grid-template-columns:1fr 1fr;text-align:center;color:#99C4E0;font-size:13px;margin:-12px 0 20px;gap:20px}
+#kode-dilution-five .dilution-references details{margin:8px 0;padding:0;border:1px solid #52747e;border-radius:4px}
+#kode-dilution-five .dilution-references summary{padding:12px 10px;min-height:44px;font-size:14px;color:#FFFFFF}
+#kode-dilution-five .dilution-references p{padding:0 10px;font-size:13px;line-height:1.4}
+#kode-dilution-five .dilution-references a{display:block;color:#99C4E0;padding:0 10px 12px;font-size:13px}
+#kode-dilution-five header .practice-brand,#kode-dilution-five header .practice-logo{font-size:26px}
+#kode-dilution-five header>*:nth-child(3) svg{width:86px;height:30px}
+#kob-app .edl-brew-entry{padding:10px;background:#0A4954;color:#FFFFFF;border-bottom:1px solid #52747e}
+#kob-app .edl-brew-entry>div{display:flex;gap:8px}
+#kob-app .edl-brew-entry button{min-height:44px;color:#FFFFFF;border:1px solid #CC1A25;flex:1;font:14px Arial,sans-serif}
+#kob-app .edl-brew-entry p{font:13px/1.3 Arial,sans-serif;color:#99C4E0;margin:0 0 8px}
+#kob-app .edl-brew-entry[hidden]{display:none!important}
+@media(max-height:750px){#kode-dilution-five .water-relationship svg{height:85px!important}#kode-dilution-five .finished-example svg{height:48px!important}#kode-dilution-five .meta{padding:7px 0}#kode-dilution-five footer{padding:8px 0;margin-top:8px}}
+
+#kode-dilution-five [data-lesson-slide="1"] .map{height:270px!important;max-height:270px!important;margin:8px 0!important}#kode-dilution-five [data-lesson-slide="1"] .recommended{margin:12px 0!important;padding:10px 12px!important}#kode-dilution-five [data-lesson-slide="1"] .recommended b{font-size:17px!important;line-height:1.25}#kode-dilution-five [data-lesson-slide="1"] .recommended small{display:block;font-size:14px!important;line-height:1.4;margin-top:6px}@media(max-height:750px){#kode-dilution-five [data-lesson-slide="1"] .map{height:235px!important;max-height:235px!important}}
+
+#kode-dilution-five [data-lesson-slide="1"] .map-labels{display:none!important}#kode-dilution-five [data-lesson-slide="1"] .map{height:300px!important;max-height:300px!important;display:block;margin:10px auto!important}@media(max-height:750px){#kode-dilution-five [data-lesson-slide="1"] .map{height:260px!important;max-height:260px!important}}
+
+#kode-dilution-five [data-lesson-slide="1"] .methods{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center;margin:12px 0 6px}
+#kode-dilution-five [data-lesson-slide="1"] .methods section{display:flex;flex-direction:column;gap:3px;align-items:center;min-width:0}
+#kode-dilution-five [data-lesson-slide="1"] .methods h3{position:relative;box-sizing:border-box;width:100%;background:#365b70;color:#FFFFFF;font:700 20px/1.2 Arial,sans-serif;margin:0 0 5px;padding:7px 4px}
+#kode-dilution-five [data-lesson-slide="1"] .methods .method-dilution h3{background:#99C4E0;color:#1C343F}
+#kode-dilution-five [data-lesson-slide="1"] .methods h3::before,#kode-dilution-five [data-lesson-slide="1"] .methods h3::after{content:'';position:absolute;top:50%;left:-4px;transform:translateY(-50%);width:8px;height:8px;background:#1C343F;border-radius:50%}
+#kode-dilution-five [data-lesson-slide="1"] .methods h3::after{left:auto;right:-4px}
+#kode-dilution-five [data-lesson-slide="1"] .methods p,#kode-dilution-five [data-lesson-slide="1"] .methods b{font:14px/1.3 Arial,sans-serif;margin:0;color:#99C4E0}
+#kode-dilution-five [data-lesson-slide="1"] .methods b{color:#FFFFFF;font-weight:700}
+#kode-dilution-five [data-lesson-slide="1"] .methods .step-arrow,#kode-dilution-five [data-lesson-slide="1"] .methods .water-step{font:13px/1.3 Arial,sans-serif;color:#99C4E0;min-height:21px}
+#kode-dilution-five [data-lesson-slide="1"] svg.map{display:block;width:100%!important;height:250px!important;max-height:250px!important;margin:4px auto!important}
+#kode-dilution-five [data-lesson-slide="1"] svg.map text{font:14px Arial,sans-serif}
+#kode-dilution-five [data-lesson-slide="1"] svg.map .chosen{font-weight:700}
+#kode-dilution-five [data-lesson-slide="1"] .recommended{margin:8px 0!important;padding:7px 10px!important}
+#kode-dilution-five [data-lesson-slide="1"] .d2-map-note{font:12px/1.35 Arial,sans-serif;color:#99C4E0;margin:8px 0}
+#kode-dilution-five [data-lesson-slide="1"] .d2-map-note p{font:12px/1.35 Arial,sans-serif;margin:6px 0}
+@media(max-height:750px){#kode-dilution-five [data-lesson-slide="1"] svg.map{height:215px!important;max-height:215px!important}#kode-dilution-five [data-lesson-slide="1"] .methods{margin-top:8px;gap:14px}}
+#kode-dilution-five [data-lesson-slide="1"] .d2-map-note[open] p{display:block}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five [data-lesson-slide="1"]:has(.d2-map-note[open]) svg.map{height:180px!important;max-height:180px!important;margin:0 auto!important}
+@media(max-height:750px){#kode-dilution-five [data-lesson-slide="1"]:has(.d2-map-note[open]) svg.map{height:170px!important;max-height:170px!important}}
+
+/* Shared Direct / Dilution colour meaning on learning slides 2 and 3. */
+#kode-dilution-five [data-lesson-slide="1"] svg.map text.chosen:last-of-type{font-weight:700}
+#kode-dilution-five [data-lesson-slide="1"] svg.map text.d2-dilution-destination{fill:#1C343F!important}
+#kode-dilution-five [data-lesson-slide="2"] .direct-ticket-title{background:#CC1A25!important;color:#FFFFFF!important}
+#kode-dilution-five [data-lesson-slide="2"] .lesson-direct-ticket{background:#FFF1E1!important;color:#1C343F!important}
+#kode-dilution-five [data-lesson-slide="2"] .lesson-water-strip{background:#99C4E0!important;color:#1C343F!important}
+#kode-dilution-five [data-lesson-slide="2"] .lesson-classic-result strong{background:#99C4E0;color:#1C343F;padding:5px 10px}
+#kode-dilution-five [data-lesson-slide="2"] .lesson-classic-result small{color:#1C343F!important}
+
+/* Guided selections, with the existing recipe ticket below. */
+#kode-dilution-five .applied-four .selection-walkthrough{display:block;margin:12px 0}
+#kode-dilution-five .applied-four .selection-step{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #52747e}
+#kode-dilution-five .applied-four .selection-step b{display:block;color:#FFFFFF;font:700 14px/1.25 Arial,sans-serif}
+#kode-dilution-five .applied-four .selection-step small{display:block;margin-top:4px;color:#99C4E0;font:12px/1.3 Arial,sans-serif}
+#kode-dilution-five .applied-four .selection-step>strong{flex-shrink:0;color:#99C4E0;font:700 17px/1.2 Arial,sans-serif}
+@media(max-height:750px){#kode-dilution-five .applied-four .selection-step{padding:7px 0}}
+
+/* Compact lesson ticket: brew pair, added water, finished cup. */
+#kode-dilution-five .applied-four .lesson-slim-ticket{position:relative;overflow:visible;padding:0;background:#FFF1E1;color:#1C343F}
+#kode-dilution-five .lesson-slim-ticket .band{display:flex;align-items:center;gap:7px;padding:5px 7px;font:700 13px/1.2 Arial,sans-serif;background:#99C4E0}
+#kode-dilution-five .lesson-slim-ticket .via-station{background:#99C4E0;color:#1C343F;border:2px solid #CC1A25;padding:3px 5px;white-space:nowrap;font:700 11px/1.2 Arial,sans-serif}
+#kode-dilution-five .lesson-slim-ticket .ticket-logo{margin-left:auto;width:46px;height:20px;display:block;color:#1C343F}
+#kode-dilution-five .lesson-slim-ticket .ticket-logo svg{display:block;width:100%;height:100%}
+#kode-dilution-five .lesson-slim-ticket .slim-values{display:grid;grid-template-columns:1.7fr 1.95fr;padding:9px 10px 12px;gap:0}
+#kode-dilution-five .lesson-slim-ticket .facts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0;padding:5px 8px 5px 0}
+#kode-dilution-five .lesson-slim-ticket .facts>div{border:0;padding:0}
+#kode-dilution-five .lesson-slim-ticket .equation{display:grid;grid-template-columns:.9fr 1.05fr;gap:0;background:transparent;margin:0;padding:0}
+#kode-dilution-five .lesson-slim-ticket .slim-add{border-top:2px solid #99C4E0;border-bottom:2px solid #99C4E0;padding:3px 7px}
+#kode-dilution-five .lesson-slim-ticket .slim-cup{padding:5px 0 5px 7px;text-align:right}
+#kode-dilution-five .lesson-slim-ticket .slim-values small{display:block;font:9px/1.2 Arial,sans-serif;white-space:nowrap;margin-bottom:5px}
+#kode-dilution-five .lesson-slim-ticket .slim-values strong{display:block;font:700 20px/1.1 Arial,sans-serif;letter-spacing:-.5px;white-space:nowrap}
+#kode-dilution-five .lesson-slim-ticket .slim-cost{display:flex;justify-content:space-between;border-top:1px solid #D5C8B8;padding:6px 7px;font:11px/1.3 Arial,sans-serif}
+#kode-dilution-five .lesson-slim-ticket .slim-cost[hidden]{display:none}
+@media(max-width:375px){#kode-dilution-five .lesson-slim-ticket .slim-values strong{font-size:18px}#kode-dilution-five .lesson-slim-ticket .band{font-size:12px}}
+#kode-dilution-five .lesson-slim-ticket::before,#kode-dilution-five .lesson-slim-ticket::after{content:'';position:absolute;top:50%;transform:translateY(-50%);width:12px;height:12px;border-radius:50%;background:#1C343F;pointer-events:none}
+#kode-dilution-five .lesson-slim-ticket::before{left:-6px}
+#kode-dilution-five .lesson-slim-ticket::after{right:-6px}
+#kode-dilution-five .lesson-slim-ticket .equation{overflow:visible}
+#kode-dilution-five .lesson-slim-ticket .slim-add{box-sizing:border-box;border-bottom:2px solid #99C4E0}
+
+/* Keep ticket cut-outs above inherited lesson decoration. */
+dialog.evo-dilution-lesson #kode-dilution-five .applied-four .lesson-slim-ticket::before,dialog.evo-dilution-lesson #kode-dilution-five .applied-four .lesson-slim-ticket::after{content:''!important;display:block!important;position:absolute!important;top:55%!important;bottom:auto!important;width:12px!important;height:12px!important;background:#1C343F!important;border-radius:50%!important;z-index:3!important}
+dialog.evo-dilution-lesson #kode-dilution-five .applied-four .lesson-slim-ticket::before{left:-6px!important;right:auto!important}
+dialog.evo-dilution-lesson #kode-dilution-five .applied-four .lesson-slim-ticket::after{right:-6px!important;left:auto!important}
+#kode-dilution-five .lesson-slim-ticket .slim-add{border:0;border-bottom:4px solid #99C4E0;padding:5px 7px 3px}
+
+dialog.evo-dilution-lesson #kode-dilution-five .phone .meta{display:flex;justify-content:space-between;align-items:center;font:600 16px/1.3 Arial,sans-serif!important;color:#99C4E0;margin:8px 0!important;padding:0!important;min-height:24px;flex-shrink:0}
+
+/* Approved Classic selections illustration, slide 3 only. */
+#kode-dilution-five .d3-planner .routes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:9px}
+#kode-dilution-five .d3-planner .routes span{border:1px solid #62838e;text-align:center;padding:8px;font-weight:bold;font-size:18px}
+#kode-dilution-five .d3-planner .routes .selected{background:#99c4e0;color:#1c343f;border:2px solid #cc1a25;padding:7px}
+#kode-dilution-five .d3-planner .field{display:flex;justify-content:space-between;align-items:center;border:1px solid #62838e;padding:12px 9px;margin:8px 0;font-size:14px}
+#kode-dilution-five .d3-planner .field b{font-size:15px}
+#kode-dilution-five .d3-planner .hint{font-size:12px;color:#99c4e0;margin:-3px 0 9px}
+#kode-dilution-five .d3-planner .label{font-size:14px;font-weight:bold;margin:13px 0 8px}
+#kode-dilution-five .d3-planner .calculation-arrow{text-align:center;color:#99c4e0;font-size:13px;margin:0 0 7px}
+#kode-dilution-five .d3-planner .calculation-arrow span{display:block;font-size:24px;line-height:1.1;margin-top:3px}
+#kode-dilution-five .d3-planner .strength{display:flex;justify-content:space-between;position:relative;margin:0 15px 20px}
+#kode-dilution-five .d3-planner .strength:before{content:'';position:absolute;top:12px;left:8px;right:8px;height:2px;background:#99c4e0}
+#kode-dilution-five .d3-planner .station{position:relative;text-align:center;font-size:11px;min-width:44px}
+#kode-dilution-five .d3-planner .dot{display:block;box-sizing:border-box;width:23px;height:23px;border:2px solid #99c4e0;border-radius:50%;margin:0 auto 6px;background:var(--coffee)}
+#kode-dilution-five .d3-planner .chosen .dot{outline:2px solid #cc1a25;outline-offset:3px}
+#kode-dilution-five .d3-planner .unavailable{opacity:.45}
+#kode-dilution-five .d3-planner .hint{margin:0 0 9px!important;font-size:12px!important} 
+#kode-dilution-five .d3-planner .calculation-arrow{margin:10px 0!important} 
+
+/* Keep the approved slide-3 strength illustration independent of shared marker styles. */
+#kode-dilution-five .d3-planner .label{display:block!important;font:700 14px/1.4 Arial,sans-serif!important;color:#FFFFFF!important;margin:13px 0 8px!important;padding:0!important;background:none!important}
+#kode-dilution-five .d3-planner .strength{display:flex!important;justify-content:space-between!important;position:relative!important;margin:0 15px 20px!important;padding:0!important}
+#kode-dilution-five .d3-planner .station{display:block!important;position:relative!important;text-align:center!important;font:11px/1.4 Arial,sans-serif!important;min-width:44px!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#FFFFFF!important;box-shadow:none!important}
+#kode-dilution-five .d3-planner .station .dot{display:block!important;box-sizing:border-box!important;width:23px!important;height:23px!important;min-width:23px!important;min-height:23px!important;padding:0!important;border:2px solid #99C4E0!important;border-radius:50%!important;margin:0 auto 6px!important;background:var(--coffee)!important;box-shadow:none!important}
+#kode-dilution-five .d3-planner .station.chosen .dot{outline:2px solid #CC1A25!important;outline-offset:3px!important}
+
+#kode-dilution-five#kode-dilution-five#kode-dilution-five [data-lesson-slide="1"]:has(.d2-map-note[open]) .recommended{margin:5px 0!important;padding:5px 10px!important}
+/* Shared current brew ticket on the dilution finish screen. */
+
+#kob-app #petrolDilutionFlow .ebp-ticket{position:relative;background:#FFF1E1;color:#1C343F;padding:9px 10px;margin-top:2px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket:before,#kob-app #petrolDilutionFlow .ebp-ticket:after{content:'';position:absolute;top:62px;width:12px;height:12px;border-radius:50%;background:#1C343F;left:-6px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket:after{left:auto;right:-6px}
+
+#kob-app #petrolDilutionFlow .ebp-band{background:#99C4E0;padding:5px 7px;font-weight:700}
+
+#kob-app #petrolDilutionFlow .ebp-ticket-heading{color:#FFFFFF;margin:3px 0 0;font-size:16px;line-height:1.2}
+
+#kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-band{background:#CC1A25;color:#FFFFFF}
+
+#kob-app #petrolDilutionFlow .ebp-shell[data-route=Dilution] .ebp-band{background:#99C4E0;color:#1C343F}
+
+#kob-app #petrolDilutionFlow .ebp-ticket-title{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 0;border-bottom:1px dotted #93a2a0}
+
+#kob-app #petrolDilutionFlow .ebp-ticket-title strong{font-size:23px}
+
+#kob-app #petrolDilutionFlow .ebp-values{display:flex;padding:10px 0;gap:8px}
+
+#kob-app #petrolDilutionFlow .ebp-values>div{flex:1;display:grid;gap:3px}
+
+#kob-app #petrolDilutionFlow .ebp-values>div+div{border-left:1px solid #b8bfad;padding-left:9px}
+
+#kob-app #petrolDilutionFlow .ebp-values small{font-size:10px;letter-spacing:.04em}
+
+#kob-app #petrolDilutionFlow .ebp-values b{font-size:23px;white-space:nowrap}
+
+#kob-app #petrolDilutionFlow .ebp-ticket p{color:#1C343F;font-size:12px;border-top:1px solid #b8bfad;padding:6px 0}
+
+#kob-app #petrolDilutionFlow .ebp-cost{display:flex;align-items:center;justify-content:space-between;gap:6px;padding-top:5px}
+
+#kob-app #petrolDilutionFlow .ebp-cost-basis{border-top:0!important;padding:1px 0!important}
+
+#kob-app #petrolDilutionFlow .ebp-cost-basis button{border:0;min-height:30px;padding:0;text-decoration:underline;font-size:12px}
+#kob-app #petrolDilutionFlow .ebp-ticket{padding:7px 9px}
+#kob-app #petrolDilutionFlow .ebp-values{padding:7px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-ticket{padding:7px 9px}
+
+ #kob-app #petrolDilutionFlow .ebp-band{padding:3px 6px}
+
+ #kob-app #petrolDilutionFlow .ebp-ticket-title{padding:5px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-ticket-title strong{font-size:22px}
+
+ #kob-app #petrolDilutionFlow .ebp-values{padding:7px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-values b{font-size:22px}
+
+ #kob-app #petrolDilutionFlow .ebp-ticket p{padding:4px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-cost{padding-top:3px;font-size:13px}
+
+ #kob-app #petrolDilutionFlow .ebp-cost-basis{font-size:11px}
+
+ #kob-app #petrolDilutionFlow .ebp-cost-basis button{font-size:11px;min-height:26px}
+
+ #kob-app #petrolDilutionFlow .ebp-ticket>small{font-size:10px}
+
+ #kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-ticket{padding:12px}
+
+ #kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-ticket-title{padding:9px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-values{padding:15px 0}
+
+ #kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-values b{font-size:27px}
+
+ #kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-ticket p{padding:7px 0}
+
+/* Read in process order: brew ingredients, collected coffee, dilution, result. */
+#kob-app #petrolDilutionFlow .ebp-ticket .ebp-ticket-title{border-bottom:0;padding:6px 0 1px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket .ebp-ticket-title strong{font-size:12px;font-weight:400}
+
+#kob-app #petrolDilutionFlow .ebp-ticket .ebp-finished-cup{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#99C4E0;padding:7px 8px;margin:2px 0 5px;border:0;font-size:11px;font-weight:700}
+
+#kob-app #petrolDilutionFlow .ebp-finished-cup strong{font-size:25px;white-space:nowrap}
+
+#kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-values>.ebp-finished-cup{flex:1;display:grid;gap:3px;align-content:start;padding:0 0 0 9px;margin:0;border-left:1px solid #b8bfad;background:transparent;font-size:10px;font-weight:400}
+
+#kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-finished-cup strong{font-size:24px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket .ebp-cost{border-top:1px solid #b8bfad;padding-top:7px;font-size:12px;font-weight:400}
+
+#kob-app #petrolDilutionFlow .ebp-cost b{font-size:18px}
+
+/* Approved compact ticket: three brew values, then add water → finished cup. */
+#kob-app #petrolDilutionFlow .ebp-band{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:24px}
+
+#kob-app #petrolDilutionFlow .ebp-values{align-items:start}
+
+#kob-app #petrolDilutionFlow .ebp-values>div small{display:block;min-height:24px;line-height:1.2}
+
+#kob-app #petrolDilutionFlow .ebp-values>.ebp-brewed span{font-size:19px;line-height:1.2;font-weight:400;color:#416169;white-space:nowrap}
+
+#kob-app #petrolDilutionFlow .ebp-dilution-equation .ebp-finished-cup{display:grid;justify-content:end;gap:4px;margin:0;padding:0;text-align:right;background:transparent}
+
+#kob-app #petrolDilutionFlow .ebp-dilution-equation [data-add-field] b,#kob-app #petrolDilutionFlow .ebp-dilution-equation .ebp-finished-cup strong{font-size:23px;line-height:1.1}
+
+#kob-app #petrolDilutionFlow .ebp-dilution-equation .ebp-finished-cup>span{font-size:10px}
+
+#kob-app #petrolDilutionFlow .ebp-shell[data-route=Direct] .ebp-values>.ebp-finished-cup>span{min-height:24px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket .ebp-cost{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding-top:3px}
+
+#kob-app #petrolDilutionFlow .ebp-cost [data-cost-change]{border:0;padding:0;min-height:32px;font-size:11px;text-decoration:underline;color:#1C343F}
+
+#kob-app #petrolDilutionFlow .ebp-tight .ebp-ticket{padding:7px 9px}
+
+#kob-app #petrolDilutionFlow .ebp-tight .ebp-ticket-title{padding:4px 0 0}
+
+#kob-app #petrolDilutionFlow .ebp-tight .ebp-values{padding:6px 0}
+
+
+/* Shared compact ticket hierarchy. */
+#kob-app #petrolDilutionFlow .ebp-ticket{position:relative;overflow:visible;padding:8px 9px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket::before,#kob-app #petrolDilutionFlow .ebp-ticket::after{content:''!important;display:block!important;position:absolute;top:55%;width:12px;height:12px;border-radius:50%;background:#1C343F;z-index:2}
+
+#kob-app #petrolDilutionFlow .ebp-ticket::before{left:-6px}
+#kob-app #petrolDilutionFlow .ebp-ticket::after{right:-6px}
+
+#kob-app #petrolDilutionFlow .ebp-ticket-title,#kob-app #petrolDilutionFlow .ebp-after-drawdown,#kob-app #petrolDilutionFlow .ebp-brewed{display:none!important}
+
+#kob-app #petrolDilutionFlow .ebp-band{display:flex;align-items:center;gap:7px;padding:5px 7px}
+
+#kob-app #petrolDilutionFlow .ebp-compact-values .ebp-values{display:grid;grid-template-columns:1fr 1fr;padding:5px 8px 5px 0;margin:0;gap:7px}
+
+#kob-app #petrolDilutionFlow .ebp-compact-values .ebp-values>div{border:0;padding:0}
+
+#kob-app #petrolDilutionFlow .ebp-compact-values .ebp-finished-cup{grid-column:3;display:block;background:transparent;border:0;padding:5px 0 5px 7px;margin:0;text-align:right}
+
+#kob-app #petrolDilutionFlow .ebp-compact-values small,#kob-app #petrolDilutionFlow .ebp-compact-values .ebp-finished-cup>span{display:block;min-height:0;margin-bottom:5px;font:9px/1.2 Arial,sans-serif;white-space:nowrap}
+
+/* Uniform compact label/value baselines for both routes. */
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-ticket{padding:7px 9px!important}
+
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-compact-values .ebp-values{padding:5px 8px 5px 0!important;align-items:start;gap:7px}
+
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-compact-values small,#kob-app #petrolDilutionFlow .ebp-shell .ebp-compact-values .ebp-finished-cup>span{height:12px;min-height:0!important;line-height:12px!important;margin:0 0 6px!important;letter-spacing:0;font-size:9px!important}
+
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-compact-values .ebp-finished-cup{padding:5px 0 5px 7px!important;margin:0!important;line-height:normal;align-self:start}
+
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-cost,#kob-app #petrolDilutionFlow .ebp-shell .ebp-saving-row{margin-top:0;padding-top:4px;padding-bottom:0}
+
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-cost button,#kob-app #petrolDilutionFlow .ebp-shell .ebp-saving-row button{min-height:26px}
+
+
+/* Let the savings content wrap inside the cream ticket instead of overflowing its edge. */
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-ticket{height:auto!important;max-height:none!important;min-width:0;padding-bottom:12px!important;flex-shrink:0;}
+
+
+/* Two compact rows: cost and edit, then saving and comparison. */
+#kob-app #petrolDilutionFlow .ebp-shell .ebp-cost{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:9px;padding:7px 0 2px!important;}
+
+#kob-app #petrolDilutionFlow .ebp-cost [data-cost-change]{font:12px Arial,sans-serif;text-decoration:underline;}
+#kob-app #petrolDilutionFlow>.ebp-ticket{margin:0 0 14px!important}
+#kob-app #petrolDilutionFlow .petrol-dilution-route{display:none}
+

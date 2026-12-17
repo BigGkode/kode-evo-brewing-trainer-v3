@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591 323" role="img" aria-label="Competition-style, traditional and EVO routes reach Classic strength with different coffee use">
+<rect width="591" height="323" fill="#1C343F"/>
+<g fill="none" stroke-width="12"><path d="M140 87H357C404 87 395 159 449 159" stroke="#CC1A25"/><path d="M140 184H360C400 184 404 164 449 164" stroke="#FFF1E1"/><path d="M140 284H354C405 284 392 174 449 174" stroke="#99C4E0"/></g>
+<g fill="#1C343F" stroke="#46616C"><rect x="20" y="15" width="366" height="84" rx="17"/><rect x="20" y="113" width="366" height="84" rx="17"/><rect x="20" y="211" width="366" height="84" rx="17"/></g>
+<g stroke="#99C4E0" stroke-width="1"><path d="M112 24V89M112 122V187M112 220V285"/></g>
+<g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#CC1A25"><path d="M39 57h8l9-17h25l12 17h8v13H39zM56 40l-5 17h36l-10-17M67 40v17"/><circle cx="51" cy="70" r="6" fill="#1C343F"/><circle cx="89" cy="70" r="6" fill="#1C343F"/></g>
+<g stroke="#FFF1E1"><rect x="38" y="139" width="62" height="31" rx="5"/><path d="M39 154h60M53 140v14M69 140v14M85 140v14"/><circle cx="51" cy="171" r="6" fill="#1C343F"/><circle cx="87" cy="171" r="6" fill="#1C343F"/></g>
+<g stroke="#99C4E0"><path d="M38 240h32q18 0 30 26H38M38 249h31q10 0 14 10H38M38 273h62M44 280h48"/></g>
+</g>
+<g font-family="Arial,sans-serif"><g font-size="21" font-weight="700"><text x="129" y="42" fill="#CC1A25">Competition-style</text><text x="129" y="140" fill="#FFF1E1">Traditional</text><text x="129" y="238" fill="#99C4E0">EVO</text></g><g font-size="15" fill="#FFFFFF"><text x="129" y="65">Higher coffee use</text><text x="129" y="163">Medium coffee use</text><text x="129" y="261">Lower coffee use</text></g></g>
+<g><rect x="129" y="79" width="237" height="12" rx="6" fill="#46616C"/><rect x="129" y="79" width="48" height="12" rx="6" fill="#CC1A25"/><rect x="129" y="177" width="237" height="12" rx="6" fill="#46616C"/><rect x="129" y="177" width="143" height="12" rx="6" fill="#FFF1E1"/><rect x="129" y="275" width="237" height="12" rx="6" fill="#99C4E0"/></g>
+<g font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1C343F"><path d="M326 28h41l15 19-15 19h-41z" fill="#CC1A25"/><text x="349" y="55">E</text><path d="M326 126h41l15 19-15 19h-41z" fill="#FFF1E1"/><text x="349" y="153">C</text><path d="M326 224h41l15 19-15 19h-41z" fill="#99C4E0"/><text x="349" y="251">A</text></g>
+<circle cx="509" cy="165" r="65" fill="#1C343F" stroke="#FFF1E1" stroke-width="2"/><circle cx="509" cy="165" r="59" fill="#FFF1E1"/>
+<g fill="none" stroke="#1C343F" stroke-width="2.5"><path d="M488 126h30v14q0 18-15 18t-15-18zM518 129h6q13 0 10 12t-16 10M485 161h39"/></g>
+<g fill="#1C343F" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700"><text x="509" y="186">Classic</text><text x="509" y="207">strength</text></g>
+</svg>

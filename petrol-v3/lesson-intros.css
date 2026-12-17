@@ -1,0 +1,35 @@
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-intro{position:static;width:100%;color:#99C4E0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-visual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;height:auto;min-height:290px;margin:6px 0 14px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-equipment{display:block;width:100%;height:290px;min-height:0;color:#99C4E0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps{display:grid;gap:14px;min-width:0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps small{font:700 11px/1.2 Arial,sans-serif;color:#99C4E0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps h3{font:700 24px/1.15 Arial,sans-serif;color:#FFFFFF;margin:3px 0 4px;letter-spacing:-.3px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps p{position:static!important;inset:auto!important;font:13px/1.35 Arial,sans-serif;color:#99C4E0;margin:0;padding:0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-orbit{display:block;width:48px;height:48px;margin:4px 0 0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-ticket{position:relative;background:#FFF1E1;color:#1C343F;border-radius:7px;padding:9px 10px;margin:0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-ticket:before,#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-ticket:after{content:'';position:absolute;width:12px;height:12px;background:#1C343F;border-radius:50%;top:50%;left:-6px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-ticket:after{left:auto;right:-6px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-band{font:700 12px/1.2 Arial,sans-serif;padding:5px 7px;background:#1C343F;color:#FFFFFF;border-radius:4px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-values{display:grid;grid-template-columns:1fr 1fr;margin:8px 0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-values>div{padding:0 8px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-values>div+div{border-left:1px solid #c9bea8}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-values small{display:block;font:11px/1.3 Arial,sans-serif}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-values strong{display:block;font:700 23px/1.15 Arial,sans-serif;margin-top:3px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-ticket p{position:static!important;inset:auto!important;font:11px/1.3 Arial,sans-serif;color:#1C343F;margin:0;padding:6px 0 0;border-top:1px dotted #c9bea8}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-note{position:static!important;inset:auto!important;color:#99C4E0;font:12px/1.3 Arial,sans-serif;margin:8px 0 10px}
+#kob-app #learnClassicSlide .eli-both-pours{font:13px/1.35 Arial,sans-serif;margin:0 0 8px}
+#kob-app #learnClassicSlide .eli-both-pours strong{display:block;font-weight:700;color:#FFFFFF;margin-bottom:3px}
+@media(max-height:750px){#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-visual{min-height:270px;gap:12px}#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-equipment{height:270px}#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps{gap:10px}#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-orbit{width:42px;height:42px}#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps h3{font-size:22px}}
+
+#kob-app #learnClassicSlide#learnClassicSlide .practice-copy>button[data-action=watch]{margin-top:12px!important}
+#kob-app #learnClassicSlide .eli-finish-target{display:inline-block;margin-top:4px;color:#FFFFFF;font-weight:700}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps .eli-step-title{display:flex;align-items:center;gap:7px;font:700 21px/1.15 Arial,sans-serif;letter-spacing:0;color:#FFFFFF;margin:0 0 5px}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-step-title .eli-number{flex-shrink:0}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-step-value{font:700 21px/1.2 Arial,sans-serif;color:#99C4E0;margin:0 0 4px}
+/* Water practice is a target panel; reserve cream tickets for recipes. */
+#kob-app #learnPourSlide .eli-ticket{background:transparent;color:#99C4E0;border:1px solid #99C4E0}
+#kob-app #learnPourSlide .eli-ticket::before,#kob-app #learnPourSlide .eli-ticket::after{display:none}
+#kob-app #learnPourSlide .eli-ticket .eli-band{background:transparent;color:#99C4E0;padding-left:8px}
+#kob-app #learnPourSlide .eli-ticket .eli-values,#kob-app #learnPourSlide .eli-ticket .eli-values :is(small,strong){color:#99C4E0}
+#kob-app #learnPourSlide .eli-ticket .eli-values>div+div{border-left-color:#527d85}
+#kob-app #learnPourSlide .eli-ticket p{color:#99C4E0;border-top-color:#527d85}

@@ -1,0 +1,44 @@
+#kob-app.brew-screen:not(.elp-learning) #petrolBrewPlayback .petrol-playback-options{display:none!important}
+#kob-app.brew-screen:not(.elp-learning) #petrolBrewPlayback .playback-controls{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px!important;margin:8px 0 0;padding:0}
+#kob-app.brew-screen:not(.elp-learning) #petrolBrewPlayback .playback-controls #simPlay{width:100%;min-height:48px!important;padding:11px!important;font:700 18px/1.2 Arial,sans-serif!important;border:2px solid #CC1A25!important;border-radius:7px;background:transparent;color:#FFFFFF}
+#kob-app #petrolBrewPlayback .ebl-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:8px 0;color:#99C4E0}
+#kob-app #petrolBrewPlayback .ebl-stages span{padding:8px 4px;text-align:center;border-bottom:2px solid #52747e;font:700 14px Arial,sans-serif}
+#kob-app #petrolBrewPlayback .ebl-stages span:last-child{grid-column:1/-1;padding:5px;font-size:13px}
+#kob-app #petrolBrewPlayback .ebl-stages [aria-current]{color:#1C343F;background:#99C4E0;border-color:#CC1A25}
+#kob-app #petrolBrewPlayback .ebl-cue{font:700 16px/1.3 Arial,sans-serif;color:#FFFFFF;margin:8px 0;min-height:42px}
+#kob-app.elp-learning .ebl-stages,#kob-app.elp-learning .ebl-cue,#kob-app.petrol-compact .ebl-stages,#kob-app.edc-complete .ebl-stages,#kob-app.edc-complete .ebl-cue{display:none!important}
+#kob-app #petrolBrewPlayback .ebo-audio button{min-height:40px;padding:7px 9px;border:1px solid #52747e;border-radius:7px;text-decoration:none;font:700 14px Arial,sans-serif}
+#kob-app #petrolBrewPlayback .ebo-audio [data-audio-toggle][aria-pressed=true]{color:#1C343F;background:#99C4E0;border-color:#99C4E0}
+#kob-app #petrolBrewPlayback .ebo-audio [data-audio-test]{font-weight:400}
+#kob-app #userSettings .ebl-options-link{color:#1C343F;font:14px Arial,sans-serif;min-height:44px}
+
+#kob-app.brew-screen.edc-complete:not(.elp-learning) #petrolBrewPlayback .playback-controls{display:none!important}
+
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback #simScrub{display:block!important;width:100%;height:24px;min-height:24px;margin:5px 0 0}
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback #simTimeline{display:flex!important;min-height:4px;margin:4px 0}
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback .focus-phase-labels{display:flex!important;justify-content:space-between;font:11px Arial,sans-serif}
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback :is(#simRewind,#simForward){display:block!important;min-width:44px;min-height:48px;font-size:19px;color:#99C4E0}
+#kob-app.brew-screen:not(.elp-learning) #petrolBrewPlayback .ebl-stages{display:none}
+#kob-app #petrolBrewPlayback .ebo-audio{justify-content:flex-start;gap:8px;flex-wrap:wrap}
+#kob-app #petrolBrewPlayback .ebl-speed{display:flex;align-items:center;gap:6px;margin-left:auto;color:#99C4E0;font:13px Arial,sans-serif}
+#kob-app #petrolBrewPlayback .ebl-speed select{min-height:38px;padding:6px 4px;border:1px solid #52747e;border-radius:7px;background:#1C343F;color:#FFFFFF;font:13px Arial,sans-serif;max-width:112px}
+#kob-app #petrolBrewPlayback [data-audio-test][hidden]{display:none!important}
+
+/* Stable geometry from Ready through Bloom, Delay, Pour and Drawdown. */
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage > #foundationPrompt{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:12px 25px 20px;align-content:center!important;align-items:start!important;gap:4px!important;box-sizing:border-box;height:90px!important;min-height:90px!important;max-height:90px!important;flex:0 0 90px!important;padding:8px 12px!important;overflow:visible!important}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage > #foundationPrompt[hidden]{visibility:hidden!important}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #foundationPrompt #guidePhase{font:700 10px/1.2 Arial,sans-serif!important;margin:0!important;grid-row:1}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #foundationPrompt #guideTarget{font:700 20px/1.2 Arial,sans-serif!important;margin:0!important;grid-row:2}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #foundationPrompt #guideNext{font:400 15px/1.2 Arial,sans-serif!important;margin:0!important;grid-row:3}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #foundationPrompt :is(#guideText,#guideZoneLesson,#guideHide){display:none!important}
+#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage > #brewerCanvas{height:clamp(150px,26dvh,215px)!important;min-height:0!important;max-height:none!important}
+#kob-app #petrolBrewPlayback .ebo-audio{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;min-height:40px;flex-wrap:nowrap}
+#kob-app #petrolBrewPlayback .ebo-audio [data-audio-test]{min-width:0;font-size:12px;padding-inline:4px}
+#kob-app #petrolBrewPlayback [data-audio-test][hidden]{display:block!important;visibility:hidden!important}
+#kob-app #petrolBrewPlayback .ebl-speed{margin-left:0;justify-self:end;gap:4px}
+@media(max-width:375px){#kob-app #petrolBrewPlayback .ebl-speed>span{display:none}#kob-app #petrolBrewPlayback .ebl-speed select{max-width:98px}}
+
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback .focus-phase-labels{display:grid!important;grid-template-columns:repeat(var(--brew-phase-count,4),minmax(0,1fr));gap:3px;margin:5px 0 7px;font:700 13px/1.15 Arial,sans-serif;color:#99C4E0}
+#kob-app #petrolBrewPlayback .focus-phase-labels>*{text-align:center;padding:5px 1px;min-height:25px;border-bottom:2px solid #52747e}
+#kob-app #petrolBrewPlayback .focus-phase-labels>[aria-current=step]{background:#99C4E0;color:#1C343F;border-color:#CC1A25}
+#kob-app.brew-screen:not(.elp-learning):not(.edc-complete) #petrolBrewPlayback #simTimeline{height:7px!important;min-height:7px!important}

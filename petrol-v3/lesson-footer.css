@@ -1,0 +1,40 @@
+/* One KODE footer treatment across the EVO and Dilution lessons. */
+/* The button draws the marker; suppress the older second circle inside it. */
+#kob-app.learn-five-flow .learn-shared-footer .learn-shared-dots button::before,
+#kob-app.learn-five-flow .learn-shared-footer .learn-shared-dots button::after{content:none!important;display:none!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots button[aria-current="step"]{background:#99C4E0!important;border-color:#99C4E0!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer,.efi-shell footer,#kode-dilution-five footer{display:grid!important;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;align-items:center!important;gap:6px!important;padding:10px 8px!important;box-sizing:border-box;border-top:1px solid #34535b;background:#1C343F;min-height:66px}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button,.efi-shell footer>button,#kode-dilution-five footer>button,#kode-dilution-five footer .lesson-actions button{height:44px!important;min-height:44px!important;margin:0!important;padding:8px 10px!important;border-radius:9px!important;border:1px solid #99C4E0!important;background:#1C343F!important;color:#FFFFFF!important;font:600 12px/1.15 Arial,sans-serif!important;white-space:nowrap!important;box-sizing:border-box;width:auto!important;max-width:none!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button:first-child,.efi-shell footer>[data-back],#kode-dilution-five footer>[data-back]{justify-self:start;min-width:66px}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>.learn-shared-forward,.efi-shell footer>[data-next],#kode-dilution-five footer>[data-next]{justify-self:end;border:2px solid #CC1A25!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots,.kode-footer-dots{display:flex!important;justify-content:center!important;align-items:center!important;gap:5px!important;padding:0!important;margin:0!important;width:64px!important;min-width:0}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots button,.kode-footer-dots span{display:block!important;position:static!important;width:6px!important;height:6px!important;min-width:6px!important;min-height:6px!important;padding:0!important;margin:0!important;flex:0 0 6px;border:1px solid #709aa5!important;border-radius:50%!important;background:transparent!important;box-sizing:border-box}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots button.active,#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots button[aria-current=true],.kode-footer-dots span.active{background:#99C4E0!important;border-color:#99C4E0!important}
+#kode-dilution-five footer:has(.lesson-actions:not([hidden])){grid-template-columns:66px minmax(0,1fr)!important}
+#kode-dilution-five footer:has(.lesson-actions:not([hidden]))>.kode-footer-dots{display:none!important}
+#kode-dilution-five footer .lesson-actions{justify-self:end;gap:8px!important}
+#kode-dilution-five footer .lesson-actions button{border:2px solid #CC1A25!important;padding-inline:8px!important}
+@media(max-width:380px){#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer,.efi-shell footer,#kode-dilution-five footer{padding-inline:6px!important;grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr)!important;gap:4px!important}.kode-footer-dots{width:58px!important}#kode-dilution-five footer>button{font-size:11px!important;padding-inline:7px!important}}
+
+/* Equal button dimensions, regardless of label length. */
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button,.efi-shell footer>button,#kode-dilution-five footer>button{width:100%!important;min-width:0!important;max-width:none!important;height:44px!important;justify-self:stretch!important;text-align:center!important;padding:6px!important;font:600 12px/1.15 Arial,sans-serif!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button:first-child,.efi-shell footer>[data-back],#kode-dilution-five footer>[data-back],#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>.learn-shared-forward,.efi-shell footer>[data-next],#kode-dilution-five footer>[data-next]{justify-self:stretch!important;min-width:0!important}
+#kode-dilution-five footer:has(.lesson-actions:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#kode-dilution-five footer .lesson-actions{display:contents!important}
+#kode-dilution-five footer .lesson-actions[hidden]{display:none!important}
+#kode-dilution-five footer .lesson-actions button{width:100%!important;height:44px!important;min-width:0!important;padding:5px!important;font-size:11px!important;text-align:center!important}
+@media(max-width:380px){#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button,.efi-shell footer>button,#kode-dilution-five footer>button{font-size:11px!important}}
+
+/* Align the standalone foundation footer with the shared lesson footer. */
+.efi-shell footer{margin-left:-16px!important;margin-right:-16px!important;margin-bottom:-12px!important;padding:10px 8px!important;min-height:66px!important;flex-shrink:0}
+.efi-shell footer .kode-footer-dots{align-self:center}
+
+#kode-dilution-five footer{margin-left:-16px!important;margin-right:-16px!important;margin-bottom:0!important;width:calc(100% + 32px)!important}
+#kode-dilution-five .phone{padding-bottom:0!important}
+
+/* Container-independent button widths across all lesson screens. */
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer,.efi-shell footer,#kode-dilution-five footer{grid-template-columns:136px 64px 136px!important;justify-content:space-between!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button,.efi-shell footer>button,#kode-dilution-five footer>button{width:136px!important;justify-self:center!important}
+@media(max-width:380px){#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer,.efi-shell footer,#kode-dilution-five footer{grid-template-columns:120px 58px 120px!important}#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button,.efi-shell footer>button,#kode-dilution-five footer>button{width:120px!important}}
+#kode-dilution-five footer:has(.lesson-actions:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#kode-dilution-five footer:has(.lesson-actions:not([hidden]))>button{width:100%!important}

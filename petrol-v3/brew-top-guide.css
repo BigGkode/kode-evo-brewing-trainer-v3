@@ -1,0 +1,107 @@
+/* One stationary guide above the illustrated brewer. */
+#kob-app .etg-guide{display:none}
+#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage>#foundationPrompt{visibility:visible!important;display:block!important;padding:6px 10px!important}
+#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #foundationPrompt>:not(.etg-guide){display:none!important}
+#kob-app.etg-enabled.brew-screen:not(.petrol-compact) .etg-guide{display:grid;grid-template-rows:25px 26px 18px;gap:4px;color:#99C4E0}
+#kob-app.etg-enabled.brew-screen .etg-sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;font:700 13px/1.2 Arial,sans-serif}
+#kob-app.etg-enabled.brew-screen .etg-sequence span{padding:4px 2px;text-align:center;white-space:nowrap}
+#kob-app.etg-enabled.brew-screen .etg-sequence .etg-active{background:#99C4E0;color:#1C343F}
+#kob-app.etg-enabled.brew-screen .etg-sequence .etg-done{color:#CC1A25}
+#kob-app.etg-enabled.brew-screen .etg-draw-label{font:700 13px/1.2 Arial,sans-serif;color:#99C4E0;padding:4px 0}
+#kob-app.etg-enabled.brew-screen .etg-guide [hidden]{display:none!important}
+#kob-app.etg-enabled.brew-screen .etg-title{font:700 23px/1.1 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+#kob-app.etg-enabled.brew-screen .etg-detail{font:14px/1.2 Arial,sans-serif;color:#99C4E0;white-space:nowrap}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback .focus-phase-labels,#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback #simTimeline{display:none!important}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning,.edc-complete) #petrolBrewPlayback #simScrub{height:34px;min-height:34px;margin:9px 0}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning,.edc-complete) #petrolBrewPlayback .playback-controls{grid-template-columns:50px minmax(0,1fr) 50px;gap:7px}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning,.edc-complete) #petrolBrewPlayback .playback-controls :is(#simPlay,#simRewind,#simForward){min-height:54px;height:54px;line-height:1.2}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning,.edc-complete) #petrolBrewPlayback #simPlay{font-size:20px}
+#kob-app .etg-finish{display:block;width:100%;min-height:40px;padding:7px;margin:4px 0 6px;border:1px solid #99C4E0;background:#1C343F;color:#FFFFFF;font:700 14px/1.2 Arial,sans-serif}
+#kob-app .etg-finish[hidden]{display:none!important}
+#kob-app .etg-scale-instruction{display:none}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage>#foundationPrompt{height:40px!important;min-height:40px!important;max-height:40px!important;flex-basis:40px!important}
+#kob-app.etg-enabled.brew-screen:not(.petrol-compact) .etg-guide{grid-template-rows:25px;gap:0}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .brew-scale{display:grid!important;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:center;min-height:72px;padding:6px 8px;box-sizing:border-box}
+#kob-app.etg-enabled.brew-screen:not(.petrol-compact) .etg-scale-instruction{display:grid;gap:4px;min-width:0}
+#kob-app.etg-enabled.brew-screen .etg-scale-instruction .etg-title{font:700 19px/1.15 Arial,sans-serif;color:#1C343F;white-space:normal}
+#kob-app.etg-enabled.brew-screen .etg-scale-instruction .etg-detail{font:13px/1.25 Arial,sans-serif;color:#1C343F;white-space:normal}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback #simTimeline{display:flex!important;height:6px!important;min-height:6px!important;margin:0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback .focus-phase-labels{display:grid!important;grid-template-columns:repeat(var(--brew-phase-count,4),1fr);gap:3px;margin:2px 0 4px!important;font:11px/1.2 Arial,sans-serif}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback .focus-phase-labels>*{background:transparent!important;color:#99C4E0;min-height:14px;padding:0;border:0}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback .focus-phase-labels>[aria-current=step]{color:#CC1A25;font-weight:700}
+/* Reserve the full footer at every stage, including the final-drips action. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{flex:0 0 216px!important;height:216px!important;min-height:216px!important;max-height:216px!important;padding:7px 8px!important;box-sizing:border-box}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim .simstage>#brewerCanvas{height:clamp(140px,calc(100dvh - 600px),180px)!important;min-height:0!important}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback .playback-controls{margin:6px 0 0!important;grid-template-columns:50px minmax(0,1fr) 50px!important}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback #simScrub{margin:4px 0!important;height:32px!important;min-height:32px!important}
+#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback .etg-finish{height:40px;min-height:40px;margin:2px 0 4px;box-sizing:border-box}
+#kob-app .etg-guide.etg-change{animation:etg-stage-change .65s ease-out}
+@keyframes etg-stage-change{from{background:#244d57}to{background:transparent}}
+@media(prefers-reduced-motion:reduce){#kob-app .etg-guide.etg-change{animation:none}}
+@media(max-width:375px){#kob-app.etg-enabled.brew-screen .etg-title{font-size:21px}#kob-app.etg-enabled.brew-screen .etg-detail{font-size:12px}}
+/* Ready/rewind must not reactivate the legacy floating prompt or scale target. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage{display:flex!important;flex-direction:column!important;position:relative!important;height:auto!important;min-height:0!important;padding:0!important;overflow:hidden!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage>#foundationPrompt{position:static!important;inset:auto!important;transform:none!important;order:0!important;width:100%!important;height:40px!important;min-height:40px!important;max-height:40px!important;flex:0 0 40px!important;margin:0!important;padding:6px 10px!important;visibility:visible!important;opacity:1!important;background:#1C343F!important;color:#99C4E0!important;border:0!important;box-sizing:border-box!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #foundationPrompt .etg-guide{position:static!important;inset:auto!important;transform:none!important;width:100%!important;margin:0!important;background:transparent!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerCanvas{order:1!important;flex:none!important;position:static!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .brew-scale{order:2!important;position:static!important;display:grid!important;grid-template-columns:110px minmax(0,1fr)!important;grid-template-rows:auto!important;gap:10px!important;width:100%!important;min-height:76px!important;height:auto!important;flex:none!important;margin:0!important;padding:7px 8px!important;background:#FFF1E1!important;box-sizing:border-box!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewScaleTarget{display:none!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .brew-scale>div{grid-column:1!important;grid-row:1!important;min-width:0!important;width:auto!important;margin:0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .etg-scale-instruction{grid-column:2!important;grid-row:1!important;display:grid!important;align-content:center!important;width:auto!important;min-width:0!important;margin:0!important;padding:0!important;position:static!important;background:transparent!important;text-transform:none!important;letter-spacing:normal!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) .etg-scale-instruction .etg-title{font:700 19px/1.15 Arial,sans-serif!important;color:#1C343F!important;text-transform:none!important;letter-spacing:normal!important;white-space:normal!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) .etg-scale-instruction .etg-detail{font:13px/1.25 Arial,sans-serif!important;color:#1C343F!important;text-transform:none!important;letter-spacing:normal!important;white-space:normal!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .simstatus{order:3!important;position:static!important;flex:none!important}
+/* The timeline stays compact even before the live guide has mounted. */
+#kob-app#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #petrolBrewPlayback .focus-phase-labels{display:grid!important;grid-template-columns:repeat(var(--brew-phase-count,4),1fr)!important;gap:3px!important;margin:2px 0 4px!important;font:11px/1.2 Arial,sans-serif!important}
+#kob-app#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #petrolBrewPlayback .focus-phase-labels>*{background:transparent!important;border:0!important;min-height:14px!important;height:auto!important;padding:0!important;color:#99C4E0!important;text-align:center}
+#kob-app#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #petrolBrewPlayback .focus-phase-labels>[aria-current=step]{color:#CC1A25!important;font-weight:700!important}
+/* Final reading order: stage, instruction, generous artwork, slim scale. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage>#foundationPrompt{height:90px!important;min-height:90px!important;max-height:90px!important;flex-basis:90px!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #foundationPrompt .etg-guide{display:grid!important;grid-template-rows:25px auto!important;gap:6px!important}
+#kob-app.etg-enabled.brew-screen .etg-top-instruction{display:grid;gap:4px;min-width:0;margin:0;padding:0;background:transparent}
+#kob-app.etg-enabled.brew-screen .etg-top-instruction .etg-title{font:700 23px/1.15 Arial,sans-serif!important;color:#FFFFFF!important;text-transform:none!important;letter-spacing:normal!important}
+#kob-app.etg-enabled.brew-screen .etg-top-instruction .etg-detail{font:14px/1.25 Arial,sans-serif!important;color:#99C4E0!important;text-transform:none!important;letter-spacing:normal!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerCanvas{height:clamp(180px,calc(100dvh - 560px),240px)!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerSim .brew-scale{display:flex!important;justify-content:center!important;min-height:54px!important;height:54px!important;padding:4px 8px!important}
+@media(max-width:375px){#kob-app.etg-enabled.brew-screen .etg-top-instruction .etg-title{font-size:21px!important}#kob-app.etg-enabled.brew-screen .etg-top-instruction .etg-detail{font-size:13px!important}}
+/* Tighter secondary controls; the saved space belongs to the brewer. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #petrolBrewPlayback .ebo-audio{min-height:36px!important;gap:5px!important}
+#kob-app#kob-app#kob-app #petrolBrewPlayback [data-audio-toggle]{display:grid;place-items:center;width:36px;min-width:36px;min-height:36px;padding:6px;border:0;background:transparent;color:#99C4E0}
+#kob-app #petrolBrewPlayback [data-audio-toggle] svg{display:block;width:21px;height:21px}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen #petrolBrewPlayback .ebl-speed{font-size:12px}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen #petrolBrewPlayback .ebl-speed select{min-height:32px;height:32px;font-size:12px;padding:4px}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{height:206px!important;min-height:206px!important;max-height:206px!important;flex-basis:206px!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #brewerCanvas{height:clamp(210px,calc(100dvh - 530px),250px)!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution) #brewerSim .simstage>#foundationPrompt{padding:7px 12px!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #foundationPrompt .etg-guide{grid-template-rows:25px auto!important;gap:8px!important}
+#kob-app .etg-top-instruction{align-content:start}
+#kob-app .etg-top-instruction .etg-title{margin:0!important}
+#kob-app .etg-top-instruction .etg-detail{margin:0!important}
+/* Allocate the actual remaining height rather than guessing a canvas height. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning)>main{display:flex!important;flex-direction:column!important;gap:8px!important;padding-bottom:8px!important;box-sizing:border-box!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #foundationSummary{flex:0 0 auto!important;margin-bottom:0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim{display:flex!important;flex-direction:column!important;flex:1 1 0!important;min-height:0!important;margin:0!important;padding:0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim>.simlayout,#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim .focus-playback{display:flex!important;flex-direction:column!important;flex:1 1 0!important;min-height:0!important;gap:0!important;padding:0!important;margin:0!important;width:100%!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim .simstage{flex:1 1 0!important;min-height:0!important;height:100%!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning) #brewerSim .simstage>#brewerCanvas{flex:1 1 0!important;height:0!important;min-height:150px!important;max-height:none!important;width:100%!important}
+/* Instruction leads; a quiet stage caption sits at the artwork boundary. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact) #foundationPrompt .etg-guide{grid-template-rows:auto 18px!important;gap:5px!important}
+#kob-app.etg-enabled.brew-screen .etg-top-instruction{order:0}
+#kob-app.etg-enabled.brew-screen .etg-sequence,#kob-app.etg-enabled.brew-screen .etg-draw-label{order:1;font:700 12px/1.2 Arial,sans-serif;padding:0}
+#kob-app.etg-enabled.brew-screen .etg-sequence span{padding:1px 2px;background:transparent!important;color:#FFFFFF}
+#kob-app.etg-enabled.brew-screen .etg-sequence .etg-active,#kob-app.etg-enabled.brew-screen .etg-sequence .etg-done{background:transparent!important;color:#CC1A25}
+/* Keep the final-drips controls comfortably inside the phone viewport. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{padding:6px 8px 16px!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback #simScrub{height:26px!important;min-height:26px!important;margin:2px 0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback .playback-controls{margin:3px 0 0!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback .playback-controls :is(#simPlay,#simRewind,#simForward){height:46px!important;min-height:46px!important}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.elp-learning) #petrolBrewPlayback .etg-finish{height:38px!important;min-height:38px!important;margin:2px 0!important}
+
+/* KODE scale readout: petrol case, blue caption, white weight. */
+#kob-app.brew-screen #brewerSim .brew-scale>div{background:#1C343F!important;color:#FFFFFF!important}
+#kob-app.brew-screen #brewerSim .brew-scale>div>span{color:#99C4E0!important}
+#kob-app.brew-screen #brewerSim .brew-scale strong{color:#FFFFFF!important}
+/* One bottom control group: no detached play row or empty reserved strip. */
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{position:fixed!important;inset:auto 0 0!important;width:calc(100% - 16px)!important;max-width:424px!important;height:206px!important;min-height:206px!important;max-height:206px!important;margin:0 auto!important;padding:4px 0 10px!important;display:flex!important;flex-direction:column!important;background:#1C343F;z-index:5}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback .playback-controls{position:static!important;inset:auto!important;transform:none!important;width:100%!important;max-width:none!important;margin:auto 0 0!important;flex-shrink:0}
+#kob-app#kob-app#kob-app.etg-enabled.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>main{margin-bottom:206px!important}

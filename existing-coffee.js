@@ -1,7 +1,7 @@
 'use strict';
 const showDilutionOnTicket = document.currentScript?.hasAttribute('data-dilution-ticket');
 document.addEventListener('DOMContentLoaded',()=>{
- const $=id=>document.getElementById(id),app=$('kob-app'),names=['Tea-like','Delicate','Bright','Classic','Rich','Intense'],targets=[1.19,1.23,1.28,1.34,1.39,1.45];
+ const $=id=>document.getElementById(id),app=$('kob-app'),names=['Tea-like','Delicate','Bright','Classic','Rich','Intense'],targets=[1.18,...[13,13.5,14,14.5,15].map(dose=>22*dose/(250-2*dose)*.963)];
  const picker = document.createElement('dialog');
  picker.id = 'existingCoffeePicker';
  picker.setAttribute('aria-labelledby', 'existingCoffeeTitle');

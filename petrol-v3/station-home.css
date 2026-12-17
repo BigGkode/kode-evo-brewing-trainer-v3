@@ -1,4 +1,4 @@
-#kob-app #brewWelcome.station-landing{background:#173f46!important;color:#fffdf7!important;max-width:580px!important;padding:clamp(16px,5vw,34px)!important}
+#kob-app #brewWelcome.station-landing{background:#0A4954!important;color:#FFFFFF!important;max-width:580px!important;padding:clamp(16px,5vw,34px)!important}
 #kob-app #brewWelcome.station-landing>:not(.station-home){display:none!important}
 #kob-app .station-home [hidden]{display:none!important}
 #kob-app .station-home h2,#kob-app .station-home h3{color:inherit;line-height:1.05;margin:0 0 8px}
@@ -9,31 +9,31 @@
 #kob-app .station-hint{color:#cce6ee}
 #kob-app .station-rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin:9px 0 12px}
 #kob-app .station-rail::before{content:'';position:absolute;left:10%;right:10%;top:17px;border-top:1px solid #8ebcc7}
-#kob-app .station-rail button{z-index:1;display:grid;justify-items:center;align-content:start;gap:5px;min-width:0;min-height:50px;padding:6px 0;background:none;border:0;color:#fffdf7;font-size:11px}
+#kob-app .station-rail button{z-index:1;display:grid;justify-items:center;align-content:start;gap:5px;min-width:0;min-height:50px;padding:6px 0;background:none;border:0;color:#FFFFFF;font-size:11px}
 #kob-app .station-rail button::before{content:'';width:23px;height:23px;border:3px solid #cce6ee;border-radius:50%;background:var(--bean)}
 #kob-app .station-rail button[aria-pressed=true]{font-weight:700}
-#kob-app .station-rail button[aria-pressed=true]::before{border-color:#fffdf7;outline:3px solid #b9362c;outline-offset:1px}
-#kob-app .station-ticket{background:#f8f5ec;color:#173f46;padding:14px;border-radius:8px}
+#kob-app .station-rail button[aria-pressed=true]::before{border-color:#FFFFFF;outline:3px solid #CC1A25;outline-offset:1px}
+#kob-app .station-ticket{background:#f8f5ec;color:#0A4954;padding:14px;border-radius:8px}
 #kob-app .station-kicker{font-size:10px;font-weight:700;letter-spacing:.12em}
-#kob-app .station-destination{font-size:38px;line-height:1;margin:4px 0 8px;color:#173f46}
+#kob-app .station-destination{font-size:38px;line-height:1;margin:4px 0 8px;color:#0A4954}
 #kob-app .station-destination::after{content:'';display:inline-block;width:.32em;height:.32em;margin-left:.24em;border-radius:50%;background:var(--bean);vertical-align:middle}
 #kob-app .station-route-summary{background:#e5eff0;border-radius:4px;padding:7px 9px;font-weight:700}
 #kob-app .station-routes{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:7px}
-#kob-app .station-routes button{background:transparent;color:#173f46;border:1px solid #9eb2a8;min-height:44px}
-#kob-app .station-routes button[aria-pressed=true]{background:#173f46;color:#fffdf7}
+#kob-app .station-routes button{background:transparent;color:#0A4954;border:1px solid #9eb2a8;min-height:44px}
+#kob-app .station-routes button[aria-pressed=true]{background:#0A4954;color:#FFFFFF}
 #kob-app .station-routes button:disabled{opacity:.5}
 #kob-app .station-journey{display:flex;justify-content:space-around;position:relative;list-style:none;padding:8px 0 0;margin:8px 0;counter-reset:journey}
 #kob-app .station-journey::before{content:'';position:absolute;left:14%;right:14%;top:19px;border-top:1px solid #8ebcc7}
 #kob-app .station-journey li{position:relative;display:grid;justify-items:center;gap:4px;flex:1;font-size:11px;text-align:center;counter-increment:journey}
 #kob-app .station-journey li::before{content:counter(journey);display:grid;place-items:center;width:22px;height:22px;border:1px solid #8ebcc7;border-radius:50%;background:#cce6ee;font-weight:700}
-#kob-app .station-continue{width:100%;min-height:46px;background:#b9362c;border:0;color:#fffdf7;font-weight:700;text-align:left}
+#kob-app .station-continue{width:100%;min-height:46px;background:#CC1A25;border:0;color:#FFFFFF;font-weight:700;text-align:left}
 #kob-app .station-support{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 10px}
-#kob-app .station-link{background:none;border:0;color:#fffdf7;text-decoration:underline;min-height:44px;padding:0;font-size:12px}
+#kob-app .station-link{background:none;border:0;color:#FFFFFF;text-decoration:underline;min-height:44px;padding:0;font-size:12px}
 
 /* Keep planner labels legible on the petrol surface. */
 #kob-app #foundationChoice.station-quick-active .petrol-station-intro h2,
 #kob-app #foundationChoice.station-quick-active .station-quick-journey > li {
- color:#fffdf7;
+ color:#FFFFFF;
 }
 #kob-app #foundationChoice.station-quick-active .station-quick-journey > li[aria-current="step"] {
  color:var(--petrol-blue);
@@ -58,7 +58,7 @@
  width:min(100%,460px);
  margin-inline:auto;
  padding:12px 0 20px;
- color:#fffdf7;
+ color:#FFFFFF;
 }
 #kob-app #petrolDilutionFlow .petrol-dilution-nav {
  display:flex;
@@ -89,7 +89,7 @@
  padding:13px;
  border-radius:8px;
  background:var(--petrol-paper);
- color:#10343b;
+ color:#1C343F;
 }
 #kob-app #petrolDilutionFlow .petrol-dilution-route {
  display:flex;
@@ -122,18 +122,18 @@
 }
 #kob-app #petrolDilutionFlow dl { margin:0; padding:10px; background:var(--petrol-panel); border-radius:7px; }
 #kob-app #petrolDilutionFlow dl div { display:flex; justify-content:space-between; gap:8px; }
-#kob-app #petrolDilutionFlow dd { margin:0; white-space:nowrap; color:#fffdf7; }
+#kob-app #petrolDilutionFlow dd { margin:0; white-space:nowrap; color:#FFFFFF; }
 #kob-app #petrolDilutionFlow [data-dilution-advance] {
  min-height:44px;
- border:2px solid #f16b60;
+ border:2px solid #CC1A25;
  background:var(--petrol-panel);
- color:#fffdf7;
+ color:#FFFFFF;
  font-weight:700;
 }
 
 #kob-app #dilutionCalculator.petrol-calculator {
  box-sizing:border-box; width:min(420px,calc(100vw - 24px)); max-height:calc(100dvh - 24px);
- padding:16px; border-color:#52747e; background:var(--petrol-preview); color:#fffdf7;
+ padding:16px; border-color:#52747e; background:var(--petrol-preview); color:#FFFFFF;
 }
 #kob-app #dilutionCalculator.petrol-calculator::backdrop {background:#03171bc2}
 #kob-app .petrol-calculator h2 {margin:0 42px 6px 0; color:inherit; font:700 24px/1.15 system-ui,sans-serif}
@@ -146,11 +146,11 @@
 #kob-app .petrol-calculator-fields label:last-child {grid-column:1 / -1}
 #kob-app #dilutionCalculator.petrol-calculator input {
  min-height:44px; border-color:#52747e; background:var(--petrol-panel);
- color:#fffdf7; color-scheme:dark; font:inherit; font-size:16px;
+ color:#FFFFFF; color-scheme:dark; font:inherit; font-size:16px;
 }
-#kob-app #dilutionCalculator.petrol-calculator input:focus-visible {outline:2px solid #f16b60; outline-offset:1px}
+#kob-app #dilutionCalculator.petrol-calculator input:focus-visible {outline:2px solid #CC1A25; outline-offset:1px}
 #kob-app #dilutionCalculator.petrol-calculator #calcOutput {
- margin:12px 0 2px; padding:12px; border-radius:8px; background:var(--petrol-paper); color:#10343b;
+ margin:12px 0 2px; padding:12px; border-radius:8px; background:var(--petrol-paper); color:#1C343F;
 }
 #kob-app #dilutionCalculator.petrol-calculator #calcOutput.dilution-water-result {
  background:var(--petrol-blue); color:var(--petrol-preview);
@@ -160,10 +160,10 @@
  min-height:44px; padding:4px 0; border:0; background:transparent; color:var(--petrol-blue); text-decoration:underline;
 }
 #kob-app #dilutionCalculator.petrol-calculator :is(.calculator-close,.dialog-end button) {
- min-height:44px; background:var(--petrol-panel); color:#fffdf7;
+ min-height:44px; background:var(--petrol-panel); color:#FFFFFF;
 }
 #kob-app #dilutionCalculator.petrol-calculator .dialog-end {margin-top:0; border-color:#52747e}
-#kob-app #dilutionCalculator.petrol-calculator .dialog-end button {width:100%; border:2px solid #f16b60}
+#kob-app #dilutionCalculator.petrol-calculator .dialog-end button {width:100%; border:2px solid #CC1A25}
 #kob-app #petrolDilutionFlow [data-dilution-demo] {
  justify-self:start; min-height:44px; padding:6px 0; border:0;
  background:transparent; color:var(--petrol-blue); text-decoration:underline;
@@ -171,7 +171,7 @@
 #kob-app #petrolDilutionIllustration {
  box-sizing:border-box; position:fixed; inset:0; margin:0;
  width:100%; max-width:none; height:100%; max-height:none; overflow:auto;
- border:0; padding:clamp(16px,4vw,30px); background:var(--petrol-preview); color:#fffdf7;
+ border:0; padding:clamp(16px,4vw,30px); background:var(--petrol-preview); color:#FFFFFF;
 }
 #kob-app #petrolDilutionIllustration[open] {
  display:grid; align-content:start; justify-items:stretch; gap:12px;
@@ -193,12 +193,12 @@
 }
 #kob-app #petrolDilutionIllustration .petrol-pour-scale {
  display:flex; align-items:center; justify-content:space-between; gap:12px;
- width:100%; padding:8px 12px; border-radius:6px; background:var(--petrol-panel); color:#fffdf7;
+ width:100%; padding:8px 12px; border-radius:6px; background:var(--petrol-panel); color:#FFFFFF;
 }
 #kob-app .petrol-pour-scale span {font-size:13px}
 #kob-app .petrol-pour-scale strong {font-size:23px; font-variant-numeric:tabular-nums}
 #kob-app #petrolDilutionIllustration [data-play] {
- min-height:44px; border:2px solid #f16b60; background:var(--petrol-panel); color:#fffdf7; font-weight:700;
+ min-height:44px; border:2px solid #CC1A25; background:var(--petrol-panel); color:#FFFFFF; font-weight:700;
 }
 #kob-app #petrolDilutionIllustration [data-status]:empty {display:none}
 #kob-app #fb45Introduction.petrol-introduction:not([hidden]) {
@@ -214,7 +214,7 @@
  flex:1 1 0; overflow:auto !important; overscroll-behavior:contain;
 }
 #kob-app #fb45Introduction.petrol-introduction .petrol-intro-explanation-heading {
- margin:8px 0 0; font-size:17px; color:#fffdf7 !important;
+ margin:8px 0 0; font-size:17px; color:#FFFFFF !important;
 }
 #kob-app #fb45Introduction.petrol-introduction .petrol-intro-explanation-heading[hidden] {display:none}
 #kob-app #fb45Introduction.petrol-introduction .petrol-intro-brand-lead {
@@ -265,7 +265,7 @@
  font-weight:700; text-align:left; text-decoration:none;
 }
 #kob-app #fb45Introduction.petrol-introduction .petrol-intro-watch:hover {
- background:#fffdf7 !important;
+ background:#FFFFFF !important;
 }
 #kob-app .petrol-intro-play {
  display:grid; place-items:center; flex:none; width:24px; height:24px;
@@ -280,7 +280,7 @@
 }
 #kob-app .petrol-intro-technique li {
  display:grid; gap:2px; padding:9px 12px; border-left:2px solid var(--petrol-blue);
- border-radius:4px; background:var(--petrol-panel); color:#fffdf7;
+ border-radius:4px; background:var(--petrol-panel); color:#FFFFFF;
 }
 #kob-app .petrol-intro-technique strong {color:var(--petrol-blue)}
 #kob-app #fb45Introduction.petrol-intro-finish #introSlideTitle {
@@ -290,7 +290,7 @@
 #kob-app #fb45Introduction.petrol-intro-finish #introSlideBody {max-width:40ch; white-space:pre-line}
 #kob-app dialog.petrol-intro-video {
  width:min(480px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:16px;
- border:1px solid #658693; border-radius:12px; background:var(--petrol-preview); color:#fffdf7;
+ border:1px solid #658693; border-radius:12px; background:var(--petrol-preview); color:#FFFFFF;
 }
 #kob-app dialog.petrol-intro-video::backdrop {background:#001519ce}
 #kob-app .petrol-intro-video h2 {margin:10px 0;color:inherit;font:700 25px system-ui,sans-serif}

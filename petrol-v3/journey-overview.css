@@ -1,0 +1,37 @@
+#kob-app .ejo-home-entry{display:block;width:100%;padding:0;margin:0;border:0;background:transparent;border-radius:0;color:inherit}
+#kob-app .ejo-home-entry:hover{background:transparent}
+#kob-app #evoJourneyOverview{position:fixed;inset:0;margin:0 auto;width:100%;max-width:440px;height:100dvh;max-height:100dvh;padding:0;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;box-sizing:border-box;overflow:auto}
+#kob-app #evoJourneyOverview::backdrop{background:#1C343F}
+#kob-app #evoJourneyOverview .ejo-shell{min-height:100%;display:flex;flex-direction:column;padding:0 16px 14px;box-sizing:border-box}
+#kob-app #evoJourneyOverview .ejo-header{display:flex;align-items:center;justify-content:space-between;height:48px;min-height:48px;padding:0;border-bottom:1px solid #416169}
+#kob-app #evoJourneyOverview .ejo-header button{min-width:44px;min-height:44px;padding:0;background:transparent;border:0;border-radius:0;font:12px Arial,sans-serif;color:#99C4E0}
+#kob-app #evoJourneyOverview .ejo-logo{font:400 27px Arial,sans-serif;letter-spacing:3px;color:#99C4E0}
+#kob-app #evoJourneyOverview .ejo-logo span{color:#CC1A25}
+#kob-app #evoJourneyOverview .ejo-body{flex:1;padding-top:20px}
+#kob-app #evoJourneyOverview h2{font:700 29px/1.1 Arial,sans-serif;color:#FFFFFF;margin:0 0 8px}
+#kob-app #evoJourneyOverview .ejo-intro{font:14px/1.3 Arial,sans-serif;color:#99C4E0;margin:0 0 20px}
+#kob-app #evoJourneyOverview .ejo-stations{list-style:none;position:relative;padding:0;margin:0}
+#kob-app #evoJourneyOverview .ejo-stations:before{content:'';position:absolute;left:15px;top:20px;bottom:52px;width:2px;background:#99C4E0}
+#kob-app #evoJourneyOverview .ejo-stations li{position:relative;display:grid;grid-template-columns:34px minmax(0,1fr);gap:16px;align-items:start;min-height:87px;padding:7px 0 14px}
+#kob-app #evoJourneyOverview .ejo-number{display:grid;place-items:center;width:32px;height:32px;background:#1C343F;border:2px solid #99C4E0;border-radius:50%;font:700 15px Arial,sans-serif;color:#99C4E0}
+#kob-app #evoJourneyOverview .ejo-stations li:first-child .ejo-number,#kob-app #evoJourneyOverview .ejo-stations li:last-child .ejo-number{border-color:#CC1A25;color:#FFFFFF}
+#kob-app #evoJourneyOverview h3{font:700 20px/1.2 Arial,sans-serif;color:#FFFFFF;margin:2px 0 5px}
+#kob-app #evoJourneyOverview .ejo-stations p{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:0}
+#kob-app #evoJourneyOverview .ejo-note{font:13px Arial,sans-serif;color:#99C4E0;margin:0 0 12px}
+#kob-app #evoJourneyOverview footer{margin:0;padding:10px 0 0;border:0}
+#kob-app #evoJourneyOverview footer button{width:100%;min-height:46px;border:2px solid #CC1A25;border-radius:7px;background:transparent;color:#FFFFFF;font:700 15px Arial,sans-serif;padding:10px}
+#kob-app #evoJourneyOverview footer .ejo-revisit{min-height:36px;margin-top:5px;border:0;padding:7px;color:#99C4E0;text-decoration:underline;font:13px Arial,sans-serif}
+#kob-app #evoJourneyOverview footer .ejo-revisit[hidden]{display:none!important}
+#kob-app #userSettings.evo-settings-accordion .ejo-settings-first{margin-bottom:16px;border:1px solid #99C4E0}
+#kob-app #userSettings.evo-settings-accordion .ejo-settings-first>summary{background:#99C4E0;color:#1C343F}
+#kob-app #userSettings.evo-settings-accordion .ejo-settings-first>summary small{color:#1C343F}
+#kob-app #userSettings.evo-settings-accordion .ejo-settings-map{display:block;min-height:38px;margin:0 0 8px;padding:4px 0;border:0;background:transparent;color:#99C4E0;font:14px Arial,sans-serif;text-align:left;text-decoration:underline}
+@media(max-height:750px){#kob-app #evoJourneyOverview .ejo-body{padding-top:14px}#kob-app #evoJourneyOverview .ejo-stations li{min-height:80px}#kob-app #evoJourneyOverview .ejo-intro{margin-bottom:14px}}
+#kob-app #evoJourneyOverview .ejo-stations li{min-height:116px;align-items:start}
+#kob-app #evoJourneyOverview .ejo-stations:before{bottom:72px}
+#kob-app #evoJourneyOverview .ejo-step{display:block;width:100%;min-height:72px;margin:0;padding:0 0 12px;text-align:left;background:transparent;border:0;color:inherit}
+#kob-app #evoJourneyOverview .ejo-step:focus-visible{outline:2px solid #99C4E0;outline-offset:4px}
+#kob-app#kob-app .petrol-start-panel [data-petrol-start].ejo-home-secondary{border:0!important;background:transparent!important;min-height:44px!important;padding:10px 0!important;color:#99C4E0!important;box-shadow:none!important;display:block;text-align:left}
+#kob-app#kob-app .petrol-start-panel .ejo-home-secondary small,#kob-app#kob-app .petrol-start-panel .ejo-home-secondary svg{display:none!important}
+#kob-app#kob-app .petrol-start-panel .ejo-home-secondary strong{font:14px/1.4 Arial,sans-serif!important;text-decoration:underline}
+#kob-app#kob-app .petrol-start-panel .ejo-home-secondary:before,#kob-app#kob-app .petrol-start-panel .ejo-home-secondary:after{display:none!important}

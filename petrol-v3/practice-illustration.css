@@ -1,0 +1,5 @@
+/* Lesson 03: a quiet water-only cue, using the established card position. */
+#kob-app #learnPracticeSlide .practice-equipment-note{display:grid;grid-template-columns:36px minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:13px;height:auto;min-height:0;padding:16px 0;margin:0;background:transparent;color:#99C4E0;border:0;border-top:1px solid #416169;border-radius:0}
+#kob-app #learnPracticeSlide .practice-equipment-note>svg{width:30px;height:42px}
+#kob-app #learnPracticeSlide .practice-equipment-note strong{display:block;color:#FFFFFF;font:700 18px/1.25 Arial,sans-serif;margin:0 0 5px}
+#kob-app #learnPracticeSlide .practice-equipment-note p{color:#99C4E0;font:14px/1.4 Arial,sans-serif;margin:0}

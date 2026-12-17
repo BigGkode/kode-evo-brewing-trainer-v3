@@ -1,0 +1,12 @@
+#kob-app#kob-app #evoJourneyHome li .ejh-step .ejh-number{background:#99C4E0!important;border-color:#99C4E0!important;color:#1C343F!important}
+#kob-app #evoJourneyHome li[hidden]{display:none!important}
+#kob-app #evoJourneyHome .ejh-hide-lesson{flex:0 0 46px;min-height:44px;padding:0;border:0;background:transparent;color:#99C4E0;font:12px Arial,sans-serif;text-decoration:underline}
+#kob-app #evoJourneyHome .ejh-hidden-lesson .ejh-step strong::after{content:' · hidden';font:12px Arial,sans-serif;color:#99C4E0}
+#kob-app #evoJourneyHome .ejh-show-hidden{display:block;min-height:44px;padding:8px 0;margin-top:10px;color:#99C4E0;background:transparent;border:0;text-decoration:underline;font:13px Arial,sans-serif;text-align:left}
+#kob-app #evoJourneyHome li:not(:has(~li:not([hidden])))::before{display:none}
+#kob-app .ejh-visibility-settings h4{margin:12px 0 6px}
+#kob-app .ejh-visibility-settings label{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
+#kob-app .ejh-visibility-settings input{accent-color:#99C4E0}
+#kob-app #userSettings .ejh-restore-all{display:block!important;width:100%;min-height:44px;margin:0 0 12px;border:2px solid #CC1A25;background:#FFF1E1;color:#1C343F;font-weight:700}
+#kob-app #evoJourneyHome .ejh-hidden-list{border-top:1px solid #47616c;margin:3px 0 8px;padding-top:4px;color:#99C4E0;font:13px Arial,sans-serif}#kob-app #evoJourneyHome .ejh-hidden-list>div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}#kob-app #evoJourneyHome .ejh-hidden-list button{min-height:44px;border:0;background:transparent;color:#99C4E0;text-decoration:underline;padding:0 4px}
+

@@ -3,9 +3,9 @@ const usePetrolDilutionFlow = document.currentScript?.hasAttribute('data-petrol-
 const usePetrolIntroduction = document.currentScript?.hasAttribute('data-petrol-intro');
 document.addEventListener('DOMContentLoaded',()=>{
  const app=document.getElementById('kob-app'),$=id=>document.getElementById(id);
- const names=['Tea-like','Delicate','Bright','Classic','Rich','Intense'];
+ const names=['Tea-like','Delicate','Bright','Classic','Rich','Intense','Mellow','Light','Ultra light'];
  // Recipe targets are assumptions, not refractometer measurements.
- const targets=[1.19,1.23,1.28,1.34,1.39,1.45];
+ const targets=[1.18,...[13,13.5,14,14.5,15].map(dose=>22*dose/(250-2*dose)*.963),1.12,1.06,1.00];
  let dilutionLanding=false;let inPlaceDilution=false,zeroed=false,liftProgress=0,liftRaf=null;let selectingFinish=false,finishChosen=false,passingChoice=false,directDilution=false;let level=1,target=3,selected=false,amount=0,started=false,done=false,raf=null,last=null;
  const nav=document.createElement('nav');nav.className='evo-levels';nav.setAttribute('aria-label','EVO brewing stage');
  nav.innerHTML='<button id="fb45IntroTab" aria-pressed="true">Discover <span>FB45 × EVO</span></button><button data-evo="1" aria-pressed="true">EVO 1 <span>Foundation</span></button><button data-evo="2" aria-pressed="false">EVO 2 <span>Dilution</span></button>';
@@ -75,7 +75,6 @@ document.addEventListener('DOMContentLoaded',()=>{
   {title:'Three zones in the FB45',lead:'From the filter wall to the outlet.',showZones:true},
   {title:'The ridge seats the filter',lead:'Ridge Technology™',image:'fb45-ridge.webp',alt:'FB45 cutaway with the ridge highlighted in green',body:'The ridge gives the filter a consistent shape. Minimal contact above the ridge helps reduce bypass and directs water through the coffee.'},
   {title:'Give coffee a clear path',lead:'Receptor Technology™',image:'fb45-exit-zone.webp',alt:'FB45 cutaway highlighting the exit zone in amber',body:'The receptors promote even extraction across the coffee bed and guide brewed coffee through multiple exit points.'},
-  {title:'Every gram counts.',lead:'Find the brew that tastes right to you.',body:'Try a step towards Delicate. If you still love the cup, use only the coffee you need to brew it again.\n\nOne brew at a time, that respects your budget, the work behind the coffee, and the resources that go into every cup.'}
  ];
  let introVideo, introWatch, introTechnique, introSubheading;
  if(usePetrolIntroduction){
@@ -189,7 +188,8 @@ document.addEventListener('DOMContentLoaded',()=>{
  function leaveIntro(){introDismissed=true;render();$('foundationChoice').scrollIntoView({behavior:'smooth',block:'start'});}
  $('introSlideBack').onclick=()=>{if(introStep>0){introStep--;showIntro();}else{$('methodHome').click();}};
  $('fb45IntroContinue').onclick=()=>{
-  if(introStep<4){introStep++;showIntro();}
+  const slideCount=(usePetrolIntroduction?petrolIntroSlides:introSlides).length;
+  if(introStep<slideCount-1){introStep++;showIntro();}
   else if(usePetrolIntroduction)$('methodFoundation').click();
   else leaveIntro();
  };
@@ -197,7 +197,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  showIntro();
  $('fb45IntroTab').onclick=()=>{if($('simPlay').textContent.includes('Pause'))$('simPlay').click();selectLevel(1);$('foundationStartOver').click();introStep=0;introDismissed=false;render();showIntro();};
  const panel=document.createElement('section');panel.id='dilutionPlan';panel.hidden=true;
- panel.innerHTML='<div class="dilution-intro"><span class="foundation-kicker">EVO 2 · DILUTION</span><h2>One brew. Adjust the strength.</h2><p>Use your Foundation brewing technique, then learn the new dilution step: add measured water after drawdown for a lighter cup.</p></div><div id="dilutionChoices"><b>1 · Choose your starting brew above</b><p>How would you like it?</p><div id="dilutionStrengths" role="group" aria-label="Finished strength"></div></div><div id="dilutionResult" aria-live="polite"></div><details class="dilution-assumptions"><summary>How this is estimated</summary><p>Each strength uses an assumed recipe TDS. Estimated brewed coffee = brewing water − twice the coffee dose. Dilution water is additional to brewing water. Matching concentration does not guarantee identical flavour. Tea-like uses an introductory 1.19% target.</p></details><button id="openDilutionCalculator" class="text-action">Use your own measurements</button>';
+ panel.innerHTML='<div class="dilution-intro"><span class="foundation-kicker">EVO 2 · DILUTION</span><h2>One brew. Adjust the strength.</h2><p>Use your Foundation brewing technique, then learn the new dilution step: add measured water after drawdown for a lighter cup.</p></div><div id="dilutionChoices"><b>1 · Choose your starting brew above</b><p>How would you like it?</p><div id="dilutionStrengths" role="group" aria-label="Finished strength"></div></div><div id="dilutionResult" aria-live="polite"></div><details class="dilution-assumptions"><summary>How this is estimated</summary><p>Each strength uses an assumed recipe TDS. Estimated brewed coffee = brewing water − twice the coffee dose. Dilution water is additional to brewing water. Matching concentration does not guarantee identical flavour. Tea-like uses an estimated 1.18% target. Recipe strengths apply the SCA-chart 0.963 correction once.</p></details><button id="openDilutionCalculator" class="text-action">Use your own measurements</button>';
  $('foundationChoice').after(panel);
  const calculatorOption=document.createElement('section');calculatorOption.id='dilutionCalculatorOption';calculatorOption.hidden=true;calculatorOption.innerHTML='<div><strong>Already have your own figures?</strong><p>Use your brewed coffee weight and measured TDS to calculate the water to add.</p></div>';
  $('foundationChoice').before(calculatorOption);calculatorOption.append($('openDilutionCalculator'));$('openDilutionCalculator').textContent='Use your own measurements →';
@@ -241,20 +241,12 @@ document.addEventListener('DOMContentLoaded',()=>{
    $('petrolDilutionTitle').focus({preventScroll:true});
    guided.scrollIntoView({block:'start'});
   }
-  field('back').onclick=()=>{
-   const current=recipe();
-   const finishIndex=target;
-   const planned=window.kodeBrewPath==='dilution';
-   (planned?$('methodDilution'):$('methodFoundation')).click();
-   window.setFoundationBrewSize(current.water);
-   app.querySelector('[data-foundation-strength="'+current.index+'"]').click();
-   if(planned){
-    const finishControl=$('planDilutionStrength');
-    finishControl.value=String(finishIndex);
-    finishControl.dispatchEvent(new Event('change',{bubbles:true}));
-   }
-   window.scrollTo(0,0);
+  const returnToCurrentPlanner=()=>{
+   if(window.kodeActivePlannerRecipe&&window.restoreEvoPlannerRecipe){window.restoreEvoPlannerRecipe(window.kodeActivePlannerRecipe);return;}
+   window.openEvoDilutionRecipes?.(names[target],Math.round(recipe().mass+addition()));
   };
+  field('back').onclick=returnToCurrentPlanner;
+  field('recipe').onclick=returnToCurrentPlanner;
   field('advance').onclick=()=>{
    zeroed=true;
    finishDilution();
@@ -335,11 +327,15 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!active)return;
   const field=key=>guided.querySelector('[data-dilution-'+key+']');
   const write=(node,value)=>{if(node.textContent!==value)node.textContent=value;};
+  let brewTicket=guided.querySelector('.petrol-finish-recipe');
+  if(!brewTicket){brewTicket=document.createElement('article');brewTicket.className='petrol-finish-recipe';brewTicket.style.cssText='background:#FFF1E1;color:#1C343F;padding:10px;margin:0 0 14px';guided.querySelector('.petrol-dilution-ticket').before(brewTicket);}
+  const ticketContent='<div style="display:flex;justify-content:space-between;align-items:center;background:#99C4E0;padding:7px;font:700 14px Arial,sans-serif"><span>Dilution · '+names[target]+' <small style="border:1px solid #CC1A25;padding:2px 4px;margin-left:5px">via '+names[r.index]+'</small></span><span>EVO.</span></div><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:16px 0">'+[['COFFEE',Number(r.dose.toFixed(1))+' g'],['BREW WATER',r.water+' g'],['ADD WATER',add+' g'],['FINISHED CUP','≈'+Math.round(r.mass+add)+' g']].map(([label,value])=>'<div><small style="display:block;font:9px Arial,sans-serif;white-space:nowrap">'+label+'</small><strong style="display:block;margin-top:8px;font:700 21px Arial,sans-serif;white-space:nowrap">'+value+'</strong></div>').join('')+'</div>';
+  if(brewTicket.innerHTML!==ticketContent)brewTicket.innerHTML=ticketContent;
   const title=$('petrolDilutionTitle');
   write(field('from'),names[r.index]);
   field('from').style.setProperty('--bean',strengthColours[r.index]);
   write(field('to'),names[target]);
-  field('to').style.setProperty('--bean',strengthColours[target]);
+  field('to').style.setProperty('--bean',strengthColours[target]||'#a9dbe5');
   write(field('target'),add+' g');
   write(field('stop-weight'),add+' g');
   field('advance').hidden=done;
@@ -388,14 +384,15 @@ document.addEventListener('DOMContentLoaded',()=>{
  app.append(dialog);
  const calculationDialog=document.createElement('dialog');calculationDialog.id='dilutionCalculationDetails';calculationDialog.innerHTML='<form method="dialog"><button aria-label="Close calculation details">Close ×</button></form><h2>Dilution calculation</h2><div id="dilutionCalculationBody"></div><form method="dialog" class="dialog-end"><button type="submit">Close</button></form>';app.append(calculationDialog);
  panel.addEventListener('click',event=>{if(!event.target.closest('.dilution-calculation-button'))return;if(started){stop();updateFinish();}$('dilutionCalculationBody').innerHTML=calculationMarkup(recipe(),addition());calculationDialog.showModal();});
- function calculationMarkup(r,add){return '<dl><div><dt>Estimated brewed coffee</dt><dd>'+Math.round(r.mass)+' g</dd></div><div><dt>Assumed starting strength</dt><dd>'+r.tds.toFixed(2)+'% TDS</dd></div><div><dt>Target strength</dt><dd>'+targets[target].toFixed(2)+'% TDS</dd></div><div><dt>Water to add</dt><dd>'+add+' g</dd></div></dl><p>Water to add = brewed coffee weight × (starting TDS ÷ target TDS − 1). Water is rounded to the nearest gram.</p><p>Estimated finished cup: '+Math.round(r.mass+add)+' g. These are recipe estimates; measured results may differ.</p>';}
+ function calculationMarkup(r,add){return '<dl><div><dt>Estimated brewed coffee</dt><dd>'+Math.round(r.mass)+' g</dd></div><div><dt>Assumed starting strength</dt><dd>'+r.tds.toFixed(2)+'% TDS</dd></div><div><dt>Target strength</dt><dd>'+(window.kodePlannedDilution?.targetTds||targets[target]).toFixed(2)+'% TDS</dd></div><div><dt>Water to add</dt><dd>'+add+' g</dd></div></dl><p>Water to add = brewed coffee weight × (starting TDS ÷ target TDS − 1). Water is rounded to the nearest gram.</p><p>Estimated finished cup: '+Math.round(r.mass+add)+' g. These are recipe estimates; measured results may differ.</p>';}
 
- function recipe(){const dose=+$('brew_dose').value||15,water=+$('brew_water').value||250,index=+$('trainerStrength').value;return {dose,water,index,mass:Math.max(0,water-2*dose),tds:targets[index]};}
- function exactAddition(){const r=recipe();return r.mass*(r.tds/targets[target]-1);}
+ function recipe(){const dose=+$('brew_dose').value||15,water=+$('brew_water').value||250,index=+$('trainerStrength').value;return {dose,water,index,mass:Math.max(0,water-2*dose),tds:22*dose/Math.max(1,water-2*dose)*.963};}
+ function exactAddition(){const r=recipe();return r.mass*(r.tds/(window.kodePlannedDilution?.targetTds||targets[target])-1);}
+ window.selectKodePlannerDilution=plan=>{if(!plan?.planner)return false;const i=names.indexOf(plan.targetName);if(i<0)return false;target=i;finishChosen=true;selectingFinish=false;render();return true;};
  function savedDilutionWater(){
   const plan=window.kodePlannedDilution;
   const r=recipe();
-  return inPlaceDilution && plan?.restored && plan.source===r.index && plan.size===r.water && plan.target===target ? plan.water : null;
+  return inPlaceDilution && plan?.restored && plan.source===r.index && plan.size===r.water && (plan.planner || plan.target===target) ? plan.water : null;
  }
  function addition(){return savedDilutionWater() ?? Math.round(Math.max(0,exactAddition()));}
  function stop(){cancelAnimationFrame(raf);raf=null;last=null;started=false;}
@@ -423,10 +420,9 @@ document.addEventListener('DOMContentLoaded',()=>{
  readyActions.hidden=true;
  const backToPrep=document.createElement('button');
  backToPrep.type='button';
- backToPrep.textContent='Back to preparation';
+ backToPrep.textContent='Preparation help';
  backToPrep.onclick=()=>{
-  recipeDialog.close();
-  window.reopenKodePreparation(()=>openRecipeReview(false));
+  window.openPetrolPreparationHelp(true);
  };
  readyActions.append(backToPrep);
  recipeDialog.append(readyActions);
@@ -437,9 +433,12 @@ document.addEventListener('DOMContentLoaded',()=>{
  recipeDialog.append(reviewClose);
  const preparationHelp=document.createElement('div');preparationHelp.id='recipePreparationHelp';preparationHelp.innerHTML='<p>Start the first pour when you’re ready.</p><button type="button" id="recipeShowPreparation">First brew? Show preparation steps →</button>';recipeDialog.insertBefore(preparationHelp,recipeActions);$('recipeShowPreparation').onclick=()=>continueFromRecipe(true);
  function continueFromRecipe(showHelp=false){
+  if (showHelp && window.openPetrolPreparationHelp) { window.openPetrolPreparationHelp(true); return; }
+  window.kodeConfirmedRecipe=window.evoRecipeFormat?.current();
+  window.kodeRecipeRestartPending=false;
   const wasLearning = $('learnMode').getAttribute('aria-pressed') === 'true';
   recipeDialog.close();
-  if (showHelp) $('learnMode').click();
+  if (!window.kodeLearningRun && wasLearning) $('brewMode').click();
   recipeConfirmed=true;
   try { $('choiceNext').click(); } finally { recipeConfirmed=false; }
   if (!$('foundationPrep').hidden) {
@@ -454,7 +453,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  function openRecipeReview(beforeBrew){const content=$('brewRecipeOverlayContent');content.innerHTML='<div class="recipe-essential"><b>'+$('focusRecipeMass').textContent+'</b> · '+$('focusTemp').textContent+'</div><ol class="recipe-three-steps"><li><strong>First pour</strong><span>'+$('focusBloom').textContent+'</span></li><li><strong>Wait</strong><span>'+$('focusBloomRest').textContent+'</span></li><li><strong>Following pour</strong><span>'+$('focusFollowing').textContent+'</span></li></ol><details class="recipe-technique"><summary>Pouring technique &amp; recipe details</summary>'+$('focusTemp').closest('dl').outerHTML+'<p>Brew ratio: '+$('focusRatio').textContent+'</p><p>'+app.querySelector('.focus-target').textContent.replace(/time(?=\d)/,'time: ')+'</p></details>';content.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
  const essentials=content.querySelector('.recipe-essential');if(essentials){essentials.innerHTML='<div><span>COFFEE</span><strong>'+recipe().dose+'<small> g</small></strong></div><div><span>BREW WATER</span><strong>'+recipe().water+'<small> g</small></strong></div><div><span>TEMPERATURE</span><strong>'+$('focusTemp').textContent+'</strong></div>';}
  content.querySelector('.recipe-technique')?.removeAttribute('open');
- if(level===4){const setup=document.createElement('p');setup.textContent='Receiving setup: '+(window.kodeStageConfig?.vacuumScope==='whole'?'both pours over the vacuum-trap flask.':'bloom over the flask, then following pour over your cup.');content.append(setup);}recipeActions.hidden=!beforeBrew;reviewClose.hidden=beforeBrew;recipeDialog.append(reviewClose);readyActions.hidden=beforeBrew||!window.canReviseFoundationBrew();selectors.sync();$('recipePreparationHelp').hidden=!beforeBrew;const learning=$('learnMode').getAttribute('aria-pressed')==='true';$('recipeContinue').textContent=learning?'Prepare my brew →':'Go to brewing →';recipeDialog.querySelector('h2').textContent='Your '+names[recipe().index]+' recipe';if(!recipeDialog.open)recipeDialog.showModal();}
+ if(level===4){const setup=document.createElement('p');setup.textContent='Receiving setup: '+(window.kodeStageConfig?.vacuumScope==='whole'?'both pours over the vacuum-trap flask.':'bloom over the flask, then following pour over your cup.');content.append(setup);}recipeActions.hidden=!beforeBrew;reviewClose.hidden=beforeBrew;recipeDialog.append(reviewClose);readyActions.hidden=beforeBrew||!window.canReviseFoundationBrew();selectors.sync();$('recipePreparationHelp').hidden=!beforeBrew;const learning=$('learnMode').getAttribute('aria-pressed')==='true';$('recipeContinue').textContent=window.kodeRecipeContext==='strength'?'Brew this recipe →':window.kodeRecipeRestartPending?'Confirm recipe & restart →':'Confirm recipe →';recipeDialog.querySelector('h2').textContent='Your recipe';if(window.evoRecipeFormat)content.innerHTML=window.evoRecipeFormat.render(window.evoRecipeFormat.current());if(!recipeDialog.open)recipeDialog.showModal();}
  window.refreshKodeRecipeReview=()=>{if(recipeDialog.open)openRecipeReview(!recipeActions.hidden);};
  $('foundationEdit').addEventListener('click',event=>{if($('foundationChoice').hidden&&$('foundationPrep').hidden){event.stopImmediatePropagation();if(window.canReviseFoundationBrew()||innerWidth<=600||app.classList.contains('inplace-dilution'))openRecipeReview(false);else window.toggleKodeRecipeCard?.();return;}event.stopImmediatePropagation();openRecipeReview(false);},true);
  $('choiceNext').addEventListener('click',event=>{if(level===2||recipeConfirmed||!selected)return;event.stopImmediatePropagation();openRecipeReview(true);},true);
@@ -479,8 +478,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.querySelectorAll('[data-foundation-strength] .cup-dose').forEach(label=>label.remove());
   const heading=$('foundationChoice').querySelector('.choice-heading');const title=level===2?'How have you brewed your coffee?':'Brew to your strength.';if(heading.querySelector('h2').textContent!==title)heading.querySelector('h2').textContent=title;const description=level===2?'Choose the KODE recipe you used. We’ll calculate the water to add.':'Same EVO technique. Your coffee, your way.\nChoose your size, then the strength you enjoy.';if(heading.querySelector('p').textContent!==description)heading.querySelector('p').textContent=description;
   intro.hidden=introDismissed||level!==1;$('fb45IntroTab').innerHTML='Discover <span>the FB45</span>';$('fb45IntroTab').setAttribute('aria-pressed',String(!intro.hidden));nav.querySelectorAll('[data-evo]').forEach(b=>b.setAttribute('aria-pressed',String(intro.hidden&&+b.dataset.evo===(dilutionLanding?2:level))));app.classList.toggle('intro-active',!intro.hidden);calculatorOption.hidden=level!==2||inPlaceDilution;panel.hidden=level!==2||!selected;const r=recipe(),choosing=selectingFinish;finishNext.hidden=inPlaceDilution||!selectingFinish||$('simPhase').textContent==='Brew complete';finishNext.disabled=!finishChosen;
-  $('dilutionChoices').hidden=!choosing;
-  if(target>=r.index)target=Math.max(0,r.index-1);
+  $('dilutionChoices').hidden=!choosing||!!window.kodePlannedDilution?.planner;
+  if(!window.kodePlannedDilution?.planner&&target>=r.index)target=Math.max(0,r.index-1);
   $('dilutionStrengths').innerHTML=names.slice(0,r.index).map((n,i)=>({n,i})).reverse().map(({n,i})=>'<button data-finish="'+i+'" aria-pressed="'+(finishChosen&&i===target)+'">'+n+'</button>').join('');
   $('dilutionStrengths').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(started)return;target=+b.dataset.finish;finishChosen=true;reset(inPlaceDilution);render();});
   const add=Math.max(0,addition());

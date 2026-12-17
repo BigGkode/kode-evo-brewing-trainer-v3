@@ -1,0 +1,219 @@
+#kob-app #evoBrewPlanner{inset:0!important;margin:0!important;box-sizing:border-box;width:100%!important;max-width:100%!important;height:100dvh!important;max-height:100dvh!important;padding:0!important;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;overflow:auto;font:14px/1.3 Arial,sans-serif}
+#evoBrewPlanner::backdrop{background:#1C343F}
+#kob-app #evoBrewPlanner .ebp-shell{box-sizing:border-box;width:100%!important;max-width:440px;min-width:0;min-height:100%;padding:0 16px 12px;margin:0 auto;display:flex;flex-direction:column;align-items:stretch;gap:8px;zoom:1!important}
+#kob-app #evoBrewPlanner .ebp-shell>*{box-sizing:border-box;min-width:0}
+#kob-app #evoBrewPlanner .ebp-size{position:relative;cursor:pointer;width:100%}
+#kob-app #evoBrewPlanner .ebp-size .ebp-size-value{margin-left:auto;white-space:nowrap;font-weight:700}
+#kob-app #evoBrewPlanner .ebp-size select[data-size]{position:absolute;inset:0;width:100%;max-width:none;height:100%;opacity:0;cursor:pointer;margin:0;padding:0}
+#kob-app #evoBrewPlanner .ebp-size:focus-within,#kob-app #evoBrewPlanner .ebp-source:focus-within{outline:2px solid #CC1A25;outline-offset:2px}
+#kob-app #evoBrewPlanner .ebp-source select:focus{outline:none}
+#kob-app #evoBrewPlanner header{display:flex;align-items:center;justify-content:space-between;min-height:44px;border-bottom:1px solid #57757b}
+#kob-app #evoBrewPlanner button{border-radius:0;cursor:pointer;font:inherit;color:inherit;background:transparent;padding:7px;border:1px solid #71969c;min-height:40px}
+#kob-app #evoBrewPlanner header button{border:0;color:#99C4E0}
+#kob-app #evoBrewPlanner .ebp-header{display:grid!important;grid-template-columns:48px 36px minmax(72px,1fr) 36px 36px;gap:4px;align-items:center;background:transparent!important;border:0!important;border-bottom:1px solid #416169!important;padding:0!important;margin:0 0 7px!important;height:46px;min-height:46px;box-shadow:none!important}
+#kob-app #evoBrewPlanner .ebp-header button{display:flex;align-items:center;justify-content:center;padding:0!important;margin:0!important;min-width:0;min-height:44px;background:transparent!important;border:0!important;font-size:12px!important;color:#99C4E0!important}
+#kob-app #evoBrewPlanner .ebp-header button:first-child{justify-content:flex-start}
+#kob-app #evoBrewPlanner .ebp-header button svg{display:block;width:22px;height:22px;margin:0}
+#kob-app #evoBrewPlanner .ebp-header .ebp-logo{justify-self:center;display:block;width:76px;line-height:1}
+#kob-app #evoBrewPlanner .ebp-header .ebp-logo svg{display:block;width:76px;height:32px}
+#kob-app #evoBrewPlanner .ebp-logo{font-size:27px;letter-spacing:2px;color:#99C4E0}.ebp-logo span{color:#CC1A25}
+#kob-app #evoBrewPlanner .ebp-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#kob-app #evoBrewPlanner h2{font:700 27px/1.1 Arial,sans-serif;color:#FFFFFF;margin:5px 0}
+#kob-app #evoBrewPlanner h3{font:700 15px/1.2 Arial,sans-serif;margin:5px 0 8px;color:#FFFFFF}
+#kob-app #evoBrewPlanner .ebp-heading button{border:0;text-decoration:underline;color:#99C4E0;padding:0}
+#kob-app #evoBrewPlanner .ebp-heading .ebp-mode-switch{display:flex;align-items:center;gap:5px;flex-shrink:0;text-decoration:none;min-height:44px;font-size:10px;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-mode-switch i{display:block;position:relative;width:30px;height:18px;border:1px solid #99C4E0;border-radius:12px;box-sizing:border-box}
+#kob-app #evoBrewPlanner .ebp-mode-switch i:after{content:'';position:absolute;left:3px;top:3px;width:10px;height:10px;background:#99C4E0;border-radius:50%}
+#kob-app #evoBrewPlanner .ebp-mode-switch[aria-checked=true] i:after{left:15px}
+#kob-app #evoBrewPlanner .ebp-mode-switch[aria-checked=false] span:first-child,#kob-app #evoBrewPlanner .ebp-mode-switch[aria-checked=true] span:last-child{color:#FFFFFF;font-weight:700}
+#kob-app #evoBrewPlanner .ebp-mode-switch:focus-visible{outline:2px solid #CC1A25;outline-offset:3px}
+#kob-app #evoBrewPlanner .ebp-plus-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+#kob-app #evoBrewPlanner .ebp-plus-switch{display:flex;align-items:center;gap:6px;min-height:36px;padding:0 2px;border:0;font-size:12px;color:#99C4E0}
+#kob-app #evoBrewPlanner .ebp-plus-switch i{position:relative;display:block;width:32px;height:18px;box-sizing:border-box;border:1px solid #99C4E0;border-radius:12px}
+#kob-app #evoBrewPlanner .ebp-plus-switch i:after{content:'';position:absolute;width:10px;height:10px;left:3px;top:3px;border-radius:50%;background:#99C4E0}
+#kob-app #evoBrewPlanner .ebp-plus-switch[aria-checked=true] i:after{left:17px}
+#kob-app #evoBrewPlanner .ebp-plus-switch:focus-visible{outline:2px solid #CC1A25;outline-offset:2px}
+@media(max-width:380px){#kob-app #evoBrewPlanner .ebp-heading h2{font-size:23px}#kob-app #evoBrewPlanner .ebp-heading .ebp-mode-switch{gap:4px;font-size:9px}}
+#kob-app #evoBrewPlanner p{margin:0;color:#99C4E0}
+#kob-app #evoBrewPlanner .ebp-size,#kob-app #evoBrewPlanner .ebp-source{display:flex;align-items:center;justify-content:space-between;border:1px solid #99C4E0;min-height:40px;padding:0 8px;gap:8px}
+#kob-app #evoBrewPlanner select{color:#FFFFFF;background:#1C343F;border:0;border-radius:0;font:700 15px Arial,sans-serif;padding:8px;max-width:55%;min-height:40px}
+#kob-app #evoBrewPlanner .ebp-routes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#kob-app #evoBrewPlanner .ebp-routes button{font-weight:700;font-size:17px}
+#kob-app #evoBrewPlanner .ebp-routes [aria-pressed=true]{background:#99C4E0;color:#1C343F;border:2px solid #CC1A25}
+#kob-app #evoBrewPlanner .ebp-rail{display:flex;position:relative;justify-content:space-between;isolation:isolate;gap:1px}
+#kob-app #evoBrewPlanner .ebp-rail:before{content:'';position:absolute;left:6%;right:6%;top:17px;height:2px;background:#99C4E0;z-index:-1}
+#kob-app #evoBrewPlanner .ebp-rail button{border:0;padding:0 1px;display:grid;justify-items:center;gap:5px;font-size:11px;min-width:0;flex:1;min-height:51px}
+#kob-app #evoBrewPlanner .ebp-rail i{display:block;width:26px;height:26px;border:2px solid #99C4E0;background:var(--station);border-radius:50%;margin:2px}
+#kob-app #evoBrewPlanner .ebp-rail [aria-pressed=true] i{outline:2px solid #CC1A25;outline-offset:2px}
+#kob-app #evoBrewPlanner button:disabled{opacity:.4;cursor:default}
+#kob-app #evoBrewPlanner .ebp-ticket{position:relative;background:#FFF1E1;color:#1C343F;padding:9px 10px;margin-top:2px}
+#kob-app #evoBrewPlanner .ebp-ticket:before,#kob-app #evoBrewPlanner .ebp-ticket:after{content:'';position:absolute;top:62px;width:12px;height:12px;border-radius:50%;background:#1C343F;left:-6px}
+#kob-app #evoBrewPlanner .ebp-ticket:after{left:auto;right:-6px}
+#kob-app #evoBrewPlanner .ebp-band{background:#99C4E0;padding:5px 7px;font-weight:700}
+#kob-app #evoBrewPlanner .ebp-ticket-heading{color:#FFFFFF;margin:3px 0 0;font-size:16px;line-height:1.2}
+#kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-band{background:#CC1A25;color:#FFFFFF}
+#kob-app #evoBrewPlanner .ebp-shell[data-route=Dilution] .ebp-band{background:#99C4E0;color:#1C343F}
+#kob-app #evoBrewPlanner .ebp-routes [data-route=Direct][aria-pressed=true]{background:#1C343F;color:#FFFFFF}
+#kob-app #evoBrewPlanner .ebp-ticket-title{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 0;border-bottom:1px dotted #93a2a0}
+#kob-app #evoBrewPlanner .ebp-ticket-title strong{font-size:23px}.ebp-ticket-title span{font-size:12px}
+#kob-app #evoBrewPlanner .ebp-values{display:flex;padding:10px 0;gap:8px}
+#kob-app #evoBrewPlanner .ebp-values>div{flex:1;display:grid;gap:3px}
+#kob-app #evoBrewPlanner .ebp-values>div+div{border-left:1px solid #b8bfad;padding-left:9px}
+#kob-app #evoBrewPlanner .ebp-values small{font-size:10px;letter-spacing:.04em}
+#kob-app #evoBrewPlanner .ebp-values b{font-size:23px;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-ticket p{color:#1C343F;font-size:12px;border-top:1px solid #b8bfad;padding:6px 0}
+#kob-app #evoBrewPlanner .ebp-cost{display:flex;align-items:center;justify-content:space-between;gap:6px;padding-top:5px}.ebp-cost b{font-size:22px}
+#kob-app #evoBrewPlanner .ebp-cost-basis{border-top:0!important;padding:1px 0!important}
+#kob-app #evoBrewPlanner .ebp-cost-basis button{border:0;min-height:30px;padding:0;text-decoration:underline;font-size:12px}
+#kob-app #evoBrewPlanner .ebp-message{font-size:12px}
+#kob-app #evoBrewPlanner .ebp-confirm{margin-top:auto;border:2px solid #CC1A25;font-size:16px;font-weight:700;min-height:44px}
+#kob-app #evoBrewPlanner [hidden]{display:none!important}
+#kob-app #userSettings .ebp-preferences{grid-column:1/-1;display:grid;gap:10px;border-top:1px solid #b5b7a5;padding-top:10px}
+#kob-app #userSettings .ebp-preferences label{display:block;font-size:13px;color:#1C343F}
+#kob-app #userSettings .ebp-preferences input[type=number]{box-sizing:border-box;width:100%;min-height:40px;padding:7px;border:1px solid #416169;border-radius:0;background:#FFF1E1;color:#1C343F;font-size:16px;margin:5px 0}
+#kob-app #userSettings .ebp-preferences summary{font-weight:700;cursor:pointer;margin-bottom:8px}
+@media(max-height:760px){#kob-app #evoBrewPlanner .ebp-shell{gap:5px;padding-inline:14px}#kob-app #evoBrewPlanner h2{font-size:25px}#kob-app #evoBrewPlanner .ebp-ticket{padding:7px 9px}#kob-app #evoBrewPlanner .ebp-values{padding:7px 0}#kob-app #evoBrewPlanner .ebp-rail button{min-height:47px}#kob-app #evoBrewPlanner h3{margin:3px 0 6px}}
+@media(max-height:850px){
+ #kob-app #evoBrewPlanner .ebp-shell{gap:5px;padding-bottom:8px}
+ #kob-app #evoBrewPlanner .ebp-heading h2{font-size:25px;margin:2px 0}
+ #kob-app #evoBrewPlanner h3{font-size:14px;margin:3px 0 5px}
+ #kob-app #evoBrewPlanner .ebp-rail button{min-height:44px;gap:3px}
+ #kob-app #evoBrewPlanner .ebp-rail i{width:23px;height:23px}
+ #kob-app #evoBrewPlanner .ebp-rail:before{top:15px}
+ #kob-app #evoBrewPlanner .ebp-ticket{padding:7px 9px}
+ #kob-app #evoBrewPlanner .ebp-band{padding:3px 6px}
+ #kob-app #evoBrewPlanner .ebp-ticket-title{padding:5px 0}
+ #kob-app #evoBrewPlanner .ebp-ticket-title strong{font-size:22px}
+ #kob-app #evoBrewPlanner .ebp-values{padding:7px 0}
+ #kob-app #evoBrewPlanner .ebp-values b{font-size:22px}
+ #kob-app #evoBrewPlanner .ebp-ticket p{padding:4px 0}
+ #kob-app #evoBrewPlanner .ebp-cost{padding-top:3px;font-size:13px}
+ #kob-app #evoBrewPlanner .ebp-cost-basis{font-size:11px}
+ #kob-app #evoBrewPlanner .ebp-cost-basis button{font-size:11px;min-height:26px}
+ #kob-app #evoBrewPlanner .ebp-ticket>small{font-size:10px}
+ #kob-app #evoBrewPlanner [data-route-note]{font-size:12px}
+}
+/* Direct has one rail and two quantities; use its spare room for legibility. */
+@media(min-height:740px){
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct]{gap:9px}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-stations{margin:7px 0}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-ticket{padding:12px}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-ticket-title{padding:9px 0}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-values{padding:15px 0}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-values b{font-size:27px}
+ #kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-ticket p{padding:7px 0}
+}
+/* Read in process order: brew ingredients, collected coffee, dilution, result. */
+#kob-app #evoBrewPlanner .ebp-ticket .ebp-ticket-title{border-bottom:0;padding:6px 0 1px}
+#kob-app #evoBrewPlanner .ebp-ticket .ebp-ticket-title strong{font-size:12px;font-weight:400}
+#kob-app #evoBrewPlanner .ebp-after-drawdown{border-top:1px solid #b8bfad;padding:5px 0}
+#kob-app #evoBrewPlanner .ebp-after-label{font-size:10px;letter-spacing:.04em}
+#kob-app #evoBrewPlanner .ebp-dilution-equation{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);align-items:center;gap:5px;margin-top:4px}
+#kob-app #evoBrewPlanner .ebp-brewed{display:grid;gap:3px;color:#416169}
+#kob-app #evoBrewPlanner .ebp-brewed small{font-size:10px}
+#kob-app #evoBrewPlanner .ebp-brewed span{font-size:19px;font-weight:500}
+#kob-app #evoBrewPlanner .ebp-plus-sign{text-align:center;font-size:22px}
+#kob-app #evoBrewPlanner .ebp-dilution-equation [data-add-field]{display:grid;gap:3px;background:#99C4E0;padding:5px 8px;color:#1C343F}
+#kob-app #evoBrewPlanner .ebp-dilution-equation [data-add-field] small{font-size:10px;font-weight:700}
+#kob-app #evoBrewPlanner .ebp-dilution-equation [data-add-field] b{font-size:23px}
+#kob-app #evoBrewPlanner .ebp-ticket .ebp-finished-cup{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#99C4E0;padding:7px 8px;margin:2px 0 5px;border:0;font-size:11px;font-weight:700}
+#kob-app #evoBrewPlanner .ebp-finished-cup strong{font-size:25px;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-values>.ebp-finished-cup{flex:1;display:grid;gap:3px;align-content:start;padding:0 0 0 9px;margin:0;border-left:1px solid #b8bfad;background:transparent;font-size:10px;font-weight:400}
+#kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-finished-cup strong{font-size:24px}
+#kob-app #evoBrewPlanner .ebp-ticket .ebp-cost{border-top:1px solid #b8bfad;padding-top:7px;font-size:12px;font-weight:400}
+#kob-app #evoBrewPlanner .ebp-cost b{font-size:18px}
+/* Approved compact ticket: three brew values, then add water → finished cup. */
+#kob-app #evoBrewPlanner .ebp-band{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:24px}
+#kob-app #evoBrewPlanner .ebp-brand-badge{flex-shrink:0;border:1px solid currentColor;padding:2px 5px;font-size:11px;line-height:1;letter-spacing:.04em}
+#kob-app #evoBrewPlanner .ebp-values{align-items:start}
+#kob-app #evoBrewPlanner .ebp-values>div small{display:block;min-height:24px;line-height:1.2}
+#kob-app #evoBrewPlanner .ebp-values>.ebp-brewed span{font-size:19px;line-height:1.2;font-weight:400;color:#416169;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-after-drawdown{padding:0;border:0;margin:0 0 6px}
+#kob-app #evoBrewPlanner .ebp-dilution-equation{background:#99C4E0;padding:7px 8px;gap:6px;margin:0;grid-template-columns:minmax(0,1fr) 20px minmax(0,1.2fr)}
+#kob-app #evoBrewPlanner .ebp-dilution-equation [data-add-field]{background:transparent;padding:0;gap:4px}
+#kob-app #evoBrewPlanner .ebp-dilution-equation .ebp-finished-cup{display:grid;justify-content:end;gap:4px;margin:0;padding:0;text-align:right;background:transparent}
+#kob-app #evoBrewPlanner .ebp-dilution-equation [data-add-field] b,#kob-app #evoBrewPlanner .ebp-dilution-equation .ebp-finished-cup strong{font-size:23px;line-height:1.1}
+#kob-app #evoBrewPlanner .ebp-dilution-equation .ebp-finished-cup>span{font-size:10px}
+#kob-app #evoBrewPlanner .ebp-plus-sign{font-size:24px}
+#kob-app #evoBrewPlanner .ebp-shell[data-route=Direct] .ebp-values>.ebp-finished-cup>span{min-height:24px}
+#kob-app #evoBrewPlanner .ebp-ticket .ebp-cost{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding-top:3px}
+#kob-app #evoBrewPlanner .ebp-cost [data-cost-change]{border:0;padding:0;min-height:32px;font-size:11px;text-decoration:underline;color:#1C343F}
+/* Use vertical spacing, never whole-screen scaling, when EVO+ needs the room. */
+#kob-app #evoBrewPlanner .ebp-shell.ebp-tight{gap:3px;padding-bottom:6px}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-heading button{min-height:36px}
+#kob-app #evoBrewPlanner .ebp-tight [data-route-note]{display:none}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-stations{margin:0}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-plus-switch{min-height:30px}
+#kob-app #evoBrewPlanner .ebp-tight h3{margin:2px 0 4px}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-ticket{padding:7px 9px}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-ticket-title{padding:4px 0 0}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-values{padding:6px 0}
+#kob-app #evoBrewPlanner .ebp-tight .ebp-dilution-equation{padding:6px 8px}
+#kob-app #evoBrewPlanner .ebp-saving-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;font:11px/1.25 Arial,sans-serif;margin-top:2px;color:#416169}
+#kob-app #evoBrewPlanner .ebp-saving-row button{border:0;padding:0;min-height:32px;color:#1C343F;font-size:11px;text-decoration:underline}
+#kob-app #evoBrewComparison{position:fixed;inset:0!important;margin:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:100dvh!important;padding:0!important;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;overflow:auto;box-sizing:border-box;font:14px/1.4 Arial,sans-serif}
+#evoBrewComparison::backdrop{background:#1C343F}
+#kob-app #evoBrewComparison .ebp-comparison-body{max-width:440px;box-sizing:border-box;padding:16px;margin:auto}
+#kob-app #evoBrewComparison button{min-height:44px;border:0;background:transparent;color:#99C4E0;padding:0;font:14px Arial,sans-serif}
+#kob-app #evoBrewComparison h2{font-size:25px;color:#FFFFFF;margin:12px 0}
+#kob-app #evoBrewComparison dl{display:grid;grid-template-columns:1fr auto;gap:12px;background:#FFF1E1;color:#1C343F;padding:14px}
+#kob-app #evoBrewComparison dd{margin:0;font-weight:700}
+#kob-app #evoBrewComparison p{margin:14px 0;font-size:13px;line-height:1.4}
+
+#kob-app .ebp-shell .ebp-route-map-link{position:static!important;display:block!important;align-self:flex-end!important;margin:8px 0 12px!important;min-height:36px!important;padding:5px 0!important;border:0!important;background:transparent!important;color:#99C4E0!important;text-align:right!important;text-decoration:underline;font:13px Arial,sans-serif!important}
+
+/* Shared compact ticket hierarchy. */
+#kob-app #evoBrewPlanner .ebp-ticket{position:relative;overflow:visible;padding:8px 9px}
+#kob-app #evoBrewPlanner .ebp-ticket::before,#kob-app #evoBrewPlanner .ebp-ticket::after{content:''!important;display:block!important;position:absolute;top:55%;width:12px;height:12px;border-radius:50%;background:#1C343F;z-index:2}
+#kob-app #evoBrewPlanner .ebp-ticket::before{left:-6px}#kob-app #evoBrewPlanner .ebp-ticket::after{right:-6px}
+#kob-app #evoBrewPlanner .ebp-ticket-title,#kob-app #evoBrewPlanner .ebp-after-drawdown,#kob-app #evoBrewPlanner .ebp-brewed{display:none!important}
+#kob-app #evoBrewPlanner .ebp-band{display:flex;align-items:center;gap:7px;padding:5px 7px}
+#kob-app #evoBrewPlanner .ebp-via{background:#99C4E0;border:2px solid #CC1A25;color:#1C343F;padding:3px 5px;font:700 11px/1.2 Arial,sans-serif;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-via[hidden]{display:none}
+#kob-app #evoBrewPlanner .ebp-brand-badge{margin-left:auto;display:flex;align-items:center;border:0;width:46px;padding:0}
+#kob-app #evoBrewPlanner .ebp-brand-badge svg{width:46px;height:20px}
+#kob-app #evoBrewPlanner .ebp-compact-values{display:grid;grid-template-columns:1.7fr .9fr 1.05fr;padding:9px 2px 12px;gap:0}
+#kob-app #evoBrewPlanner .ebp-compact-values .ebp-values{display:grid;grid-template-columns:1fr 1fr;padding:5px 8px 5px 0;margin:0;gap:7px}
+#kob-app #evoBrewPlanner .ebp-compact-values .ebp-values>div{border:0;padding:0}
+#kob-app #evoBrewPlanner .ebp-compact-values [data-add-field]{grid-column:2;border-top:2px solid #99C4E0;border-bottom:2px solid #99C4E0;padding:3px 7px}
+#kob-app #evoBrewPlanner .ebp-compact-values .ebp-finished-cup{grid-column:3;display:block;background:transparent;border:0;padding:5px 0 5px 7px;margin:0;text-align:right}
+#kob-app #evoBrewPlanner .ebp-compact-values small,#kob-app #evoBrewPlanner .ebp-compact-values .ebp-finished-cup>span{display:block;min-height:0;margin-bottom:5px;font:9px/1.2 Arial,sans-serif;white-space:nowrap}
+#kob-app #evoBrewPlanner .ebp-compact-values b,#kob-app #evoBrewPlanner .ebp-compact-values strong{font:700 20px/1.1 Arial,sans-serif;white-space:nowrap;letter-spacing:-.5px}
+/* Uniform compact label/value baselines for both routes. */
+#kob-app #evoBrewPlanner .ebp-shell .ebp-ticket{padding:7px 9px!important}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values{align-items:start;padding:9px 2px 10px}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values .ebp-values{padding:5px 8px 5px 0!important;align-items:start;gap:7px}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values small,#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values .ebp-finished-cup>span{height:12px;min-height:0!important;line-height:12px!important;margin:0 0 6px!important;letter-spacing:0;font-size:9px!important}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values b,#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values strong{font:700 20px/22px Arial,sans-serif!important;letter-spacing:-.5px;margin:0!important}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values [data-add-field]{padding:3px 7px!important;align-self:start}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values .ebp-finished-cup{padding:5px 0 5px 7px!important;margin:0!important;line-height:normal;align-self:start}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-cost,#kob-app #evoBrewPlanner .ebp-shell .ebp-saving-row{margin-top:0;padding-top:4px;padding-bottom:0}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-cost button,#kob-app #evoBrewPlanner .ebp-shell .ebp-saving-row button{min-height:26px}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-compact-values [data-add-field]{border:0;border-bottom:4px solid #99C4E0;padding:5px 7px 3px!important}
+
+/* Let the savings content wrap inside the cream ticket instead of overflowing its edge. */
+#kob-app #evoBrewPlanner .ebp-shell .ebp-ticket{height:auto!important;max-height:none!important;min-width:0;padding-bottom:12px!important;flex-shrink:0;}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-saving-row{width:100%;min-width:0;box-sizing:border-box;grid-template-columns:minmax(0,1fr);gap:2px;padding:6px 0 0!important;}
+#kob-app #evoBrewPlanner .ebp-saving-row>span{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.4;}
+#kob-app #evoBrewPlanner .ebp-saving-row>button{justify-self:end;width:auto;max-width:100%;white-space:normal;padding:4px 0!important;min-height:28px!important;}
+
+/* Two compact rows: cost and edit, then saving and comparison. */
+#kob-app #evoBrewPlanner .ebp-shell .ebp-cost{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:9px;padding:7px 0 2px!important;}
+#kob-app #evoBrewPlanner .ebp-shell .ebp-saving-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px;padding:3px 0 0!important;}
+#kob-app #evoBrewPlanner .ebp-saving-row>button{justify-self:end;white-space:nowrap;min-height:28px!important;padding:3px 0!important;}
+#kob-app #evoBrewPlanner .ebp-saving-row>span{font:12px/1.35 Arial,sans-serif;color:#1C343F;}
+#kob-app #evoBrewPlanner .ebp-cost [data-cost-change]{font:12px Arial,sans-serif;text-decoration:underline;}
+
+/* Brew tickets show coffee cost only; comparisons belong in Efficiency. */
+.ebp-shell .ebp-ticket .ebp-saving-row{display:none!important}
+
+
+/* Shared route anchors: content-dependent tight mode must not move the top controls. */
+#kob-app #evoBrewPlanner .ebp-shell,#kob-app #evoBrewPlanner .ebp-shell[data-route=Direct],#kob-app #evoBrewPlanner .ebp-shell.ebp-tight{gap:6px!important}
+#kob-app #evoBrewPlanner .ebp-shell>.ebp-header{flex:0 0 50px!important;height:50px!important;min-height:50px!important;margin:0!important}
+#kob-app #evoBrewPlanner .ebp-heading{height:34px;min-height:34px;flex:0 0 34px;margin:0}
+#kob-app #evoBrewPlanner .ebp-heading h2{font:700 27px/30px Arial,sans-serif!important;margin:0!important}
+#kob-app #evoBrewPlanner .ebp-routes{min-height:40px;flex:0 0 40px;margin:0}
+#kob-app #evoBrewPlanner .ebp-size{height:40px;min-height:40px;flex:0 0 40px;margin:0}
+#kob-app #evoBrewPlanner .ebp-shell>.ebp-size-help{min-height:18px;margin:0}
+#kob-app #evoBrewPlanner .ebp-stations{margin:0!important}

@@ -1,0 +1,189 @@
+#kob-app .ecf-host{color:#FFFFFF;margin:0;width:100%;font-variant-numeric:tabular-nums}
+#kob-app .ecf-host *{box-sizing:border-box}
+#kob-app .ecf-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+#kob-app .ecf-tabs button{background:transparent;color:#99C4E0;border:0;border-bottom:2px solid #345860;border-radius:0;min-height:38px;padding:6px 2px;font-size:13px}
+#kob-app .ecf-tabs button[aria-pressed=true]{color:#FFFFFF;border-bottom-color:#CC1A25}
+#kob-app .ecf-recipe{display:flex;justify-content:space-between;gap:6px;background:#FFF1E1;color:#1C343F;padding:9px 8px;margin:0;font-size:13px;border-radius:0}
+#kob-app .ecf-recipe span+span{border-left:1px solid #c7bda9;padding-left:8px}
+#kob-app .ecf-face{min-height:300px;padding:12px 0}
+#kob-app .ecf-chrono{text-align:center;display:grid;justify-items:center}
+#kob-app .ecf-dial{width:min(62vw,236px);height:min(62vw,236px);overflow:visible;color:#99C4E0}
+#kob-app .ecf-dial line{stroke:#99C4E0}
+#kob-app .ecf-dial text{fill:#99C4E0;text-anchor:middle;font:14px Arial,sans-serif}
+#kob-app .ecf-dial .ecf-rim{fill:#1C343F;stroke:#9daeb0;stroke-width:3}
+#kob-app .ecf-dial .ecf-brand{font-size:16px;letter-spacing:4px}
+#kob-app .ecf-dial .ecf-count{font-size:30px;fill:#FFFFFF;font-weight:700}
+#kob-app .ecf-dial .ecf-dial-label{font-size:9px;letter-spacing:1px}
+#kob-app .ecf-hand{fill:#99C4E0;stroke:#d9e4e3;stroke-width:2}
+#kob-app .ecf-chrono h3{margin:5px 0;font-size:17px;color:#FFFFFF}
+#kob-app .ecf-chrono-readout{display:grid;grid-template-columns:1fr 1fr;align-items:center;width:100%;gap:12px;margin:8px 0 0;text-align:left}
+#kob-app .ecf-chrono-readout>div+div{border-left:1px solid #345860;padding-left:14px}
+#kob-app .ecf-remaining{display:block;font-size:30px;line-height:1.1}
+#kob-app .ecf-chrono-readout>div>small{display:block;font-size:9px;letter-spacing:1px;color:#99C4E0;margin-top:4px}
+#kob-app .ecf-chrono-readout .ecf-target small{font-size:9px;letter-spacing:.7px}
+#kob-app .ecf-target small{display:block;font-size:10px;letter-spacing:1.5px;color:#99C4E0}
+#kob-app .ecf-target strong{font-size:66px;line-height:1.1;display:block;font-weight:700;color:#FFFFFF}
+#kob-app .ecf-target strong span{font-size:26px;font-weight:400}
+#kob-app .ecf-chrono .ecf-target strong{font-size:38px}
+#kob-app .ecf-focus{text-align:center;padding:10px 0}
+#kob-app .ecf-stage{font-size:16px;color:#99C4E0;margin:0 0 28px}
+#kob-app .ecf-focus-clock{font-size:38px;margin:22px 0 12px}
+#kob-app .ecf-focus-clock small{display:block;font-size:10px;color:#99C4E0;letter-spacing:1.5px}
+#kob-app .ecf-ruler{height:18px;border-bottom:1px solid #99C4E0;background:repeating-linear-gradient(90deg,#99C4E0 0 1px,transparent 1px 5%);position:relative;margin:0 14px}
+#kob-app .ecf-ruler i{position:absolute;bottom:-2px;left:0;height:4px;background:#CC1A25}
+#kob-app .ecf-instruction{color:#99C4E0;font-size:17px;margin:20px 0 6px}
+#kob-app .ecf-sequence{list-style:none;padding:0;margin:8px 0}
+#kob-app .ecf-sequence li{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;border:1px solid #345860;padding:17px 10px;margin:0 0 8px;background:#1C343F}
+#kob-app .ecf-sequence li[aria-current]{border-color:#CC1A25;border-left-width:4px}
+#kob-app .ecf-sequence li>b{font-size:12px;color:#99C4E0}
+#kob-app .ecf-sequence strong{font-size:16px;display:block}
+#kob-app .ecf-sequence small{display:block;color:#99C4E0;font-size:12px;margin-top:5px}
+#kob-app .ecf-sequence li>span{font-size:19px}
+#kob-app .ecf-status{border-top:1px solid #345860;padding:10px 0;display:grid;gap:6px;font-size:12px;color:#99C4E0}
+#kob-app .ecf-note{font-size:11px;color:#99C4E0;margin:3px 0 0}
+#kob-app.brew-screen.petrol-compact.ecf-enabled:not(.inplace-dilution) #brewerSim .simstage{display:none!important}
+@media(max-height:760px){#kob-app .ecf-dial{width:210px;height:210px}#kob-app .ecf-face{min-height:270px;padding:7px 0}#kob-app .ecf-stage{margin-bottom:15px}#kob-app .ecf-focus-clock{margin:14px 0 10px}#kob-app .ecf-sequence li{padding:12px 8px}#kob-app .ecf-tabs{margin-bottom:7px}}
+#kob-app .ecf-sequence li{grid-template-columns:19px minmax(0,1fr) auto;gap:9px;padding:10px 9px;min-height:77px}
+#kob-app .ecf-sequence strong{font-size:21px;line-height:1.12;color:#FFFFFF}
+#kob-app .ecf-sequence small{font-family:inherit;font-size:14px;line-height:1.2;letter-spacing:0;text-transform:none;margin-top:4px}
+#kob-app .ecf-sequence small em{font-style:normal;font-weight:750;font-size:26px;color:#FFFFFF}
+#kob-app .ecf-sequence .ecf-add{font-size:12px;margin-top:2px}
+#kob-app .ecf-sequence li>span{font-size:30px;font-weight:700;color:#FFFFFF;letter-spacing:-1px}
+#kob-app .ecf-sequence li[aria-current]{background:#99C4E0;border-color:#99C4E0;border-left:5px solid #CC1A25;color:#1C343F}
+#kob-app .ecf-sequence li[aria-current] :is(strong,small,em,b,span){color:#1C343F}
+@media(max-width:375px){#kob-app .ecf-sequence strong{font-size:19px}#kob-app .ecf-sequence li>span{font-size:27px}#kob-app .ecf-sequence small em{font-size:23px}}
+
+/* Fixed compact display footprint keeps controls below every face and phase. */
+#kob-app.petrol-compact .ecf-face{height:330px;min-height:330px;padding:8px 0}
+#kob-app.petrol-compact .ecf-sequence{margin:0;display:grid;grid-auto-rows:72px;gap:6px}
+#kob-app.petrol-compact .ecf-sequence li{height:72px;min-height:72px;margin:0;padding:7px 9px;border-left:5px solid transparent}
+#kob-app.petrol-compact .ecf-sequence li[aria-current]{border-left-color:#CC1A25}
+#kob-app.petrol-compact .ecf-sequence strong{font-size:18px}
+#kob-app.petrol-compact .ecf-sequence small{font-size:12px;margin-top:2px}
+#kob-app.petrol-compact .ecf-sequence small em{font-size:22px}
+#kob-app.petrol-compact .ecf-sequence li>span{font-size:25px}
+#kob-app.petrol-compact .ecf-dial{width:210px;height:210px}
+#kob-app.petrol-compact .ecf-stage{min-height:38px;margin-bottom:12px}
+#kob-app.petrol-compact .ecf-focus-clock{margin:12px 0}
+#kob-app.petrol-compact .ecf-instruction{min-height:42px;margin:12px 0 0}
+#kob-app.petrol-compact .ecf-status{min-height:54px;padding:6px 0;gap:3px}
+#kob-app.petrol-compact .ecf-tabs{margin-bottom:7px}
+#kob-app.elp-learning.petrol-compact #petrolBrewPlayback .elp-stages{display:none}
+#kob-app.elp-learning.petrol-compact #petrolBrewPlayback .elp-grind-tip{display:none}
+@media(max-height:750px){#kob-app.petrol-compact .ecf-face{height:302px;min-height:302px}#kob-app.petrol-compact .ecf-sequence{grid-auto-rows:66px}#kob-app.petrol-compact .ecf-sequence li{height:66px;min-height:66px}#kob-app.petrol-compact .ecf-dial{width:185px;height:185px}}
+
+/* Daily brew: elapsed clock leads the fixed sequence. */
+#kob-app .ecf-total{display:flex;align-items:center;justify-content:space-between;min-height:64px;padding:6px 0;color:#99C4E0}
+#kob-app .ecf-total span{font-size:14px}
+#kob-app .ecf-total strong{font:700 44px/1 Arial,sans-serif;color:#FFFFFF;font-variant-numeric:tabular-nums}
+#kob-app.petrol-compact .ecf-host:has([data-face=Sequence][aria-pressed=true]) .ecf-face{height:252px;min-height:252px;padding:4px 0}
+#kob-app.petrol-compact .ecf-sequence{grid-template-rows:repeat(3,60px) 48px;grid-auto-rows:auto;gap:5px}
+#kob-app.petrol-compact .ecf-sequence li{height:60px;min-height:60px;grid-template-columns:19px minmax(0,1fr) auto;padding:5px 7px}
+#kob-app.petrol-compact .ecf-sequence li:last-child{height:48px;min-height:48px}
+#kob-app.petrol-compact .ecf-sequence li:last-child>span{font-size:18px;letter-spacing:0}
+#kob-app.petrol-compact .ecf-sequence strong{font-size:18px}
+#kob-app.petrol-compact .ecf-sequence .ecf-add{display:none}
+#kob-app.petrol-compact .ecf-sequence small em{font-size:20px}
+#kob-app.petrol-compact .ecf-status{min-height:42px;font-size:12px}
+#kob-app.petrol-compact .ecf-note{display:none}
+
+#kob-app.petrol-compact .ecf-sequence .ecf-add{display:block;font-size:11px;line-height:1.1;margin:1px 0 0}
+#kob-app.petrol-compact .ecf-sequence li:not([aria-current]){border-left-color:transparent}
+
+#kob-app.petrol-compact .ecf-sequence .ecf-add{display:none}
+#kob-app.petrol-compact .ecf-status>span:first-child{display:none}
+#kob-app.petrol-compact .ecf-status{min-height:28px}
+
+/* KODE chronometer: total-time watch with stage laps to its left. */
+#kob-app.petrol-compact .ecf-host[data-compact-face=Chronometer] .ecf-face,#kob-app.petrol-compact .ecf-host[data-compact-face=Focus] .ecf-face{height:330px;min-height:330px;padding:14px 0 4px}
+#kob-app .ecf-lap-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center}
+#kob-app .ecf-laps{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+#kob-app .ecf-laps li{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:43px;padding:6px;border-bottom:1px solid #52747e;color:#FFFFFF;font:700 14px/1.15 Arial,sans-serif}
+#kob-app .ecf-laps small{display:block;color:#99C4E0;font:11px/1.2 Arial,sans-serif;letter-spacing:0;text-transform:none;margin-top:3px}
+#kob-app .ecf-laps strong{font-size:16px;font-variant-numeric:tabular-nums}
+#kob-app .ecf-laps li[aria-current]{background:#99C4E0;color:#1C343F;border-left:3px solid #CC1A25}
+#kob-app .ecf-laps li[aria-current] small{color:#1C343F}
+#kob-app .ecf-watch{text-align:center;min-width:0}
+#kob-app.petrol-compact .ecf-watch .ecf-dial{display:block;width:100%;height:auto;max-height:190px}
+#kob-app .ecf-watch>small{display:block;font:11px Arial,sans-serif;color:#99C4E0;letter-spacing:.5px;text-transform:uppercase;margin:5px 0}
+#kob-app .ecf-watch>strong{display:block;font:700 40px/1 Arial,sans-serif;color:#FFFFFF;font-variant-numeric:tabular-nums}
+#kob-app .ecf-dial .ecf-brand{font-size:19px;letter-spacing:2px}
+#kob-app .ecf-dial .ecf-dial-label{font-size:9px;letter-spacing:1px}
+#kob-app .ecf-dial .ecf-swiss{font:7px Arial,sans-serif;letter-spacing:1px;fill:#99C4E0}
+#kob-app .ecf-lap-target{text-align:center;margin-top:14px;padding-top:10px;border-top:1px solid #52747e}
+#kob-app .ecf-lap-target p{font:700 15px/1.2 Arial,sans-serif;color:#99C4E0;margin:0 0 6px}
+#kob-app .ecf-lap-target>span{font:13px Arial,sans-serif;color:#99C4E0}
+#kob-app .ecf-lap-target strong{color:#FFFFFF;font:700 20px Arial,sans-serif;margin-left:5px}
+#kob-app .ecf-action-focus{text-align:center;color:#FFFFFF}
+#kob-app .ecf-action-focus .ecf-breadcrumb{font:13px/1.2 Arial,sans-serif;color:#99C4E0;margin:0 0 19px}
+#kob-app .ecf-action-focus h3{font:700 31px/1.15 Arial,sans-serif;color:#FFFFFF;margin:0 0 6px}
+#kob-app .ecf-action-focus>p:not(.ecf-breadcrumb){font:15px/1.3 Arial,sans-serif;color:#99C4E0;margin:0 0 18px}
+#kob-app .ecf-focus-total small{display:block;font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#99C4E0;margin-bottom:6px}
+#kob-app .ecf-focus-total strong{font:700 60px/1 Arial,sans-serif;color:#FFFFFF;font-variant-numeric:tabular-nums}
+#kob-app .ecf-focus-stage-time{font:700 22px Arial,sans-serif;color:#FFFFFF;margin:10px 0}
+#kob-app .ecf-focus-stage-time span{font:12px Arial,sans-serif;color:#99C4E0}
+#kob-app .ecf-focus-target{margin-top:18px;padding:10px 6px;background:#FFF1E1;color:#1C343F;font:13px Arial,sans-serif}
+#kob-app .ecf-focus-target strong{font:700 18px Arial,sans-serif;white-space:nowrap}
+#kob-app.petrol-compact.ecf-enabled #brewerSim .brew-scale{display:none!important}
+#kob-app.petrol-compact .ecf-host:not([data-compact-face=Sequence]) .ecf-status{display:none}
+#kob-app.petrol-compact .ebl-cue{display:none!important}
+@media(max-height:750px){#kob-app.petrol-compact .ecf-host[data-compact-face=Chronometer] .ecf-face,#kob-app.petrol-compact .ecf-host[data-compact-face=Focus] .ecf-face{height:300px;min-height:300px;padding-top:9px}#kob-app .ecf-lap-target{margin-top:10px}#kob-app .ecf-action-focus .ecf-breadcrumb{margin-bottom:13px}#kob-app .ecf-action-focus h3{font-size:28px}#kob-app .ecf-focus-total strong{font-size:54px}#kob-app .ecf-focus-target{margin-top:12px}}
+@media(max-width:375px){#kob-app .ecf-lap-layout{gap:8px}#kob-app .ecf-laps li{font-size:12px;padding:5px;gap:3px}#kob-app .ecf-laps strong{font-size:14px}#kob-app .ecf-watch>strong{font-size:35px}}
+
+#kob-app .ecf-watch>small{margin:0 0 4px;font-size:12px}
+#kob-app .ecf-watch>strong{font-size:44px;margin:0 0 8px}
+#kob-app .ecf-lap-target>span{display:block;font-size:12px}
+#kob-app .ecf-lap-target strong{display:block;font-size:25px;margin:4px 0 0}
+#kob-app .ecf-lap-target p{margin-bottom:6px}
+#kob-app.petrol-compact .ecf-host[data-compact-face=Chronometer] .ecf-face{height:348px;min-height:348px}
+@media(max-height:750px){#kob-app.petrol-compact .ecf-host[data-compact-face=Chronometer] .ecf-face{height:320px;min-height:320px}#kob-app .ecf-watch>strong{font-size:40px}#kob-app .ecf-lap-target strong{font-size:23px}}
+
+#kob-app .ecf-action-focus .ecf-breadcrumb{font:700 17px/1.3 Arial,sans-serif;margin-bottom:17px}
+#kob-app .ecf-breadcrumb .ecf-stage-done{color:#CC1A25}
+@media(max-width:375px){#kob-app .ecf-action-focus .ecf-breadcrumb{font-size:16px}}
+/* Chronometer: equal lap rows, a centred watch, and a target in normal flow. */
+#kob-app.petrol-compact .ecf-host[data-compact-face=Chronometer] .ecf-face{height:auto;min-height:0;padding:12px 0 10px}
+#kob-app .ecf-lap-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+#kob-app .ecf-laps{padding-top:68px;gap:6px}
+#kob-app .ecf-laps li{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:8px;height:44px;min-height:44px;padding:5px 6px;border-left:3px solid transparent}
+#kob-app .ecf-laps li strong{text-align:right;font:700 16px/1.2 Arial,sans-serif}
+#kob-app .ecf-watch{display:grid;justify-items:center;grid-template-rows:15px 44px auto;gap:5px}
+#kob-app .ecf-watch>small,#kob-app .ecf-watch>strong{margin:0}
+#kob-app .ecf-watch>strong{font:700 44px/1 Arial,sans-serif}
+#kob-app.petrol-compact .ecf-watch .ecf-dial{width:100%;height:auto;max-height:none;aspect-ratio:1}
+#kob-app .ecf-host[data-compact-face=Chronometer] .ecf-lap-target{margin-top:14px;padding:12px 0 0;text-align:center;display:grid;gap:6px}
+#kob-app .ecf-host[data-compact-face=Chronometer] .ecf-lap-target p{margin:0}
+#kob-app .ecf-host[data-compact-face=Chronometer] .ecf-lap-target>span{display:flex;align-items:baseline;justify-content:center;gap:8px;font:12px/1.3 Arial,sans-serif}
+#kob-app .ecf-host[data-compact-face=Chronometer] .ecf-lap-target strong{display:inline;margin:0;font:700 22px/1.2 Arial,sans-serif;white-space:nowrap}
+@media(max-width:375px){#kob-app .ecf-lap-layout{gap:12px}#kob-app .ecf-laps{padding-top:64px}#kob-app .ecf-laps li{height:39px;min-height:39px;grid-template-columns:minmax(0,1fr) 42px;padding:4px;gap:4px}#kob-app .ecf-laps li strong{font-size:14px}}
+/* Approved Clean rows: four fixed steps, one live countdown, separate total target. */
+#kob-app.petrol-compact .ecf-host[data-compact-face=Sequence] .ecf-face{height:auto;min-height:0;padding:4px 0}
+#kob-app.petrol-compact .ecf-clean-rows{grid-template-rows:repeat(4,64px);gap:5px}
+#kob-app.petrol-compact .ecf-clean-rows li,#kob-app.petrol-compact .ecf-clean-rows li:last-child{height:64px;min-height:64px;grid-template-columns:20px minmax(0,1fr) 74px;gap:7px;padding:8px 6px;border:0;border-bottom:1px solid #41616b;border-left:3px solid transparent;background:transparent}
+#kob-app.petrol-compact .ecf-clean-rows li[aria-current=step]{background:#123b45;border-left-color:#CC1A25;color:#FFFFFF}
+#kob-app.petrol-compact .ecf-clean-rows li>div>strong,#kob-app.petrol-compact .ecf-clean-rows li:last-child>div>strong{font:700 19px/1.15 Arial,sans-serif;color:#FFFFFF}
+#kob-app.petrol-compact .ecf-clean-rows li>div>small{font:14px/1.25 Arial,sans-serif;color:#99C4E0;margin-top:5px}
+#kob-app.petrol-compact .ecf-clean-rows li>b{font:12px Arial,sans-serif;color:#99C4E0}
+#kob-app.petrol-compact .ecf-clean-rows li.ecf-completed>b{color:#CC1A25}
+#kob-app.petrol-compact .ecf-clean-rows li>.ecf-seq-time,#kob-app.petrol-compact .ecf-clean-rows li:last-child>.ecf-seq-time{font:700 24px/1.1 Arial,sans-serif;text-align:right;color:#FFFFFF}
+#kob-app.petrol-compact .ecf-clean-rows .ecf-seq-time small{font:11px/1.2 Arial,sans-serif;color:#99C4E0;margin-top:4px}
+#kob-app.petrol-compact .ecf-host[data-compact-face=Sequence] .ecf-status{display:none}
+#kob-app .ecf-sequence-target{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding:14px 0;border-top:1px solid #41616b;color:#99C4E0;font:12px/1.3 Arial,sans-serif}
+#kob-app .ecf-sequence-target strong{font:700 22px/1.2 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+@media(max-height:750px){#kob-app.petrol-compact .ecf-clean-rows{grid-template-rows:repeat(4,60px)}#kob-app.petrol-compact .ecf-clean-rows li,#kob-app.petrol-compact .ecf-clean-rows li:last-child{height:60px;min-height:60px}#kob-app .ecf-sequence-target{margin-top:8px;padding:11px 0}}
+#kob-app.petrol-compact .ecf-host[data-compact-face=Focus] .ecf-face{height:auto;min-height:0;padding:18px 0 10px}
+#kob-app .ecf-now{display:grid;grid-template-rows:24px 230px 36px 46px;gap:10px;text-align:center;color:#FFFFFF}
+#kob-app .ecf-now .ecf-now-stage{font:700 17px/1.3 Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#99C4E0;margin:0}
+#kob-app .ecf-now-main{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;min-width:0}
+#kob-app .ecf-now-label{font:14px/1.3 Arial,sans-serif;color:#99C4E0;min-height:18px}
+#kob-app .ecf-now-value{font:700 76px/1 Arial,sans-serif;color:#FFFFFF;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+#kob-app .ecf-now-caption{font:17px/1.3 Arial,sans-serif;color:#FFFFFF;margin:0}
+#kob-app .ecf-now-detail{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:6px 0 0}
+#kob-app .ecf-now-elapsed,#kob-app .ecf-now-target{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;color:#99C4E0;font:13px/1.3 Arial,sans-serif}
+#kob-app .ecf-now-elapsed strong{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF}
+#kob-app .ecf-now-target{border-top:1px solid #41616b;padding-top:10px}
+#kob-app .ecf-now-target strong{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+#kob-app .ecf-time-is-primary{visibility:hidden}
+@media(max-height:750px){#kob-app .ecf-now{grid-template-rows:24px 200px 32px 42px;gap:8px}#kob-app .ecf-now-value{font-size:68px}}
+
+#kob-app .ecf-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}

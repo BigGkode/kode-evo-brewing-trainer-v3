@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
  history.className = 'station-link';
  history.type = 'button';
  history.textContent = 'Saver Ticket';
- app.querySelector('.petrol-start-panel .station-support').append(history);
+ app.querySelector('.petrol-start-panel .station-support')?.append(history);
 
  const dialog = document.createElement('dialog');
  dialog.id = 'petrolSaver';

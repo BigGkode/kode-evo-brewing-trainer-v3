@@ -1,0 +1,26 @@
+#kob-app #evoGhTesting{position:fixed;inset:0;width:100%;max-width:440px;height:100dvh;max-height:100dvh;margin:0 auto;padding:0 16px 18px;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;box-sizing:border-box;overflow:auto;font:14px/1.4 Arial,sans-serif}
+#kob-app #evoGhTesting::backdrop{background:#1C343F}
+#kob-app #evoGhTesting header{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid #52747e}
+#kob-app #evoGhTesting button{min-height:44px;padding:8px 10px;background:transparent;border:1px solid #52747e;color:#99C4E0;font:14px Arial,sans-serif;border-radius:5px}
+#kob-app #evoGhTesting header button{border:0;padding:0;font-size:12px}
+#kob-app #evoGhTesting .gh-body{padding-top:17px}
+#kob-app #evoGhTesting h2{font:700 25px/1.15 Arial,sans-serif;margin:6px 0 15px;color:#FFFFFF}
+#kob-app #evoGhTesting h3{font:700 21px/1.2 Arial,sans-serif;margin:0 0 8px;color:#FFFFFF}
+#kob-app #evoGhTesting p{font:14px/1.4 Arial,sans-serif;color:#99C4E0;margin:9px 0}
+#kob-app #evoGhTesting .gh-kicker{font-size:11px;color:#99C4E0;letter-spacing:1px}
+#kob-app #evoGhTesting .gh-ticket{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;background:#FFF1E1;color:#1C343F;font-size:12px}
+#kob-app #evoGhTesting .gh-ticket strong{display:block;font-size:21px}
+#kob-app #evoGhTesting .gh-target{font-size:12px}
+#kob-app #evoGhTesting .gh-current{margin:16px 0;padding:10px 0;border-top:1px solid #52747e;border-bottom:1px solid #52747e}
+#kob-app #evoGhTesting .gh-clock{font:700 45px/1.1 Arial,sans-serif;font-variant-numeric:tabular-nums}
+#kob-app #evoGhTesting label{display:block;color:#99C4E0;font-size:13px;margin:10px 0}
+#kob-app #evoGhTesting input:not([type=checkbox]){display:block;box-sizing:border-box;width:100%;min-height:44px;margin-top:6px;padding:8px;background:#1C343F;border:1px solid #52747e;color:#FFFFFF;font:16px Arial,sans-serif}
+#kob-app #evoGhTesting .gh-primary{display:block;width:100%;border:2px solid #CC1A25;color:#FFFFFF;font-weight:700}
+#kob-app #evoGhTesting .gh-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0}
+#kob-app #evoGhTesting .gh-note,#kob-app #evoGhTesting .gh-heard{font-size:12px}
+#kob-app #evoGhTesting .gh-score{font:700 48px Arial,sans-serif;color:#FFFFFF;margin:14px 0}
+#kob-app #evoGhTesting .gh-score small{display:block;font:13px Arial,sans-serif;color:#99C4E0}
+#kob-app #evoGhTesting table{width:100%;border-collapse:collapse;font-size:13px}
+#kob-app #evoGhTesting th,#kob-app #evoGhTesting td{text-align:left;padding:9px 4px;border-bottom:1px solid #416169;font-variant-numeric:tabular-nums}
+#kob-app #evoGhTesting summary{min-height:44px;align-content:center;color:#99C4E0}
+#kob-app #evoGhTesting [data-status]{color:#FFFFFF;min-height:20px}

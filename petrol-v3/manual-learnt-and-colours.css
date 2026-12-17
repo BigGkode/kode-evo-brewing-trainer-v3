@@ -1,0 +1,46 @@
+#kob-app #evoJourneyHome li{display:flex;align-items:center;gap:8px}
+#kob-app #evoJourneyHome .ejh-step{flex:1;min-width:0;grid-template-columns:30px minmax(0,1fr) 8px;gap:8px}
+#kob-app #evoJourneyHome .ejh-step .ejh-number{background:#99C4E0;border-color:#99C4E0;color:#1C343F}
+#kob-app #evoJourneyHome .ejh-step.ejh-complete .ejh-number{background:#FFF1E1;border-color:#FFF1E1;color:#1C343F}
+#kob-app #evoJourneyHome .ejh-learnt-switch{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:44px;min-height:48px;color:#99C4E0;font:11px Arial,sans-serif}
+#kob-app .ejh-learnt-switch input{appearance:none;width:34px;height:20px;border:1px solid #99C4E0;border-radius:12px;background:#1C343F;margin:0;position:relative;cursor:pointer}
+#kob-app .ejh-learnt-switch input::after{content:'';position:absolute;left:3px;top:3px;width:12px;height:12px;border-radius:50%;background:#99C4E0}
+#kob-app .ejh-learnt-switch input:checked{background:#99C4E0}
+#kob-app .ejh-learnt-switch input:checked::after{left:17px;background:#1C343F}
+#kob-app .ejh-learnt-settings h4{margin:12px 0 6px}
+#kob-app .ejh-learnt-settings label{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
+#kob-app .ejh-learnt-settings input{accent-color:#99C4E0}
+#kode-dilution-five [data-lesson-slide="1"] .methods .method-direct h3{background:#CC1A25!important;color:#FFFFFF!important}
+#kode-dilution-five [data-lesson-slide="1"] svg.map,#kode-dilution-five [data-lesson-slide="1"]:has(.d2-map-note[open]) svg.map{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:380/245;margin:2px 0!important}
+#kode-dilution-five [data-lesson-slide="1"] .recommended{padding:5px 10px!important;margin:5px 0!important}
+#kode-dilution-five [data-lesson-slide="1"] .recommended small{font-size:13px!important;line-height:1.35!important;margin-top:4px}
+#kode-dilution-five .d2-ticket-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:7px 0}
+#kode-dilution-five .d2-ticket-pair article{background:#FFF1E1;color:#1C343F;padding:7px}
+#kode-dilution-five .d2-ticket-pair article>b{display:block;background:#CC1A25;color:#FFFFFF;padding:4px 6px;font:700 13px/1.2 Arial,sans-serif}
+#kode-dilution-five .d2-ticket-pair article+article>b{background:#99C4E0;color:#1C343F}
+#kode-dilution-five .d2-ticket-pair article>div{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:6px}
+#kode-dilution-five .d2-ticket-pair small{display:block;font:9px/1.2 Arial,sans-serif}
+#kode-dilution-five .d2-ticket-pair strong{display:block;font:700 18px/1.3 Arial,sans-serif;margin-top:3px;white-space:nowrap}
+#kode-dilution-five [data-lesson-slide="1"] .d2-map-note{margin:5px 0;padding:7px 10px;min-height:34px}
+#kode-dilution-five [data-lesson-slide="1"] .d2-map-note summary{font:12px/1.4 Arial,sans-serif}
+#kode-dilution-five [data-lesson-slide="1"] .methods{grid-template-columns:1fr 1fr;gap:0!important;margin:6px 0 2px!important}
+#kode-dilution-five [data-lesson-slide="1"] .methods h3{width:calc(100% - 9px);padding:6px 4px;margin-bottom:4px}
+#kode-dilution-five [data-lesson-slide="1"] .methods section:first-child h3{align-self:flex-start}
+#kode-dilution-five [data-lesson-slide="1"] .methods section:last-child h3{align-self:flex-end}
+#kode-dilution-five:has([data-lesson-slide="1"]:not([hidden])) .meta{margin:10px 0!important}
+#kode-dilution-five [data-lesson-slide="1"] h1{margin-bottom:7px}
+#kode-dilution-five [data-lesson-slide="1"] .recommended{margin:3px 0!important;padding:4px 10px!important}
+#kode-dilution-five [data-lesson-slide="1"] .d2-ticket-pair{margin:5px 0}
+@media(max-height:750px){#kode-dilution-five [data-lesson-slide="1"] .methods{margin-top:4px!important}#kode-dilution-five [data-lesson-slide="1"] .methods h3{padding:5px 4px;font-size:18px}}
+#kode-dilution-five [data-lesson-slide="2"] .direct-ticket-title{background:#CC1A25!important;color:#FFFFFF!important}
+#kode-dilution-five [data-lesson-slide="1"] .methods b{font-size:16px!important;line-height:1.3!important;margin-top:3px}
+#kode-dilution-five [data-lesson-slide="1"] svg.map,#kode-dilution-five [data-lesson-slide="1"]:has(.d2-map-note[open]) svg.map{margin:12px 0!important}
+#kode-dilution-five [data-lesson-slide="1"] .recommended{margin:10px 0!important;padding:8px 10px!important}
+#kode-dilution-five [data-lesson-slide="1"] .recommended small{font-size:14px!important}
+#kob-app #learnClassicSlide .eli-ticket .eli-band{background:#CC1A25!important;color:#FFFFFF!important}
+/* Recolour the photographic lighting to the surrounding KODE petrol hue.
+   Luminosity preserves the source highlights, ribs and reflected light. */
+#kob-app #approvedLearnSlide .petrol-kode-photo,#kob-app #fb45Discover .fbd-learn-photo{background:#1C343F!important;isolation:isolate}
+#kob-app #approvedLearnSlide .petrol-kode-photo img,#kob-app #fb45Discover .fbd-learn-photo img{mix-blend-mode:luminosity!important}
+#kob-app #approvedLearnSlide .petrol-kode-photo,#kob-app #fb45Discover .fbd-learn-photo{position:relative;border-radius:0!important}
+#kob-app #approvedLearnSlide .petrol-kode-photo::after,#kob-app #fb45Discover .fbd-learn-photo::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to bottom,#1C343F 0%,rgba(28,52,63,.55) 2%,rgba(28,52,63,.15) 5%,transparent 9%,transparent 84%,rgba(28,52,63,.12) 90%,rgba(28,52,63,.5) 96%,#1C343F 100%)}
