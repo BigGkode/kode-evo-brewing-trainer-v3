@@ -1,0 +1,15 @@
+#kob-app .ebo-sheet{color:#FFFFFF;background:#1C343F;border:1px solid #52747e;border-radius:10px;width:min(380px,calc(100% - 28px));max-height:80dvh;padding:16px;box-sizing:border-box}
+#kob-app .ebo-sheet::backdrop{background:#00171dcc}
+#kob-app .ebo-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+#kob-app .ebo-heading h2{font:700 22px Arial,sans-serif;margin:0}
+#kob-app .ebo-sheet button,#kob-app .ebo-sheet select{min-height:44px;background:#1C343F;color:#FFFFFF;border:1px solid #52747e;border-radius:7px;padding:8px;font:14px Arial,sans-serif}
+#kob-app .ebo-heading button{border-color:#CC1A25}
+#kob-app .ebo-sheet>div:not(.ebo-heading){display:grid;gap:12px}
+#kob-app .ebo-sheet label{display:flex;align-items:center;gap:8px;color:#99C4E0;font:14px Arial,sans-serif}
+#kob-app .ebo-sheet .ebo-speed{display:grid}
+#kob-app .ebo-sheet .petrol-brew-options{display:grid;gap:12px;margin:0}
+#kob-app .ebo-sheet .elp-grind-tip[hidden]{display:none}
+#kob-app .ebo-sheet .elp-grind-tip{font:14px/1.4 Arial,sans-serif;color:#99C4E0;margin:0}
+#kob-app #petrolBrewPlayback .ebo-audio{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:30px;margin-bottom:4px}
+#kob-app #petrolBrewPlayback .ebo-audio button{padding:3px 5px;min-height:30px;background:transparent;color:#99C4E0;border:0;text-decoration:underline;font:13px Arial,sans-serif}
+#kob-app #petrolBrewPlayback .ebo-audio button:disabled{opacity:.5}

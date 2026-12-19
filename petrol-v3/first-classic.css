@@ -1,0 +1,42 @@
+#kob-app .efc-dialog{position:fixed;inset:0;margin:0 auto;width:100%;max-width:440px;height:100dvh;max-height:100dvh;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;padding:0;box-sizing:border-box;overflow:auto}
+#kob-app .efc-dialog::backdrop{background:#1C343F}
+#kob-app .efc-dialog .efc-shell{display:grid;grid-template-rows:48px minmax(0,1fr) 60px;height:100%;min-height:0;padding:0 16px 14px;box-sizing:border-box}
+#kob-app .efc-dialog .efc-header{display:grid;grid-template-columns:44px 44px 1fr 44px 44px;align-items:center;height:48px;min-height:48px;padding:0;border-bottom:1px solid #416169}
+#kob-app .efc-dialog .efc-header button{padding:0;min-width:44px;min-height:44px;background:transparent;border:0;color:#99C4E0;font:12px Arial,sans-serif}
+#kob-app .efc-dialog .efc-header svg{width:21px;height:21px;display:block;margin:auto;color:#99C4E0}
+#kob-app .efc-dialog .efc-mark svg{width:72px;height:32px}
+#kob-app .efc-dialog .efc-content{flex:1;max-width:none;padding:20px 0 0;margin:0;width:100%}
+#kob-app .efc-dialog h2{font:700 28px/1.1 Arial,sans-serif;color:#FFFFFF;margin:0 0 10px}
+#kob-app .efc-dialog p{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:6px 0 12px}
+#kob-app .efc-dialog .efc-ticket{background:#FFF1E1;color:#1C343F;padding:10px;margin:18px 0}
+#kob-app .efc-dialog .efc-band{background:#1C343F;color:#99C4E0;padding:5px 7px;font:700 12px Arial,sans-serif}
+#kob-app .efc-dialog .efc-values{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+#kob-app .efc-dialog .efc-values>div+div{border-left:1px solid #c7bda9;padding-left:8px}
+#kob-app .efc-dialog small{display:block;font:11px Arial,sans-serif;text-transform:none;letter-spacing:0}
+#kob-app .efc-dialog .efc-values strong{display:block;font:700 23px Arial,sans-serif;margin-top:4px}
+#kob-app .efc-dialog .efc-sequence{list-style:none;margin:18px 0 0;padding:0}
+#kob-app .efc-dialog .efc-sequence li{display:flex;justify-content:space-between;gap:12px;padding:17px 0;border-bottom:1px solid #416169;font:700 18px Arial,sans-serif}
+#kob-app .efc-dialog .efc-sequence span{color:#99C4E0}
+#kob-app .efc-dialog .efc-small{font-size:12px;margin:8px 0 0}
+#kob-app .efc-dialog .efc-reminder{border-left:2px solid #99C4E0;padding:9px 12px;margin:22px 0 6px}
+#kob-app .efc-dialog .efc-link{min-height:44px;background:transparent;border:0;padding:4px 0;color:#99C4E0;font:14px Arial,sans-serif;text-decoration:underline}
+#kob-app .efc-dialog .efc-actions{padding:14px 0 0;margin:0;border:0}
+#kob-app .efc-dialog .efc-primary{width:100%;min-height:46px;border:2px solid #CC1A25;border-radius:7px;background:#1C343F;color:#FFFFFF;font:700 16px Arial,sans-serif;padding:11px}
+#kob-app .efc-dialog .efc-message{border-top:1px solid #416169;padding-top:12px;margin-top:14px}
+#kob-app .efc-dialog h3{font:700 20px/1.2 Arial,sans-serif;color:#FFFFFF;margin:0 0 9px;display:flex;align-items:center;gap:8px}
+#kob-app .efc-dialog h3 b{display:grid;place-items:center;border:2px solid #CC1A25;border-radius:50%;width:27px;height:27px;font-size:15px;flex-shrink:0}
+#kob-app .efc-dialog .efc-timing{display:flex;justify-content:space-between;gap:12px;font:14px Arial,sans-serif;color:#99C4E0;padding:5px 0}
+#kob-app .efc-dialog .efc-timing strong{color:#FFFFFF}
+#kob-app .efc-dialog .efc-total{font:700 28px Arial,sans-serif;color:#FFFFFF}
+@media(max-height:750px){#kob-app .efc-dialog .efc-content{padding-top:14px}#kob-app .efc-dialog .efc-ticket{margin:12px 0}#kob-app .efc-dialog .efc-message{margin-top:10px;padding-top:9px}#kob-app .efc-dialog h2{font-size:26px}}
+
+/* Keep first-Classic dimensions aligned with the shared phone layout. */
+#kob-app .efc-dialog{background:var(--petrol-preview,#1C343F)!important}
+#kob-app .efc-dialog .efc-shell{height:100%;min-height:0;max-height:100%;background:var(--petrol-preview,#1C343F)}
+#kob-app .efc-dialog .efc-header{background:transparent;flex:0 0 48px;box-shadow:none!important;border-radius:0!important;margin:0!important}
+#kob-app .efc-dialog .efc-header button{background:transparent!important;box-shadow:none!important}
+#kob-app .efc-dialog .efc-mark{display:grid;place-items:center;color:var(--petrol-blue,#99C4E0)}
+#kob-app .efc-dialog .efc-content{min-height:0;overflow:auto;max-height:none}
+#kob-app .efc-dialog .efc-actions{display:block;position:static;min-height:60px;padding:12px 0 0!important;background:var(--petrol-preview,#1C343F)}
+#kob-app .efc-dialog h3{font-size:19px}
+#kob-app .efc-dialog .efc-primary{display:block!important;background:transparent!important}

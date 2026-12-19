@@ -1,0 +1,65 @@
+#kob-app #learnPracticeSlide.eps-journey .practice-copy{position:relative!important;box-sizing:border-box;width:min(100%,440px);margin:0 auto;padding:0 0 20px}
+#kob-app #learnPracticeSlide.eps-journey .practice-copy>h2{position:static!important;inset:auto!important;width:auto!important;margin:0 0 8px;font:700 26px/1.12 Arial,sans-serif;color:#FFFFFF}
+#kob-app #learnPracticeSlide.eps-journey .practice-copy>.practice-subtitle{position:static!important;inset:auto!important;width:auto!important;margin:0 0 18px!important;font:700 15px/1.3 Arial,sans-serif!important;color:#99C4E0}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations{list-style:none;margin:0;padding:0;color:#99C4E0}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations li{position:relative;display:grid;grid-template-columns:34px 115px minmax(0,1fr);gap:12px;align-items:center;min-height:125px}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations li:before{content:'';position:absolute;left:16px;top:50%;height:100%;width:1px;background:#99C4E0}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations li:last-child:before{display:none}
+#kob-app #learnPracticeSlide.eps-journey .eps-number{position:relative;display:grid;place-items:center;width:32px;height:32px;border:1px solid #99C4E0;border-radius:50%;background:#1C343F;font:700 12px Arial,sans-serif}
+#kob-app #learnPracticeSlide.eps-journey .eps-art{display:grid;place-items:center;height:120px}
+#kob-app #learnPracticeSlide.eps-journey .eps-art svg{display:block;width:100%;height:110px;color:#99C4E0}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations h3{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;margin:0 0 5px}
+#kob-app #learnPracticeSlide.eps-journey .eps-stations p{position:static!important;inset:auto!important;color:#99C4E0;font:14px/1.35 Arial,sans-serif;margin:0}
+#kob-app #learnPracticeSlide.eps-journey .eps-note{position:static!important;inset:auto!important;border-top:1px solid #416169;padding-top:15px;margin:16px 0 0;color:#99C4E0;font:14px/1.4 Arial,sans-serif}
+/* Carry the same numbered blue station language through the next two lessons. */
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps{position:relative}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps section{position:relative;padding-left:10px;border-left:1px solid #527d85}
+#kob-app :is(#learnPourSlide,#learnClassicSlide) .eli-steps section:before{content:'';position:absolute;left:-4px;top:3px;width:6px;height:6px;border:1px solid #99C4E0;border-radius:50%;background:#1C343F}
+@media(max-width:380px),(max-height:750px){#kob-app #learnPracticeSlide.eps-journey .eps-stations li{grid-template-columns:32px 95px minmax(0,1fr);gap:10px;min-height:112px}#kob-app #learnPracticeSlide.eps-journey .eps-art{height:108px}#kob-app #learnPracticeSlide.eps-journey .eps-art svg{height:100px}#kob-app #learnPracticeSlide.eps-journey .eps-stations h3{font-size:19px}}
+#kob-app #learnEquipmentSlide.eps-equipment fieldset{border:0;padding:0;margin:22px 0 0;min-width:0}
+#kob-app #learnEquipmentSlide.eps-equipment .eps-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#kob-app #learnEquipmentSlide.eps-equipment .eps-equipment-row{display:grid;grid-template-columns:59px minmax(0,1fr);align-items:center;border:1px solid #52747e;border-radius:7px;padding:12px 7px;color:#99C4E0}
+#kob-app #learnEquipmentSlide.eps-equipment .eps-equipment-label{font:700 14px/1.3 Arial,sans-serif;color:#FFFFFF;padding-left:4px}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair{border-left:1px solid #52747e;gap:5px;padding-left:6px}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button{display:grid;justify-items:center;align-content:center;min-height:135px;padding:5px 0;gap:4px;text-align:center;border:0;background:transparent;color:#FFFFFF}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair svg{width:100%;max-width:110px;height:78px;color:#99C4E0}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair strong{font:700 13px/1.3 Arial,sans-serif;white-space:nowrap}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair strong:before{content:'';display:inline-block;vertical-align:middle;width:10px;height:10px;border:1px solid #99C4E0;border-radius:50%;margin-right:5px}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed=true] strong:before{border:2px solid #CC1A25;background:#99C4E0;box-shadow:inset 0 0 0 2px #1C343F}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair small{font:11px/1.2 Arial,sans-serif;letter-spacing:0;text-transform:none}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed]{border:0!important;box-shadow:none!important;background:transparent!important;border-radius:0}
+#kob-app #learnEquipmentSlide.eps-equipment .eps-equipment-row{padding:15px 7px;grid-template-columns:54px minmax(0,1fr)}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair svg{height:88px;max-width:125px;stroke-linecap:round;stroke-linejoin:round}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button{min-height:145px}
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button:focus-visible{outline:2px solid #CC1A25!important;outline-offset:-2px}
+
+#kob-app #learnPracticeSlide#learnPracticeSlide.eps-journey>.practice-artwork{width:min(100%,440px)!important;box-sizing:border-box;padding:0 16px;margin:0 auto;clip-path:none}
+#kob-app #learnPracticeSlide.eps-journey .practice-copy{inset:auto!important}
+
+/* Selection uses the established coral KODE frame, plus its station marker. */
+#kob-app #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px #CC1A25!important;border-radius:7px}
+#kob-app #learnEquipmentSlide.eps-equipment [data-choice=scale] svg{width:86px;height:67px;max-width:100%}
+#kob-app #learnEquipmentSlide.eps-equipment [data-choice=scale] strong{font-size:16px}
+
+#kob-app dialog.petrol-equipment-help{box-sizing:border-box;width:calc(100% - 32px);max-width:390px;padding:20px 18px;background:#1C343F;color:#FFFFFF;border:1px solid #52747e;border-radius:7px;font:14px/1.4 Arial,sans-serif}
+#kob-app .petrol-equipment-help h2{font:700 24px/1.15 Arial,sans-serif;color:#FFFFFF;margin:0 0 20px}
+#kob-app .petrol-equipment-help .eeh-section{margin:0 0 18px}
+#kob-app .petrol-equipment-help h3{font:700 16px/1.25 Arial,sans-serif;color:#99C4E0;margin:0 0 8px}
+#kob-app .petrol-equipment-help dl{margin:0}
+#kob-app .petrol-equipment-help dl>div{display:grid;grid-template-columns:94px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid #345860}
+#kob-app .petrol-equipment-help dt{font-weight:700;color:#FFFFFF}
+#kob-app .petrol-equipment-help dd{margin:0;color:#FFFFFF}
+#kob-app .petrol-equipment-help .eeh-note{font:13px/1.4 Arial,sans-serif;color:#99C4E0;margin:0 0 18px}
+#kob-app .petrol-equipment-help form{margin:0;padding:0}
+#kob-app .petrol-equipment-help form>button{display:block;width:100%;min-height:44px;border:1px solid #CC1A25!important;border-radius:7px;background:transparent!important;color:#FFFFFF!important;font:700 14px Arial,sans-serif;padding:10px}
+#kob-app #learnPourDemo #waterPractice #evoPracticeCircles{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;color:#99C4E0;font:13px/1.3 Arial,sans-serif;padding:3px 0}
+#kob-app #learnPourDemo #waterPractice #evoPracticeCircles strong{color:#FFFFFF;font:700 18px/1.2 Arial,sans-serif}
+#kob-app #learnPourDemo #waterPractice #evoPracticeCircles[hidden]{display:none!important}
+#kob-app #learnPourDemo #waterPractice .practice-readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:start}
+#kob-app #learnPourDemo #waterPractice .practice-readout>div,#kob-app #learnPourDemo #waterPractice .practice-readout>#evoPracticeCircles{display:flex;grid-column:auto;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;padding:0 9px;min-width:0;font:12px/1.3 Arial,sans-serif;color:#99C4E0}
+#kob-app #learnPourDemo #waterPractice .practice-readout>div+div{border-left:1px solid #52747e}
+#kob-app #learnPourDemo #waterPractice .practice-readout :is(#practiceWeight,#practiceClock,#evoPracticeCircles strong){font:700 22px/1.2 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+#kob-app #brewerSim .elp-back{display:block;width:100%;min-height:34px;margin:0 0 6px;padding:6px 10px;border:1px solid #789da3;border-radius:7px;background:#1C343F;color:#99C4E0;font:700 13px/1.2 Arial,sans-serif;text-align:left}
+#kob-app #brewerSim .elp-back[hidden]{display:none!important}
+
+#kob-app #learnPourDemo canvas,#kob-app #waterPractice canvas,#kob-app #learnPourDemo .practice-visual{background:#e5ebea!important}

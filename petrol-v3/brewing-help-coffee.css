@@ -1,0 +1,40 @@
+#kob-app #evoBrewingHelp .ebh-body.ebh-coffee-page{overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+#kob-app #evoBrewingHelp .ebh-coffee-page::-webkit-scrollbar{width:0}
+#kob-app #evoBrewingHelp .ech-content{--petrol:#1C343F;--blue:#99C4E0;--white:#FFF1E1;--coral:#CC1A25;--raised:#203E49;--line:#42616A;color:var(--white);font:15px/1.35 Arial,sans-serif;padding:0 0 8px}
+#kob-app #evoBrewingHelp .ech-content *{box-sizing:border-box}
+#kob-app #evoBrewingHelp .ech-content >h2{font:700 26px/1.12 Arial,sans-serif!important;color:var(--white)!important;margin:0 0 7px!important}
+#kob-app #evoBrewingHelp .ech-content .subtitle{color:var(--blue);font:400 15px/1.3 Arial,sans-serif;margin:0}
+#kob-app #evoBrewingHelp .ech-content .hero{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:10px;align-items:center;margin:12px 0}
+#kob-app #evoBrewingHelp .ech-content .hero strong{display:block;font:700 18px/1.2 Arial,sans-serif;margin-bottom:5px;color:var(--white)}
+#kob-app #evoBrewingHelp .ech-content .hero p{margin:0;color:var(--blue);font:400 14px/1.35 Arial,sans-serif}
+#kob-app #evoBrewingHelp .ech-content .hero svg{width:100%;color:var(--blue)}
+#kob-app #evoBrewingHelp .ech-content details{display:block!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+#kob-app #evoBrewingHelp .ech-content summary{display:grid!important;grid-template-columns:26px minmax(0,1fr) 14px;gap:12px;align-items:center;cursor:pointer;list-style:none;padding:5px 0!important;min-height:48px;margin:0!important;background:transparent!important;border:0!important}
+#kob-app #evoBrewingHelp .ech-content summary::-webkit-details-marker{display:none}
+#kob-app #evoBrewingHelp .ech-content .icon{color:var(--blue);display:flex;align-items:center;justify-content:center;border-right:0;padding-right:0;align-self:stretch}
+#kob-app #evoBrewingHelp .ech-content .icon svg{width:26px;height:26px;flex:none}
+#kob-app #evoBrewingHelp .ech-content .rowtext strong{display:block;font:700 16px/1.15 Arial,sans-serif;color:var(--white)}
+#kob-app #evoBrewingHelp .ech-content .rowtext small{display:block;font:400 13px/1.25 Arial,sans-serif;color:var(--blue);margin-top:3px}
+#kob-app #evoBrewingHelp .ech-content .chevron{height:10px;width:10px;border-top:2px solid var(--coral);border-right:2px solid var(--coral);transform:rotate(45deg);justify-self:center}
+#kob-app #evoBrewingHelp .ech-content details[open] .chevron{transform:rotate(135deg)}
+#kob-app #evoBrewingHelp .ech-content .answer{background:var(--raised)!important;border-left:2px solid var(--coral)!important;padding:13px 15px 16px 16px!important;font:400 14px/1.45 Arial,sans-serif}
+#kob-app #evoBrewingHelp .ech-content .answer h3{font:700 16px/1.25 Arial,sans-serif!important;color:var(--white)!important;margin:0 0 7px!important}
+#kob-app #evoBrewingHelp .ech-content .answer p{font:400 14px/1.45 Arial,sans-serif!important;color:var(--blue);margin:0 0 13px!important}
+#kob-app #evoBrewingHelp .ech-content .answer ul{padding-left:17px!important;margin:0 0 13px!important;list-style:disc!important;color:var(--blue)}
+#kob-app #evoBrewingHelp .ech-content .answer li{display:list-item!important;font:400 14px/1.45 Arial,sans-serif!important;margin:4px 0!important}
+#kob-app #evoBrewingHelp .ech-content .answer a{display:block;color:var(--blue);font:400 14px/1.45 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;margin:5px 0;overflow-wrap:anywhere}
+#kob-app #evoBrewingHelp .ech-content .answer a span{font-size:11px}
+#kob-app #evoBrewingHelp .ech-content .info{border-top:1px solid var(--line);display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding:8px 0}
+#kob-app #evoBrewingHelp .ech-content .learn{border-top:1px solid var(--line);display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding:13px 2px}
+#kob-app #evoBrewingHelp .ech-content .info strong{font:700 16px/1.2 Arial,sans-serif;display:block;color:var(--white)}
+#kob-app #evoBrewingHelp .ech-content .learn strong{font:700 16px/1.2 Arial,sans-serif;display:block;color:var(--white)}
+#kob-app #evoBrewingHelp .ech-content .info p{font:400 13px/1.35 Arial,sans-serif;color:var(--blue);margin:4px 0 0}
+#kob-app #evoBrewingHelp .ech-content .learn p{font:400 13px/1.35 Arial,sans-serif;color:var(--blue);margin:4px 0 0}
+#kob-app #evoBrewingHelp .ech-content .learn a{display:block;color:var(--blue);font:400 13px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;margin:5px 0;overflow-wrap:anywhere}
+#kob-app #evoBrewingHelp .ech-content :is(summary,a):focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+
+#kob-app #evoBrewingHelp .ech-content[hidden]{display:none!important}
+#kob-app #evoBrewingHelp .ech-content .rowtext small{position:static!important;text-transform:none!important;letter-spacing:0!important;font:400 13px/1.25 Arial,sans-serif!important}
+
+/* Align Coffee answer slides with the existing KODE header and content edge. */
+#kob-app #evoBrewingHelp .ebh-coffee-page .edh-answer-slide{padding:0 0 8px}

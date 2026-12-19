@@ -1,0 +1,28 @@
+#kob-app #userSettings.evo-settings-accordion :is(.esr-defaults,.esr-group) .petrol-settings-group{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px 12px}
+#kob-app #userSettings.evo-settings-accordion :is(.esr-defaults,.esr-group) .petrol-settings-group>label{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;font:600 14px/1.3 Arial,sans-serif}
+#kob-app #userSettings.evo-settings-accordion :is(.esr-defaults,.esr-group) select{width:100%;margin:0;min-height:44px;padding:9px}
+#kob-app #userSettings.evo-settings-accordion .esr-defaults .petrol-settings-group>label.esr-switch{display:flex!important;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
+#kob-app #userSettings.evo-settings-accordion .esr-switch input{flex:0 0 20px;width:20px;height:20px}
+#kob-app #userSettings.evo-settings-accordion .esr-group .ebp-preferences{display:block;padding:0;margin:0}
+#kob-app #userSettings.evo-settings-accordion .esr-cost-fields{border:0;margin:0;padding:0;display:grid;gap:14px}
+#kob-app #userSettings.evo-settings-accordion .esr-cost-fields label{display:grid;gap:6px;font:600 14px Arial,sans-serif;margin:0}
+#kob-app #userSettings.evo-settings-accordion .esr-cost-fields input{width:100%;min-height:44px;box-sizing:border-box;padding:9px;font:16px Arial,sans-serif;color:#1C343F;background:#FFFFFF;border:1px solid #52747e}
+#kob-app #userSettings.evo-settings-accordion .esr-help{grid-column:1/-1;padding:10px 0 0;margin:0;border-top:1px solid #c7bda9}
+#kob-app #userSettings.evo-settings-accordion .esr-help summary{font:600 14px Arial,sans-serif;padding:5px 0}
+#kob-app #userSettings.evo-settings-accordion .esr-help p{padding-top:10px}
+/* Seven consistent collapsed rows; Stage 2 and GH use the same three-column summary. */
+#kob-app #userSettings.evo-settings-accordion .esa-group>summary{min-height:58px;padding:8px 12px;gap:10px}
+#kob-app #userSettings.evo-settings-accordion .esa-group>summary>span:nth-child(2){min-width:0}
+#kob-app #userSettings.evo-settings-accordion .esa-group>summary strong{font-size:16px;overflow-wrap:normal;word-break:normal}
+#kob-app #userSettings.evo-settings-accordion .esa-group>summary small{font-size:12px;margin-top:3px}
+#kob-app #userSettings.evo-settings-accordion .esa-row-icon{display:grid;place-items:center;width:28px;font:700 16px Arial,sans-serif;color:#1C343F}
+#kob-app #userSettings.evo-settings-accordion .esa-header{margin-bottom:12px}
+#kob-app #userSettings.evo-settings-accordion .esa-device-note{margin-bottom:14px}
+#kob-app #userSettings.evo-settings-accordion .esa-actions{grid-template-columns:1fr 1fr;gap:6px 10px;padding-top:10px}
+#kob-app #userSettings.evo-settings-accordion .esa-actions>button{min-height:44px}
+#kob-app #userSettings.evo-settings-accordion .esa-actions>.dialog-end{grid-column:1/-1}
+#kob-app #userSettings.evo-settings-accordion :is(.ejh-beta,.gh-settings-group)>.esa-group-body{padding:12px;color:#1C343F}
+#kob-app #userSettings.evo-settings-accordion .ejh-beta form{min-height:0;width:100%;max-width:none;padding:0;margin:0}
+#kob-app #userSettings.evo-settings-accordion :is(.ejh-beta,.gh-settings-group) .esa-group-body button{display:block;box-sizing:border-box;width:100%;min-height:44px;margin-top:8px;padding:8px;border:1px solid #52747e;color:#1C343F;background:transparent;font:700 14px/1.3 Arial,sans-serif}
+#kob-app #userSettings.evo-settings-accordion .ejh-beta input[type=password]{min-height:44px;color:#1C343F;background:#FFFFFF;border:1px solid #52747e;padding:8px}
+@media(max-height:750px){#kob-app #userSettings.evo-settings-accordion .esa-group>summary{min-height:54px;padding-block:6px}#kob-app #userSettings.evo-settings-accordion h2{font-size:26px}#kob-app #userSettings.evo-settings-accordion .esa-subtitle{font-size:15px}#kob-app #userSettings.evo-settings-accordion .esa-device-note{margin-bottom:10px}}

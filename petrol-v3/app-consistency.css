@@ -1,0 +1,151 @@
+/* Single owner for common screen presentation; content artwork and recipe engines remain in their modules. */
+@layer evoAppPresentation {
+/* Shared page-title level. Keep ticket titles, diagrams and live cues independent. */
+#kob-app :is(#approvedLearnSlide,#learnEquipmentSlide,#learnPourSlide,#learnSeatSlide) .practice-copy>h2,
+#kob-app #approvedLearnSlide>h2,
+#kob-app .e5-result>h2,
+#kob-app #evoSystemIntroduction .phone>h2,
+dialog.evo-foundation-intro .efi-shell>h2,
+#kob-app #fb45Discover .fbd-content>h2,
+#kob-app #evoChoicesIntroduction .ec-body>h2,
+#kob-app #evoChoicesIntroduction .ec-flow>h2,
+#kob-app #evoBrewWithMe:not([data-screen=live]) .bwm-body>h2,
+#kode-dilution-five .lesson-content>h1,
+#kode-dilution-five .lesson-content>h2,
+#kode-dilution-five .d1-cup-first>h2,
+#kode-dilution-five .d1-horizontal-intro>h1{
+ font:700 26px/1.12 Arial,sans-serif!important;
+ letter-spacing:-.4px!important;
+ margin:0 0 8px!important;
+ color:#FFFFFF!important;
+}
+/* Common label rhythm: ten pixels above and below a sixteen-pixel line. */
+#kob-app :is(#approvedLearnSlide,#learnEquipmentSlide,#learnPourSlide,#learnSeatSlide) .practice-kicker,
+#kob-app .e5-result-meta,
+dialog.evo-foundation-intro .efi-meta,
+#kob-app #evoChoicesIntroduction .ec-meta{
+ font:400 12px/16px Arial,sans-serif!important;
+ letter-spacing:0!important;margin:10px 0!important;color:#99C4E0!important;
+}
+#kob-app #fb45Discover .fbd-meta{font:400 12px/16px Arial,sans-serif!important;padding:10px 0!important;letter-spacing:0!important}
+#kob-app #evoSystemIntroduction .phone{grid-template-rows:50px 16px auto minmax(0,1fr) 44px!important;row-gap:10px!important}
+#kob-app #evoSystemIntroduction .kicker{font:400 12px/16px Arial,sans-serif!important;letter-spacing:0!important}
+#kob-app #evoSystemIntroduction .phone>h2{margin-bottom:0!important}
+/* Practice entry uses the same title baseline and compact bottom action. */
+#kob-app #evoBrewWithMe[data-screen=choose]{inset:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:100dvh!important;margin:0!important;background:#1C343F!important}
+#kob-app #evoBrewWithMe[data-screen=choose] .bwm-shell{min-height:100dvh!important;padding:0 16px!important}
+#kob-app #evoBrewWithMe[data-screen=choose] .bwm-body{padding-left:0!important;padding-right:0!important}
+
+#kob-app #evoBrewWithMe[data-screen=choose] .bwm-sound-row{display:none!important}
+#kob-app #evoBrewWithMe[data-screen=choose] .bwm-body{padding-top:36px!important}
+#kob-app #evoBrewWithMe[data-screen=choose] .bwm-actions{height:66px!important;min-height:66px!important;flex:0 0 66px!important;box-sizing:border-box!important;width:calc(100% + 32px)!important;margin:0 -16px!important;padding:10px 8px!important;border-top:1px solid #34535b!important;display:flex!important;align-items:center!important}
+#kob-app #evoBrewWithMe[data-screen=choose] [data-not-now]{width:136px!important;height:44px!important;min-height:44px!important;padding:6px!important;font:600 12px/1.15 Arial,sans-serif!important;border:1px solid #99C4E0!important;border-radius:9px!important}
+@media(max-width:380px){#kob-app #evoBrewWithMe[data-screen=choose] [data-not-now]{width:120px!important;font-size:11px!important}}
+
+/* App-wide presentation contracts. Home branding, ticket values and live cues
+   retain their own hierarchy; these rules own the common screen furniture. */
+#kob-app{--evo-screen-inset:16px!important;--evo-page-title:26px!important;--evo-control-height:44px!important;--evo-header-height:50px!important;--evo-footer-height:66px!important}
+#kob-app :is(#fb45Discover,#evoBrewWithMe,#evoJourneyOverview,.efc-dialog){padding:0!important;border:0!important;box-sizing:border-box!important}
+#kob-app #fb45Discover{inset:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:100dvh!important;margin:0!important}
+#kob-app #fb45Discover .fbd-content>.fbd-opening-belief{margin-top:12px!important}
+#kob-app :is(.fbd-shell,.bwm-shell,.ejo-shell,.efc-shell,.ebp-shell,.ec-shell),
+.evo-foundation-intro .efi-shell{padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important}
+#kob-app :is(.practice-top,.fbd-shared-header,.bwm-shared-header,.ebp-header,.ejo-header,.efc-header,.ec-shell>header),
+#kode-dilution-five .header,.evo-foundation-intro .practice-top{
+ width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;
+ height:50px!important;min-height:50px!important;box-sizing:border-box!important;
+}
+/* The first Classic, route map, planner, saved recipes and Settings use the same
+   page-title level as the lessons. Nested recipe/option headings are untouched. */
+#kob-app :is(.efc-content,.ejo-body,.erm-content,.ebp-shell)>h2,
+#kob-app #evoBrewPlanner #ebpTitle,
+#kob-app #recipeLibrary>h2,
+#kob-app #saveRecipeDialog>form>h2,
+#kob-app #recipeExportDialog>h2,
+#kob-app #userSettings>form>h2{
+ font:700 26px/1.12 Arial,sans-serif!important;letter-spacing:-.4px!important;margin:0 0 8px!important;
+}
+/* Choices has a grid shell: account for its shared 50px header and 36px label row. */
+#kob-app #evoChoicesIntroduction .ec-shell{grid-template-rows:50px 36px minmax(min-content,1fr) 60px 38px!important}
+#kob-app #evoChoicesIntroduction .ec-shell>.ec-meta{height:36px!important;margin:0!important;padding:10px 0!important;font:400 12px/16px Arial,sans-serif!important;box-sizing:border-box!important}
+dialog.evo-dilution-lesson #kode-dilution-five .meta{font:400 12px/16px Arial,sans-serif!important;padding:10px 0!important;margin:0!important}
+/* Common action geometry, retaining each control's existing action and placement. */
+#kob-app :is(.efc-actions,.ejo-actions,.bwm-actions)>button,
+#kob-app #evoChoicesIntroduction .ec-shell>nav>button{
+ min-height:44px!important;border-radius:9px!important;font:600 12px/1.15 Arial,sans-serif!important;
+}
+#kob-app #userSettings :is(input:not([type=checkbox],[type=radio]),select),
+#kob-app #recipeLibrary button{min-height:44px!important}
+/* Five-control navigation uses the same geometry in every module. */
+#kob-app :is(.practice-top,.fbd-shared-header,.bwm-shared-header,.ebp-header,.efc-header,.ec-shell>header),
+#kode-dilution-five .header,.evo-foundation-intro .practice-top{
+ position:relative!important;display:grid!important;grid-template-columns:44px 36px minmax(84px,1fr) 36px 44px!important;
+ grid-template-rows:50px!important;gap:4px!important;align-items:center!important;padding:0!important;
+ border-bottom:1px solid #365b64!important;background:#1C343F!important;color:#99C4E0!important;
+}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(1){grid-column:1!important;grid-row:1!important}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(2){grid-column:2!important;grid-row:1!important}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(3){grid-column:1/-1!important;grid-row:1!important;position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:84px!important;margin:0!important;text-align:center!important;pointer-events:none!important}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(3) svg{display:block!important;width:76px!important;height:30px!important;margin:auto!important;color:#99C4E0!important}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(4){grid-column:4!important;grid-row:1!important}
+#kob-app :is(.efc-header,.ec-shell>header)>:nth-child(5){grid-column:5!important;grid-row:1!important}
+#kob-app :is(.efc-header,.ec-shell>header)>button{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;height:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;color:#99C4E0!important;font:400 12px/1.2 Arial,sans-serif!important}
+#kob-app .efc-dialog .efc-shell{grid-template-rows:50px minmax(0,1fr) 66px!important;padding-bottom:0!important}
+#kob-app #evoRouteMap .erm-shell{padding-top:0!important;padding-bottom:0!important;grid-template-rows:50px minmax(0,1fr) 66px!important}
+/* Baselines for standalone handoff pages with no separate section-label row. */
+#kob-app .efc-dialog .efc-content{padding-top:36px!important}
+#kob-app #evoJourneyOverview .ejo-body{padding-top:36px!important}
+/* Restore the equipment guidance for either kettle. It is a water-only setup. */
+#kob-app #learnEquipmentSlide .e5-water-setup{color:#99C4E0!important}
+/* Evidence subpages share today's lesson frame and bottom navigation. */
+#kob-app #evoChoicesIntroduction:has(.ec-history-evidence[open]) .ec-shell{grid-template-rows:50px 36px minmax(0,1fr) 0 0!important;padding-bottom:0!important}
+#kob-app #evoChoicesIntroduction:has(.ec-history-evidence[open]) .ec-shell>:is(nav,footer){display:none!important}
+#kob-app #evoChoicesIntroduction:has(.ec-history-evidence[open]) .ec-meta [data-count]{visibility:hidden!important}
+#kob-app #evoChoicesIntroduction .ec-body .ec-flow>.ec-history-evidence[open]{padding:0!important;overflow:visible!important}
+#kob-app #evoChoicesIntroduction .ec-history-evidence[open]>.ec-evidence-browser{inset:0!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-browser>.ec-evidence-page{padding:0 0 76px!important;overflow:visible!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>.ec-source-evidence{height:100%!important;overflow:auto!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence>h3:first-child{font:700 26px/1.12 Arial,sans-serif!important;margin:0 0 12px!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence{font:400 14px/1.4 Arial,sans-serif!important;color:#99C4E0!important;text-align:left!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence :is(h3,h4){color:#FFFFFF!important;font-family:Arial,sans-serif!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence p{font:400 14px/1.4 Arial,sans-serif!important;color:#99C4E0!important;margin:0 0 14px!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page .ec-source-evidence a{color:#99C4E0!important;font:400 14px/1.4 Arial,sans-serif!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{left:-8px!important;right:-8px!important;bottom:0!important;width:calc(100% + 16px)!important;height:66px!important;padding:10px 0!important;grid-template-columns:136px 64px 136px!important;justify-content:space-between!important;gap:6px!important;border-top:1px solid #34535b!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button{width:136px!important;height:44px!important;min-height:44px!important;padding:6px!important;border-radius:9px!important;font:600 12px/1.15 Arial,sans-serif!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-dots{display:flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;width:64px!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-dots i{width:6px!important;height:6px!important;border:1px solid #709aa5!important;border-radius:50%!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-dots i.active{background:#99C4E0!important;border-color:#99C4E0!important}
+#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{position:fixed!important;left:0!important;right:0!important;bottom:0!important;width:calc(100% - 16px)!important;max-width:424px!important;margin:0 auto!important}
+#kob-app #evoChoicesIntroduction .ec-shell{grid-template-rows:50px 36px minmax(0,1fr) 66px!important;padding-bottom:0!important}
+#kob-app #evoChoicesIntroduction .ec-shell>footer{display:none!important}
+#kob-app #evoChoicesIntroduction .ec-shell>nav{display:grid!important;grid-template-columns:136px 64px 136px!important;justify-content:space-between!important;align-items:center!important;gap:6px!important;height:66px!important;padding:10px 8px!important;margin:0 -16px!important;border-top:1px solid #34535b!important}
+#kob-app #evoChoicesIntroduction .ec-shell>nav>button{width:136px!important;height:44px!important;min-height:44px!important;margin:0!important;padding:6px!important;border:1px solid #99C4E0!important;border-radius:9px!important;font:600 12px/1.15 Arial,sans-serif!important;text-align:center!important}
+#kob-app #evoChoicesIntroduction .ec-shell>nav>[data-ec-next]{border:2px solid #CC1A25!important}
+#kob-app #evoChoicesIntroduction .ec-page-dots{display:flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;width:64px!important}
+#kob-app #evoChoicesIntroduction .ec-page-dots i{width:6px!important;height:6px!important;border:1px solid #709aa5!important;border-radius:50%!important}
+#kob-app #evoChoicesIntroduction .ec-page-dots i.active{background:#99C4E0!important;border-color:#99C4E0!important}
+#kob-app #evoChoicesIntroduction .ec-shell>nav{width:calc(100% + 32px)!important;max-width:none!important;box-sizing:border-box!important}
+#kob-app #evoChoicesIntroduction .ec-shell>nav>[data-ec-next]{white-space:nowrap!important;padding-inline:3px!important;letter-spacing:-.2px!important}
+/* Repeat the same relative efficiency values on the diagram and annual ticket. */
+#kob-app #evoChoicesIntroduction.ec-opening .ec-approved-journey.ec-efficiency-art{width:calc(100% + 32px)!important;max-width:none!important;margin:0 0 18px -16px!important;position:relative!important;container-type:inline-size!important}
+#kob-app #evoChoicesIntroduction .ec-white-efficiency-values{position:absolute!important;inset:0!important;pointer-events:none!important}
+#kob-app #evoChoicesIntroduction .ec-white-efficiency-values>span{position:absolute!important;left:6.5%!important;width:12.5%!important;height:6.5%!important;display:flex!important;align-items:center!important;justify-content:center!important;background:#1C343F!important;color:#FFFFFF!important;font:700 3.9cqw/1 Arial,sans-serif!important;border-radius:2px!important}
+#kob-app #evoChoicesIntroduction .ec-white-efficiency-values>span:nth-child(1){top:23.4%!important}
+#kob-app #evoChoicesIntroduction .ec-white-efficiency-values>span:nth-child(2){top:52.6%!important}
+#kob-app #evoChoicesIntroduction .ec-white-efficiency-values>span:nth-child(3){top:80.9%!important}
+#kob-app #evoChoicesIntroduction .ec-relative-efficiency{float:right!important;color:#FFFFFF!important;font:700 18px/1.2 Arial,sans-serif!important;margin-left:8px!important}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-cost-row>div>strong{clear:both!important}
+#kob-app #evoChoicesIntroduction.ec-opening :is(.ec-body,.ec-flow){overflow:visible!important}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-cost-row>div{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:5px 8px!important;align-items:center!important}
+#kob-app #evoChoicesIntroduction .ec-ticket-route-icon{margin:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important}
+#kob-app #evoChoicesIntroduction .ec-ticket-route-icon .ec-transport-icon{width:54px!important;height:29px!important}
+#kob-app #evoChoicesIntroduction .ec-ticket-route-icon .ec-relative-efficiency{display:block!important;color:#FFFFFF!important;font:700 18px/1 Arial,sans-serif!important}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-cost-name{grid-column:1!important;grid-row:1!important}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-relative-efficiency{float:none!important;margin:0!important}
+#kob-app #evoChoicesIntroduction .ec-efficient-ticket .ec-cost-row>div>strong{grid-column:1/-1!important;grid-row:2!important}
+#kob-app #evoChoicesIntroduction:has(.ec-history-evidence[open]) .ec-shell{grid-template-rows:50px 36px minmax(0,1fr) 0!important}
+#kob-app #evoChoicesIntroduction:has(.ec-history-evidence[open]) .ec-shell>nav{display:none!important}
+@media(max-width:380px){#kob-app #evoChoicesIntroduction .ec-shell>nav{grid-template-columns:120px 58px 120px!important;padding-inline:6px!important;gap:4px!important}#kob-app #evoChoicesIntroduction .ec-shell>nav>button{width:120px!important;font-size:11px!important}#kob-app #evoChoicesIntroduction .ec-page-dots{width:58px!important}}
+@media(max-width:380px){#kob-app #evoChoicesIntroduction .ec-evidence-page>nav{grid-template-columns:120px 58px 120px!important;gap:4px!important}#kob-app #evoChoicesIntroduction .ec-evidence-page>nav button{width:120px!important;font-size:11px!important}#kob-app #evoChoicesIntroduction .ec-evidence-dots{width:58px!important}}
+
+}

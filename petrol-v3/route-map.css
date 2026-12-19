@@ -1,0 +1,176 @@
+#kob-app #evoRouteMap{position:fixed!important;inset:0!important;width:100%!important;max-width:none!important;height:100%!important;max-height:none!important;margin:0!important;padding:0!important;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;overflow:hidden;font:14px/1.35 Arial,sans-serif}
+#evoRouteMap .erm-shell{max-width:440px;margin:auto;padding:12px 16px;height:100%;box-sizing:border-box;display:grid;grid-template-rows:38px minmax(0,1fr) 46px;gap:10px}
+#evoRouteMap header{display:flex;align-items:center;gap:20px;border-bottom:1px solid #52747e;background:#1C343F;color:#99C4E0;padding:0}
+#evoRouteMap header>span{font-size:28px;letter-spacing:3px;margin:auto}
+#evoRouteMap .erm-dot{color:#CC1A25}
+#evoRouteMap button{background:transparent;color:#FFFFFF;border:0;border-radius:0;font:inherit;cursor:pointer;min-height:38px}
+#evoRouteMap .erm-content{overflow:auto;min-height:0}
+#evoRouteMap h2{font:700 29px/1.08 Arial,sans-serif;color:#FFFFFF;margin:4px 0 8px}
+#evoRouteMap p{margin:7px 0}
+#evoRouteMap .erm-intro{color:#99C4E0;font-size:14px}
+#evoRouteMap .erm-legend{display:flex;gap:24px;margin-top:12px;font-size:12px}
+#evoRouteMap .erm-legend span{display:flex;align-items:center;gap:7px}
+#evoRouteMap .erm-legend i{width:24px;height:3px;background:#FFF1E1}
+#evoRouteMap .erm-legend span+span i{background:#99C4E0}
+#evoRouteMap .erm-diagram{width:100%;height:clamp(290px,44vh,355px);display:block;overflow:visible}
+#evoRouteMap .erm-diagram text{font:13px Arial,sans-serif;fill:#FFFFFF;stroke:none}
+#evoRouteMap .erm-direct{stroke:#FFF1E1;stroke-width:4;fill:none}
+#evoRouteMap .erm-dilution{stroke:#99C4E0;stroke-width:3;fill:none}
+#evoRouteMap .erm-muted{opacity:.38}
+#evoRouteMap .erm-highlight{stroke:#99C4E0;stroke-width:6;fill:none}
+#evoRouteMap .erm-direction{stroke:#1C343F;stroke-width:2;fill:none}
+#evoRouteMap .erm-crossing-arrow{stroke:#1C343F;stroke-width:2;fill:none}
+#evoRouteMap .erm-rung{stroke:#52747e;stroke-width:1;fill:none}
+#evoRouteMap .erm-direct-stop{stroke:#FFF1E1;fill:#FFF1E1;stroke-width:2}
+#evoRouteMap .erm-blue-stop{stroke:#99C4E0;fill:#1C343F;stroke-width:2}
+#evoRouteMap .erm-selected{stroke:#CC1A25;stroke-width:4}
+#evoRouteMap .erm-selected-label{font-weight:700!important;fill:#99C4E0!important}
+#evoRouteMap .erm-extension{fill:none;stroke:#99C4E0;stroke-width:1}
+#evoRouteMap .erm-extension-label{font-size:10px!important;fill:#99C4E0!important}
+#evoRouteMap .erm-map-key,#evoRouteMap .erm-note{font-size:11px;color:#99C4E0}
+#evoRouteMap .erm-help{font-size:13px}
+#evoRouteMap .erm-current{border-block:1px solid #52747e;padding:9px 0;font-size:15px}
+#evoRouteMap .erm-return{border:2px solid #CC1A25;font-weight:700;font-size:16px}
+#kob-app .ebp-route-map-link,#kob-app #evoChoicesIntroduction .ec-route-map-link{background:transparent;border:0;color:#99C4E0;text-decoration:underline;font:13px Arial,sans-serif;min-height:34px;padding:4px 0;cursor:pointer;display:block;margin-left:auto}
+#kob-app #evoBrewPlanner .ebp-heading .ebp-route-map-link{flex-shrink:0;white-space:nowrap;font-size:12px;min-height:38px}
+#evoRouteMap .erm-route-explanation{border-top:1px solid #52747e;padding-top:4px}
+#evoRouteMap .erm-route-explanation h3{display:flex;align-items:center;gap:7px;font:700 14px/1.25 Arial,sans-serif;color:#FFFFFF;margin:10px 0 4px}
+#evoRouteMap .erm-route-explanation i{display:inline-block;flex:0 0 18px;height:3px;background:#FFF1E1}
+#evoRouteMap .erm-route-explanation .erm-dilution-key{background:#99C4E0}
+#evoRouteMap .erm-route-explanation p{font:13px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 10px}
+#evoRouteMap .erm-about{font:12px/1.4 Arial,sans-serif;color:#99C4E0;margin:5px 0}
+#evoRouteMap .erm-about summary{min-height:30px;cursor:pointer;text-decoration:underline}
+#evoRouteMap .erm-current{font-size:14px;padding:8px 0}
+#evoRouteMap .erm-content{display:grid;grid-template-rows:auto auto auto minmax(160px,1fr) auto auto auto;position:relative;overflow:hidden;gap:3px}
+#evoRouteMap h2{font-size:27px;margin:2px 0 3px}
+#evoRouteMap .erm-intro{margin:3px 0;font-size:13px}
+#evoRouteMap .erm-legend{margin:5px 0 0}
+#evoRouteMap .erm-diagram{height:100%;min-height:0;max-height:355px;align-self:center}
+#evoRouteMap .erm-route-explanation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;padding-top:6px}
+#evoRouteMap .erm-route-explanation>div+div{border-left:1px solid #345860;padding-left:12px}
+#evoRouteMap .erm-route-explanation h3{margin:3px 0 4px;font-size:15px}
+#evoRouteMap .erm-route-explanation strong{display:block;font:700 12px/1.25 Arial,sans-serif;color:#FFFFFF}
+#evoRouteMap .erm-route-explanation p{font-size:12px;line-height:1.3;margin:5px 0 3px}
+#evoRouteMap .erm-current{margin:3px 0;padding:6px 0;font-size:13px}
+#evoRouteMap .erm-about{margin:0}
+#evoRouteMap .erm-about[open]{position:absolute;inset:0;z-index:2;background:#1C343F;padding:14px;border:1px solid #52747e;overflow:auto}
+@media(max-height:700px){#evoRouteMap .erm-shell{padding:8px 14px;gap:7px}#evoRouteMap h2{font-size:24px}#evoRouteMap .erm-route-explanation p{font-size:11px}}
+#evoRouteMap .erm-content{grid-template-rows:auto auto minmax(160px,1fr) auto auto}
+#evoRouteMap .erm-route-headings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 3px}
+#evoRouteMap .erm-route-headings h3{display:flex;align-items:center;gap:7px;font:700 16px/1.2 Arial,sans-serif;margin:0 0 4px;color:#FFFFFF}
+#evoRouteMap .erm-route-headings i{width:22px;height:3px;background:#FFF1E1}
+#evoRouteMap .erm-route-headings>div+div i{background:#99C4E0}
+#evoRouteMap .erm-route-headings p{font:13px/1.25 Arial,sans-serif;color:#99C4E0;margin:0}
+#evoRouteMap .erm-diagram{max-height:none;height:100%;width:100%}
+#evoRouteMap .erm-diagram text{font-size:16px}
+#evoRouteMap .erm-extension-label{font-size:18px!important;font-weight:700!important;letter-spacing:1px}
+#evoRouteMap .erm-extension{stroke-width:2}
+#evoRouteMap .erm-selection-halo{fill:#CC1A25;fill-opacity:.2;stroke:none}
+#evoRouteMap .erm-selected{stroke-width:4.5}
+#evoRouteMap .erm-highlight{stroke-width:7}
+#evoRouteMap .erm-selected-label{fill:#FFFFFF!important;font-weight:700!important}
+#evoRouteMap[data-route="Direct"] .erm-direct{stroke-width:6}
+#evoRouteMap .erm-route-headings{margin-top:5px}
+#evoRouteMap .erm-route-headings>div{border-bottom:2px solid transparent;padding-bottom:6px}
+#evoRouteMap[data-route="Direct"] .erm-route-headings>div:first-child,#evoRouteMap[data-route="Dilution"] .erm-route-headings>div:last-child{border-bottom-color:#CC1A25}
+#evoRouteMap .erm-current{font-size:16px;line-height:1.3;padding:9px 0}
+#evoRouteMap .erm-about[open]{padding:12px;background:#1C343F;border:0;display:flex;flex-direction:column;gap:8px}
+#evoRouteMap .erm-about[open]>summary{font:13px/1.2 Arial,sans-serif;color:#99C4E0;min-height:25px;text-decoration:underline;flex-shrink:0}
+#evoRouteMap .erm-about h2{font:700 27px/1.08 Arial,sans-serif;margin:0 0 5px;flex-shrink:0}
+#evoRouteMap .erm-lesson{border-bottom:1px solid #345860;padding:4px 0 10px}
+#evoRouteMap .erm-lesson h3{font:700 20px/1.2 Arial,sans-serif;margin:0 0 8px;color:#FFFFFF}
+#evoRouteMap .erm-lesson h3>span{display:block;font:13px/1.3 Arial,sans-serif;color:#99C4E0;margin-top:3px}
+#evoRouteMap .erm-lesson-grid{display:grid;grid-template-columns:44% minmax(0,1fr);align-items:center;gap:15px}
+#evoRouteMap .erm-approved-setup,#evoRouteMap .erm-dilution-art{color:#99C4E0;max-width:160px;width:100%;margin:auto}
+#evoRouteMap .erm-approved-setup img{display:block;width:100%;height:95px;object-fit:contain;margin:0 0 -7px}
+#evoRouteMap .erm-approved-setup svg{display:block;width:100%;height:103px}
+#evoRouteMap .erm-dilution-art svg{display:block;width:100%;height:183px}
+#evoRouteMap .erm-numbered{display:grid;gap:12px}
+#evoRouteMap .erm-numbered small{font:700 11px/1.2 Arial,sans-serif;color:#99C4E0}
+#evoRouteMap .erm-numbered h4{font:700 16px/1.2 Arial,sans-serif;color:#FFFFFF;margin:3px 0 4px}
+#evoRouteMap .erm-numbered p{font:13px/1.3 Arial,sans-serif;color:#FFFFFF;margin:0}
+#evoRouteMap .erm-lesson-note{font:13px/1.3 Arial,sans-serif;color:#99C4E0;margin:3px 0}
+@media(max-height:750px){#evoRouteMap .erm-about[open]{gap:5px;padding:8px}#evoRouteMap .erm-about h2{font-size:24px}#evoRouteMap .erm-approved-setup img{height:77px}#evoRouteMap .erm-approved-setup svg{height:87px}#evoRouteMap .erm-dilution-art svg{height:157px}#evoRouteMap .erm-numbered{gap:8px}}
+#evoRouteMap .erm-about[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:10px 14px;align-content:start;overflow:auto}
+#evoRouteMap .erm-about[open]>summary,#evoRouteMap .erm-about[open]>h2,#evoRouteMap .erm-about[open]>.erm-lesson-note{grid-column:1/-1}
+#evoRouteMap .erm-about .erm-lesson{min-width:0;padding:0;border-bottom:0}
+#evoRouteMap .erm-about .erm-lesson+.erm-lesson{border-left:1px solid #345860;padding-left:14px}
+#evoRouteMap .erm-lesson h3{font-size:20px;margin-bottom:8px}
+#evoRouteMap .erm-lesson h3>span{font-size:12px;min-height:32px}
+#evoRouteMap .erm-lesson-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:170px auto;gap:12px;align-items:start}
+#evoRouteMap .erm-approved-setup,#evoRouteMap .erm-dilution-art{height:170px;align-self:center;max-width:145px}
+#evoRouteMap .erm-approved-setup img{height:80px;margin-bottom:-6px}
+#evoRouteMap .erm-approved-setup svg{height:96px}
+#evoRouteMap .erm-dilution-art svg{height:170px}
+#evoRouteMap .erm-numbered{gap:13px}
+#evoRouteMap .erm-numbered section{min-height:63px}
+#evoRouteMap .erm-numbered h4{font-size:15px;margin:2px 0 4px}
+#evoRouteMap .erm-numbered p{font-size:12px;line-height:1.3}
+#evoRouteMap .erm-lesson-note{border-top:1px solid #345860;padding-top:8px;font-size:12px}
+@media(max-height:750px){#evoRouteMap .erm-about[open]{gap:7px 12px}#evoRouteMap .erm-lesson-grid{grid-template-rows:140px auto;gap:8px}#evoRouteMap .erm-approved-setup,#evoRouteMap .erm-dilution-art{height:140px}#evoRouteMap .erm-approved-setup img{height:68px}#evoRouteMap .erm-approved-setup svg{height:78px}#evoRouteMap .erm-dilution-art svg{height:140px}#evoRouteMap .erm-numbered{gap:9px}#evoRouteMap .erm-numbered section{min-height:58px}}
+/* Grid the explicit content wrapper: details has a browser-owned content box. */
+#evoRouteMap .erm-about[open]{display:block}
+#evoRouteMap .erm-about-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:12px 14px;width:100%;min-width:0}
+#evoRouteMap .erm-about-body>h2,#evoRouteMap .erm-about-body>.erm-lesson-note{grid-column:1/-1}
+#evoRouteMap .erm-about-body>.erm-lesson{grid-row:2;grid-column:1;min-width:0}
+#evoRouteMap .erm-about-body>.erm-lesson+.erm-lesson{grid-column:2}
+#evoRouteMap .erm-about-body>h2{font-size:25px;margin:4px 0 0}
+#kob-app #evoRouteMap header{display:grid;grid-template-columns:46px 24px minmax(0,1fr) 84px minmax(0,1fr) 24px 24px;gap:5px;align-items:center;justify-content:normal}
+#evoRouteMap header [data-map-back]{grid-column:1;font-size:12px;white-space:nowrap;padding:0;color:#99C4E0}
+#evoRouteMap header [data-map-home]{grid-column:2}
+#evoRouteMap header .erm-brand{grid-column:4;margin:0;display:flex;align-items:center;justify-content:center;font-size:26px;letter-spacing:2px;color:#99C4E0}
+#evoRouteMap header [data-map-external="myRecipesButton"]{grid-column:6}
+#evoRouteMap header [data-map-external="userSettingsButton"]{grid-column:7}
+#evoRouteMap header button{padding:0;color:#99C4E0;display:flex;align-items:center;justify-content:center}
+#evoRouteMap header button svg{width:22px;height:22px}
+#evoRouteMap header .erm-brand svg{width:82px;height:30px}
+#evoRouteMap .erm-start-ring{fill:#1C343F;stroke:#99C4E0;stroke-width:3}
+#evoRouteMap .erm-diagram .erm-start-label{font:700 11px Arial,sans-serif;fill:#99C4E0;letter-spacing:1px}
+#evoRouteMap .erm-plus-area{fill:#99C4E0;fill-opacity:.055;stroke:none}
+#evoRouteMap .erm-diagram .erm-extension-label{font-size:14px!important;letter-spacing:1px}
+
+#kob-app #evoRouteMap .erm-return{border:1px solid #628b95!important;border-radius:8px!important;color:#FFFFFF!important;background:transparent!important;min-height:44px!important}#evoRouteMap .erm-diagram{max-height:360px;min-height:0}
+
+#evoRouteMap .erm-route-headings{display:none!important}#evoRouteMap .erm-diagram{display:block!important;width:100%!important;height:350px!important;max-height:350px!important;margin:12px 0!important}#evoRouteMap .erm-diagram .erm-method{font:700 15px Arial,sans-serif;fill:#FFFFFF}#evoRouteMap .erm-diagram .erm-method-note{font:10px Arial,sans-serif;fill:#99C4E0}#evoRouteMap .erm-content{display:block!important}#evoRouteMap:has(.erm-plus-area) .erm-diagram{height:390px!important;max-height:390px!important}@media(max-height:750px){#evoRouteMap .erm-diagram{height:300px!important;max-height:300px!important}}
+
+#evoRouteMap .erm-diagram .erm-method-ticket{font:700 18px Arial,sans-serif!important;fill:#FFFFFF!important}#evoRouteMap .erm-diagram .erm-ticket-label{font:700 16px Arial,sans-serif!important;fill:#FFFFFF!important}#evoRouteMap .erm-diagram .erm-light-label{fill:#1C343F!important}#evoRouteMap .erm-diagram .erm-plus-caption{font:700 12px Arial,sans-serif!important;fill:#99C4E0!important}#evoRouteMap .erm-diagram .erm-method-note{font:12px Arial,sans-serif!important;fill:#99C4E0!important}
+#evoRouteMap .erm-brew-ticket{position:relative;background:#FFF1E1;color:#1C343F;padding:9px;margin:8px 0 10px;border-radius:4px;font-family:Arial,sans-serif}
+#evoRouteMap .erm-brew-ticket h3{margin:0 0 8px;padding:5px 8px;background:#CC1A25;color:#FFFFFF;font-size:14px;line-height:1.2}
+#evoRouteMap[data-route="Dilution"] .erm-brew-ticket h3{background:#99C4E0;color:#1C343F}
+#evoRouteMap .erm-ticket-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#evoRouteMap .erm-ticket-values>div+div{border-left:1px solid #d3cbb9;padding-left:8px}
+#evoRouteMap .erm-ticket-values small{display:block;font-size:10px;line-height:1.3;letter-spacing:.3px}
+#evoRouteMap .erm-ticket-values b{display:block;font-size:21px;line-height:1.3;white-space:nowrap}
+#evoRouteMap .erm-ticket-add{margin:7px 0 0;padding:6px 8px;background:#99C4E0;color:#1C343F;font-size:13px;line-height:1.3}
+#evoRouteMap .erm-about .erm-method-strip{display:block;background:#CC1A25;color:#FFFFFF;padding:7px 5px;text-align:center;font-size:19px;line-height:1.2}
+#evoRouteMap .erm-about .erm-method-dilution{background:#99C4E0;color:#1C343F}
+#evoRouteMap .erm-about .erm-lesson h3>span{text-align:center;min-height:20px;margin-top:5px}
+#evoRouteMap .erm-about .erm-numbered{grid-template-rows:repeat(3,76px);gap:8px;align-content:start}
+#evoRouteMap .erm-about .erm-numbered section{min-height:0}
+@media(max-height:750px){#evoRouteMap .erm-about .erm-numbered{grid-template-rows:repeat(3,72px);gap:5px}}
+
+#evoRouteMap .erm-brew-ticket{position:relative;padding:8px 9px;background:#FFF1E1;color:#1C343F;border-radius:0}
+#evoRouteMap .erm-compact-band{display:flex;align-items:center;gap:7px;background:#99C4E0;padding:5px 7px;font:700 13px/1.2 Arial,sans-serif}
+#evoRouteMap[data-route=Direct] .erm-compact-band{background:#CC1A25;color:white}
+#evoRouteMap .erm-via{background:#99C4E0;border:2px solid #CC1A25;padding:3px 5px;color:#1C343F;font:700 11px/1.2 Arial,sans-serif;white-space:nowrap}
+#evoRouteMap .erm-ticket-logo{margin-left:auto;width:46px;height:20px;flex-shrink:0}
+#evoRouteMap .erm-ticket-logo svg{width:100%;height:100%}
+#evoRouteMap .erm-compact-values{display:grid;grid-template-columns:1.7fr .9fr 1.05fr;align-items:start;padding:9px 2px 12px}
+#evoRouteMap .erm-brew-pair{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:5px 8px 5px 0}
+#evoRouteMap .erm-compact-add{padding:5px 7px 3px;border-bottom:4px solid #99C4E0}
+#evoRouteMap[data-route=Direct] .erm-compact-add{border:0}
+#evoRouteMap .erm-compact-cup{padding:5px 0 5px 7px;text-align:right}
+#evoRouteMap .erm-compact-values small{display:block;font:9px/12px Arial,sans-serif;margin-bottom:6px;white-space:nowrap}
+#evoRouteMap .erm-compact-values b{display:block;font:700 20px/22px Arial,sans-serif;letter-spacing:-.5px;white-space:nowrap}
+#evoRouteMap .erm-brew-ticket::before,#evoRouteMap .erm-brew-ticket::after{content:'';position:absolute;top:60%;width:12px;height:12px;background:#1C343F;border-radius:50%}
+#evoRouteMap .erm-brew-ticket::before{left:-6px}#evoRouteMap .erm-brew-ticket::after{right:-6px}
+
+/* Give the map the available phone height, keeping the return action visible. */
+#kob-app #evoRouteMap .erm-diagram{height:min(520px,calc(100dvh - 220px))!important;max-height:none!important;width:100%!important;margin:8px 0!important}
+#kob-app #evoRouteMap:has(.erm-brew-ticket) .erm-diagram{height:min(440px,calc(100dvh - 330px))!important}
+
+.erm-ticket-logo .elr-wordmark svg path{fill:currentColor!important}#evoRouteMap .erm-ticket-logo .elr-wordmark{display:flex;align-items:center;justify-content:center;width:46px;height:20px}#evoRouteMap .erm-ticket-logo .elr-wordmark svg{display:block;width:35px!important;height:19px!important;flex:none}
+
+
+#kob-app #evoRouteMap .erm-return{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;height:44px!important;min-height:44px!important;max-height:44px!important;margin:0!important;padding:8px!important;align-self:center!important}
+#kob-app #evoRouteMap .erm-shell{padding-bottom:12px!important;grid-template-rows:38px minmax(0,1fr) 46px!important}

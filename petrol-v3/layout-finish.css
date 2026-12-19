@@ -1,0 +1,37 @@
+/* Home support links hold a stable place above the partner footer. */
+#kob-app .petrol-start-panel{display:flex;flex-direction:column;flex:1 0 auto;width:100%;box-sizing:border-box}
+#kob-app .petrol-start-panel .elf-home-utilities{margin-top:auto;padding:16px 0 18px}
+#kob-app .elf-home-utilities .ej-home-settings{margin:0 0 9px!important;padding:8px 0!important;width:100%;text-align:left;min-height:38px;color:#99C4E0}
+#kob-app .elf-home-utilities .petrol-home-intro-links{justify-content:space-between;margin:0!important;gap:8px}
+#kob-app .elf-home-utilities .petrol-home-purpose{margin:12px 0 0!important}
+/* Fixed live play-bar space is shared by Illustrated and every compact face. */
+#kob-app#kob-app.brew-screen:not(.inplace-dilution,.elp-learning):has(> #petrolBrewPlayback){height:100dvh!important;min-height:100dvh!important;display:flex!important;flex-direction:column!important;overflow:hidden!important}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution,.elp-learning):has(> #petrolBrewPlayback)>header{flex:0 0 48px}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution,.elp-learning):has(> #petrolBrewPlayback)>main{flex:1 1 0!important;min-height:0!important;overflow:auto!important;overflow-anchor:none;margin:0!important}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{position:relative!important;bottom:auto!important;flex:0 0 180px!important;height:180px!important;min-height:180px!important;max-height:180px!important;box-sizing:border-box;margin:0 3% 7px!important;overflow:visible!important}
+#kob-app.petrol-compact.ecf-enabled #brewerSim .simstatus{display:none!important}
+#kob-app .ecf-host[data-compact-face=Chronometer] .ecf-lap-target{padding-top:10px;margin-top:12px}
+/* A clear selected view without changing the established two-button layout. */
+#kob-app #foundationSummary .petrol-live-view-switch{gap:5px}
+#kob-app #foundationSummary .petrol-live-view-switch button{min-height:38px;padding:8px 11px;border:1px solid #52747e;border-radius:6px;font:14px Arial,sans-serif;color:#99C4E0;background:transparent}
+#kob-app #foundationSummary .petrol-live-view-switch button[aria-pressed=true]{background:#99C4E0!important;color:#1C343F!important;border:2px solid #CC1A25!important;font-weight:700}
+#kob-app .ecf-sequence .ecf-seq-time small{font:11px/1.15 Arial,sans-serif;color:inherit;display:block;text-transform:none;letter-spacing:0;margin-top:3px}
+#kob-app.petrol-compact .ecf-sequence li:last-child strong{font-size:16px}
+#kob-app.petrol-compact .ecf-sequence li:last-child>span{font-size:17px}
+/* Keep the view choice beside the brew title, freeing a full content row. */
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 6px}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary .petrol-brew-heading{grid-column:1;grid-row:1;margin:0!important;font:700 20px/1.2 Arial,sans-serif;min-width:0}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary .petrol-live-view-switch{grid-column:2;grid-row:1;margin:0!important;display:flex;gap:4px;justify-self:end}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary .petrol-live-view-switch button{font-size:12px;padding:7px 8px;min-height:36px}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary #foundationSummaryText{grid-column:1;grid-row:2;min-width:0}
+#kob-app#kob-app.brew-screen:not(.inplace-dilution) #foundationSummary #foundationEdit{grid-column:2;grid-row:2;justify-self:end;margin:0}
+/* Compact faces carry their own stage and time information. */
+#kob-app#kob-app#kob-app.brew-screen.petrol-compact:not(.inplace-dilution,.elp-learning) #petrolBrewPlayback :is(.ebo-audio,#simScrub,#simTimeline,.focus-phase-labels,.ebl-stages,.ebl-cue){display:none!important}
+#kob-app#kob-app#kob-app.brew-screen.petrol-compact:not(.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{flex:0 0 74px!important;height:74px!important;min-height:74px!important;max-height:74px!important;padding:7px 8px!important;box-sizing:border-box}
+#kob-app#kob-app#kob-app.brew-screen.petrol-compact:not(.inplace-dilution,.elp-learning) #petrolBrewPlayback .playback-controls{margin:0!important}
+/* Give the illustrated brew the unused play-bar space, with actions at the bottom. */
+#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback{display:flex!important;flex-direction:column!important;flex:0 0 145px!important;height:145px!important;min-height:145px!important;max-height:145px!important;padding-bottom:3px!important}
+#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback .playback-controls{margin-top:auto!important;flex-shrink:0}
+#kob-app#kob-app.brew-screen:not(.petrol-compact,.inplace-dilution,.elp-learning,.edc-complete) #brewerSim .simstage>#brewerCanvas{height:clamp(220px,33dvh,280px)!important}
+/* Match the lesson action baseline and reclaim the empty area beneath playback. */
+#kob-app#kob-app.brew-screen:not(.inplace-dilution,.elp-learning,.edc-complete)>#petrolBrewPlayback .playback-controls{position:fixed!important;left:0!important;right:0!important;bottom:10px!important;width:calc(100% - 16px)!important;max-width:424px!important;margin:0 auto!important;background:#1C343F;box-sizing:border-box;z-index:5}

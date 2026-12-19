@@ -1,0 +1,39 @@
+dialog.evo-foundation-intro{position:fixed;inset:0;width:100%;max-width:480px;height:100%;max-height:100%;padding:0;border:0;margin:auto;background:#1C343F;color:#FFFFFF;overflow:auto;font:14px/1.4 Arial}dialog.evo-foundation-intro::backdrop{background:#1C343F}.efi-shell{min-height:100dvh;box-sizing:border-box;padding:0 16px 14px;display:flex;flex-direction:column}.efi-header .practice-top{display:grid;grid-template-columns:48px 30px 1fr 30px 30px;align-items:center;height:54px;border-bottom:1px solid #34535b;gap:4px}.efi-header button{border:0;background:transparent;color:#99C4E0;padding:0;min-height:44px}.efi-header svg{width:20px;height:20px;fill:none;stroke:currentColor}.efi-header .practice-top>*:nth-child(3) svg{width:86px;height:30px}.efi-meta{display:flex;justify-content:space-between;color:#99C4E0;font-size:12px;margin:16px 0}.efi-shell h2{font-size:27px;line-height:1.15;margin:0 0 12px}.efi-shell p{margin:0;color:#99C4E0}.efi-principles{margin:22px 0 18px}.efi-principle{display:grid;grid-template-columns:60px 1fr;gap:15px;padding:20px 0;border-bottom:1px solid #34535b;align-items:center}.efi-art{color:#99C4E0}.efi-art svg{width:46px;height:46px}.efi-principle h3{font-size:20px;margin:0 0 5px}.efi-shell .efi-bridge{color:#FFFFFF;margin:10px 0 20px}.efi-shell footer{margin-top:auto;border-top:1px solid #34535b;padding-top:12px;display:flex;justify-content:space-between;gap:10px}.efi-shell footer button{min-height:44px;border:1px solid #CC1A25;background:#123a43;color:#FFFFFF;padding:10px 12px;font:600 14px Arial}@media(max-height:750px){.efi-principles{margin:14px 0}.efi-principle{padding:15px 0}.efi-shell h2{font-size:25px}.efi-shell .efi-bridge{margin:8px 0 14px}}
+
+#kob-app.learn-five-flow #learnPourSlide .practice-copy>h2{font-size:30px;line-height:1.15;margin-bottom:8px}#kob-app.learn-five-flow #learnPourSlide .practice-subtitle{display:block;font-size:16px;margin-top:0}
+
+/* Established KODE equipment and recipe illustrations. */
+.efi-principles{margin:14px 0 12px}.efi-principle{grid-template-columns:94px minmax(0,1fr);gap:15px;padding:18px 0;min-height:122px;box-sizing:border-box}.efi-art{display:flex;align-items:center;justify-content:center;min-height:95px}.efi-art>svg{width:78px;height:100px}.efi-pour-art{width:88px;display:flex;flex-direction:column;align-items:center}.efi-pour-art svg{width:66px;height:55px;transform:rotate(-12deg)}.efi-pour-art img{width:80px;height:62px}.efi-recipe-art{width:90px;box-sizing:border-box;background:#FFF1E1;color:#1C343F;padding:6px;font:14px/1.35 Arial;text-align:center}.efi-recipe-art b{display:block;background:#CC1A25;color:#FFFFFF;padding:3px;font-size:10px}.efi-recipe-art span{display:block;font-weight:bold;margin-top:4px}.efi-recipe-art small{display:block;font-size:8px;margin-top:5px}.efi-shell h2{font-size:26px}.efi-header .practice-top>*:nth-child(3){justify-self:center;text-align:center}.efi-principle h3{font-size:20px}.efi-shell .efi-bridge{margin:8px 0 14px}@media(max-height:750px){.efi-principle{padding:12px 0;min-height:112px}.efi-principles{margin:10px 0}}
+
+/* Rebalance the foundation slide around larger KODE illustrations. */
+.efi-shell{min-height:100dvh;padding-bottom:12px}
+.efi-meta{margin:12px 0}
+.efi-shell h2{margin-bottom:10px}
+.efi-principles{margin:8px 0 10px}
+.efi-principle{grid-template-columns:108px minmax(0,1fr);gap:12px;padding:10px 0;min-height:116px}
+.efi-art{min-height:96px}
+.efi-pour-art{width:100px}
+.efi-pour-art svg{width:76px;height:49px}
+.efi-pour-art img{width:96px;height:65px}
+.efi-art>svg{width:96px;height:106px}
+.efi-recipe-art{width:102px;padding:6px}
+.efi-recipe-art span{font-size:16px;margin-top:3px}
+.efi-principle h3{font-size:19px;margin-bottom:5px}
+.efi-shell .efi-bridge{margin:4px 0 12px}
+.efi-shell footer{padding-top:10px}
+@media(max-height:750px){.efi-principle{padding:8px 0;min-height:108px}.efi-meta{margin:10px 0}.efi-shell h2{font-size:24px}.efi-principles{margin:6px 0}.efi-art>svg{height:98px}}
+
+.efi-principle{grid-template-columns:98px minmax(0,1fr);gap:12px}.efi-principle>div:last-child{min-width:0;width:100%}.efi-principle p{font-size:15px;line-height:1.4}.efi-principle h3{font-size:20px}.efi-shell footer button{height:46px;min-height:46px;border-radius:9px;background:#1C343F;color:#fff;font:600 13px/1.12 system-ui,sans-serif;padding:5px 12px;border:1px solid #99C4E0}.efi-shell footer [data-back]{min-width:76px}.efi-shell footer [data-next]{border:2px solid #CC1A25}
+
+.efi-drawdown-art .li-setup{width:90px;height:116px;display:flex;flex-direction:column;align-items:center;margin:0}.efi-drawdown-art .li-seated{width:83px;height:58px;transform:scale(.75);transform-origin:center bottom;margin:0 0 -8px}.efi-drawdown-art .li-server{width:83px;height:65px;margin:0}.efi-drawdown-art svg{max-width:100%}
+
+/* Reduce only the FB45 in both foundation illustrations by twenty percent. */
+.efi-pour-art img{transform:scale(.8);transform-origin:center center}.efi-drawdown-art .li-seated{transform:scale(.6)!important;transform-origin:center bottom!important}
+
+.efi-matched-brewer{width:96px;height:53px;display:flex;align-items:flex-end;justify-content:center;margin:0 0 -8px}.efi-matched-brewer img{width:96px;height:65px;max-width:none;transform:scale(.8);transform-origin:center center}
+
+.efi-drawdown-art .efi-drawdown-scene{width:96px;height:141px;display:block;max-width:100%}
+
+#kob-app.learn-five-flow #learnPourSlide .evo-kettle-version{display:block;font-size:14px;font-weight:400;margin-top:5px;color:#99C4E0}
+
+.efi-recipe-art{background:transparent;color:#99C4E0;border:1px solid #99C4E0}.efi-recipe-art b{background:transparent;color:#FFFFFF;border-bottom:1px solid #99C4E0}

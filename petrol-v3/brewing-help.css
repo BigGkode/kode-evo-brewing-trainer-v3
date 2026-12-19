@@ -1,0 +1,114 @@
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp{position:fixed!important;inset:0!important;box-sizing:border-box;width:100%!important;max-width:480px!important;height:100dvh!important;max-height:100dvh!important;margin:0 auto!important;padding:0!important;border:0!important;background:#1C343F!important;color:#FFF1E1!important}
+#kob-app #evoBrewingHelp::backdrop{background:#1C343F}
+#kob-app #evoBrewingHelp .ebh-shell{box-sizing:border-box;display:flex;flex-direction:column;height:100%;padding:0 16px}
+#kob-app #evoBrewingHelp .ebh-header{flex:none;min-height:50px}
+#kob-app #evoBrewingHelp .ebh-body{display:block;flex:1;min-height:0;width:100%;margin:0;padding:16px 0 8px;background:transparent}
+#kob-app #evoBrewingHelp h2{font:700 26px/1.12 Arial,sans-serif!important;letter-spacing:-.4px;color:#FFF1E1!important;margin:0 0 7px!important}
+#kob-app #evoBrewingHelp .ebh-subtitle{font:400 15px/1.3 Arial,sans-serif;color:#99C4E0;margin:0 0 14px}
+#kob-app #evoBrewingHelp .ebh-categories{display:block;width:100%;margin:0;padding:0}
+#kob-app #evoBrewingHelp .ebh-categories button{position:static!important;transform:none!important;box-sizing:border-box;display:grid;grid-template-columns:26px minmax(0,1fr) 12px;gap:12px;align-items:center;width:100%;min-height:52px;padding:8px 0;border:0!important;border-bottom:1px solid #42616A!important;border-radius:0!important;background:transparent!important;color:#99C4E0!important;text-align:left;font-family:Arial,sans-serif}
+#kob-app #evoBrewingHelp .ebh-categories svg{display:block;width:23px;height:23px;color:#99C4E0}
+#kob-app #evoBrewingHelp .ebh-categories strong{display:block;font:700 16px/1.2 Arial,sans-serif;color:#FFF1E1}
+#kob-app #evoBrewingHelp .ebh-categories small{display:block;position:static;font:400 12px/1.3 Arial,sans-serif;color:#99C4E0;margin-top:3px;text-transform:none!important;letter-spacing:0!important}
+#kob-app #evoBrewingHelp .ebh-chevron{font:400 22px Arial,sans-serif}
+#kob-app #evoBrewingHelp footer{display:flex;flex-direction:column;gap:12px;flex:none;box-sizing:border-box;padding:10px 0 12px;margin:0;border-top:1px solid #365b64;background:transparent}
+#kob-app #evoBrewingHelp [data-help-back]{position:static!important;transform:none!important;box-sizing:border-box;width:136px;height:44px;min-height:44px;padding:6px;border:1px solid #99C4E0;border-radius:9px;background:transparent;color:#FFFFFF;font:600 12px/1.2 Arial,sans-serif}
+#kob-app #evoBrewingHelp .ebh-partners .brandLogos{display:flex!important;align-items:center;justify-content:center;gap:12px;margin:0;padding:0}
+#kob-app #evoBrewingHelp .ebh-partners img{position:static!important;transform:none!important;display:block;width:auto!important;height:19px!important;max-width:90px!important;object-fit:contain}
+#kob-app #evoBrewingHelp .ebh-partners p{font:400 10px/1.2 Arial,sans-serif;color:#99C4E0;margin:0}
+#kob-app #evoBrewingHelp .ebh-pending{font:400 15px/1.4 Arial,sans-serif;color:#99C4E0;margin:24px 0}
+#kob-app button[data-brewing-help] svg{display:block;width:22px;height:22px;color:#CC1A25}
+@media(max-height:750px){#kob-app #evoBrewingHelp .ebh-body{padding-top:12px}#kob-app #evoBrewingHelp .ebh-categories button{min-height:49px;padding:7px 0}#kob-app #evoBrewingHelp footer{gap:8px;padding-bottom:10px}#kob-app #evoBrewingHelp .ebh-subtitle{margin-bottom:10px}}
+}
+
+@layer evoAppPresentation { #kob-app #evoBrewingHelp .ebh-partners img{filter:brightness(0) invert(1);opacity:.85} }
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-partners a{display:block;min-height:0!important;height:19px!important;padding:0!important;border:0!important}
+#kob-app #evoBrewingHelp footer{gap:8px}
+@media(max-height:750px){#kob-app #evoBrewingHelp .ebh-subtitle{margin-bottom:6px}}
+}
+@layer evoAppPresentation { #kob-app #evoBrewingHelp .ebh-categories button{padding:8px 0!important} @media(max-height:750px){#kob-app #evoBrewingHelp .ebh-categories button{min-height:46px!important;padding:5px 0!important}} }
+
+
+
+
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp footer{display:grid!important;grid-template-columns:136px minmax(0,1fr);align-items:center;gap:8px;flex:0 0 66px;min-height:66px;box-sizing:border-box;padding:10px 8px;margin:0 -16px;width:calc(100% + 32px)}
+#kob-app #evoBrewingHelp .ebh-partners{min-width:0}
+#kob-app #evoBrewingHelp .ebh-partners .brandLogos{justify-content:flex-end;gap:6px;flex-wrap:nowrap}
+#kob-app #evoBrewingHelp .ebh-partners .brandLogos :is(span,p){font:400 9px/1.2 Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap;color:#99C4E0}
+#kob-app #evoBrewingHelp .ebh-partners img{height:19px!important;max-width:60px!important}
+@media(max-width:380px){#kob-app #evoBrewingHelp footer{grid-template-columns:120px minmax(0,1fr);padding-inline:6px}#kob-app #evoBrewingHelp [data-help-back]{width:120px}}
+}
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-partners{display:none!important}
+#kob-app #evoBrewingHelp footer{grid-template-columns:136px 64px 136px;justify-content:space-between}
+#kob-app #evoBrewingHelp [data-help-back]{grid-column:1;border-radius:9px!important;font:600 12px/1.15 Arial,sans-serif!important}
+@media(max-width:380px){#kob-app #evoBrewingHelp footer{grid-template-columns:120px 58px 120px}}
+}
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-body.ebh-bypass-page{overflow-y:auto;overflow-x:hidden}
+}
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-bypass-page h2{color:#FFFFFF!important}
+#kob-app #evoBrewingHelp .ebh-brewer-labels,#kob-app #evoBrewingHelp .ebh-bed-labels{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}
+#kob-app #evoBrewingHelp .ebh-brewer-labels strong{display:block;color:#FFFFFF;font:700 18px/1.2 Arial,sans-serif}
+#kob-app #evoBrewingHelp .ebh-brewer-labels span{display:block;color:#99C4E0;font:400 12px/1.3 Arial,sans-serif;margin-top:3px}
+#kob-app #evoBrewingHelp .ebh-brewers{display:block;position:static!important;width:100%!important;height:auto!important;max-height:none!important;margin:8px 0!important;object-fit:contain}
+#kob-app #evoBrewingHelp .ebh-bed-labels{color:#FFFFFF;font:400 12px/1.3 Arial,sans-serif;margin-bottom:10px}
+#kob-app #evoBrewingHelp .ebh-bypass-row{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;border-top:1px solid #42616A;padding:10px 0}
+#kob-app #evoBrewingHelp .ebh-bypass-row h3{font:700 16px/1.2 Arial,sans-serif!important;color:#FFFFFF;margin:0 0 4px!important}
+#kob-app #evoBrewingHelp .ebh-bypass-row p{font:400 14px/1.3 Arial,sans-serif;color:#99C4E0;margin:0}
+#kob-app #evoBrewingHelp .ebh-bypass-symbol{font:400 30px/1 Arial,sans-serif;color:#99C4E0;text-align:center}
+#kob-app #evoBrewingHelp .ebh-ridge-detail{display:block;width:34px;height:46px}
+#kob-app #evoBrewingHelp .ebh-bypass-link{display:block;border-top:1px solid #42616A;padding:10px 0;color:#99C4E0;text-decoration:none}
+#kob-app #evoBrewingHelp .ebh-bypass-link strong{display:block;font:700 15px/1.3 Arial,sans-serif}
+#kob-app #evoBrewingHelp .ebh-bypass-link span{display:block;font:400 12px/1.3 Arial,sans-serif;margin-top:4px}
+#kob-app #evoBrewingHelp .ebh-bypass-note{font:italic 12px/1.3 Arial,sans-serif;color:#99C4E0;border-top:1px solid #42616A;padding-top:8px;margin:0}
+}
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-body.ebh-bypass-page{box-sizing:border-box!important;padding:12px 0 8px!important}
+#kob-app #evoBrewingHelp .ebh-bypass-page .ebh-subtitle{margin:0 0 10px!important}
+#kob-app #evoBrewingHelp .ebh-bypass-row{box-sizing:border-box!important;min-height:0!important;height:auto!important;padding:8px 0!important;margin:0!important;gap:10px!important}
+#kob-app #evoBrewingHelp .ebh-bypass-row>div{display:block!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important}
+#kob-app #evoBrewingHelp .ebh-bypass-row p{width:auto!important;min-height:0!important;margin:0!important;padding:0!important;font:400 14px/1.3 Arial,sans-serif!important;white-space:normal!important}
+#kob-app #evoBrewingHelp .ebh-bypass-row h3{margin:0 0 4px!important;padding:0!important;min-height:0!important}
+#kob-app #evoBrewingHelp .ebh-bypass-link{margin:0!important;padding:8px 0!important;min-height:0!important}
+#kob-app #evoBrewingHelp .ebh-bypass-note{margin:0!important;padding:7px 0 0!important;min-height:0!important}
+}
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-help-line-icon{display:block;width:34px;height:40px}
+#kob-app #evoBrewingHelp .ebh-ridge-detail{width:34px;height:44px}
+#kob-app #evoBrewingHelp .ebh-bypass-link,#kob-app #evoBrewingHelp .ebh-bypass-link strong,#kob-app #evoBrewingHelp .ebh-bypass-link span{color:#99C4E0!important}
+}
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-brewers{height:180px!important;object-fit:contain!important;margin:8px 0 6px!important}
+#kob-app #evoBrewingHelp .ebh-help-line-icon{width:30px;height:36px;margin:auto}
+#kob-app #evoBrewingHelp .ebh-ridge-detail{width:30px;height:40px;margin:auto}
+}
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-closeup-diagram{position:relative;width:100%;height:194px;margin:0;padding:0}
+#kob-app #evoBrewingHelp .ebh-air-gap-label{position:absolute;inset:8px 0 6px;width:100%;height:180px;pointer-events:none;overflow:visible}
+}
+
+@layer evoAppPresentation {
+#kob-app #evoBrewingHelp .ebh-bed-labels small{display:block;position:static!important;font:400 12px/1.3 Arial,sans-serif!important;color:#99C4E0!important;margin:4px 0 0!important;letter-spacing:0!important;text-transform:none!important}
+}
+
+/* Keep the Ridge crop inside its existing icon column. */
+#kob-app #evoBrewingHelp .ebh-bypass-row .ebh-ridge-detail{display:block!important;width:30px!important;height:40px!important;max-width:100%!important;overflow:hidden!important;flex:none}
+#kob-app #evoBrewingHelp .ebh-body.ebh-bypass-page{scrollbar-width:none}
+#kob-app #evoBrewingHelp .ebh-body.ebh-bypass-page::-webkit-scrollbar{width:0;height:0}
+
+/* All Help pages: make longer content visibly scrollable above the fixed footer. */
+#kob-app #evoBrewingHelp .ebh-shell>section.ebh-body{overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin!important;scrollbar-color:#99C4E0 #1C343F!important;padding-bottom:20px!important;scroll-padding-bottom:20px;overscroll-behavior:contain}
+#kob-app #evoBrewingHelp .ebh-shell>section.ebh-body::-webkit-scrollbar{display:block!important;width:5px!important;height:5px!important}
+#kob-app #evoBrewingHelp .ebh-shell>section.ebh-body::-webkit-scrollbar-track{background:#1C343F}
+#kob-app #evoBrewingHelp .ebh-shell>section.ebh-body::-webkit-scrollbar-thumb{background:#99C4E0;border-radius:4px}

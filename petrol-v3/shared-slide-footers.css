@@ -1,0 +1,33 @@
+/* Shared slide navigation: headers and slide content retain their own rules. */
+:is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer){
+ position:fixed!important;inset:auto 0 0!important;z-index:5;box-sizing:border-box!important;
+ width:100%!important;max-width:480px!important;height:66px!important;min-height:66px!important;max-height:66px!important;
+ margin:0 auto!important;padding:10px 8px!important;display:grid!important;
+ grid-template-columns:136px 64px 136px!important;justify-content:space-between!important;align-items:center!important;gap:6px!important;
+ border:0!important;border-top:1px solid #34535b!important;background:#1C343F!important;
+}
+:is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer)>button{
+ position:static!important;transform:none!important;box-sizing:border-box!important;align-self:center!important;justify-self:center!important;
+ width:136px!important;min-width:0!important;max-width:none!important;height:44px!important;min-height:44px!important;
+ margin:0!important;padding:6px!important;border:1px solid #99C4E0!important;border-radius:9px!important;
+ background:#1C343F!important;color:#FFFFFF!important;font:600 12px/1.15 Arial,sans-serif!important;text-align:center!important;white-space:nowrap!important;
+}
+:is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer)>button:last-of-type{grid-column:3!important;border:2px solid #CC1A25!important}
+#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav>button:only-child{grid-column:3!important}
+:is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer)>:is(.learn-shared-dots,.kode-footer-dots,.fbd-dots,.esi-page-dots){grid-column:2!important;display:flex!important;justify-content:center!important;align-items:center!important;gap:5px!important;width:64px!important;margin:0!important;padding:0!important}
+/* Reserve the footer's space without allowing content to push it down. */
+#kob-app#kob-app#kob-app .efi-shell{padding-bottom:66px!important}
+#kob-app#kob-app#kob-app #evoSystemIntroduction .phone{grid-template-rows:50px 18px auto minmax(0,1fr) auto 66px;padding-bottom:0}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone{height:100dvh!important;min-height:0!important;padding-bottom:66px!important}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five .lesson-content{min-height:0;overflow-y:auto;overflow-x:hidden;flex:1 1 auto}
+#kode-dilution-five [data-lesson-slide="1"]>.evo-range-open{margin-bottom:4px!important}
+#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell{padding-bottom:66px!important}
+/* The final Dilution slide retains its three existing action buttons. */
+#kode-dilution-five#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer:has(.lesson-actions:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer:has(.lesson-actions:not([hidden]))>.kode-footer-dots{display:none!important}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer:has(.lesson-actions:not([hidden]))>[data-back]{grid-column:1!important;width:100%!important;border:1px solid #99C4E0!important}
+#kode-dilution-five#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer .lesson-actions button{box-sizing:border-box!important;width:100%!important;height:44px!important;min-height:44px!important;margin:0!important;padding:5px!important;border:2px solid #CC1A25!important;border-radius:9px!important;background:#1C343F!important;color:#FFFFFF!important;font:600 11px/1.15 Arial,sans-serif!important}
+@media(max-width:380px){
+ :is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer){grid-template-columns:120px 58px 120px!important;gap:4px!important;padding-inline:6px!important}
+ :is(#kob-app#kob-app#kob-app .learn-shared-footer,#kob-app#kob-app#kob-app .efi-shell>footer,#kob-app#kob-app#kob-app #fb45Discover .fbd-shell>footer,#kob-app#kob-app#kob-app #evoSystemIntroduction .esi-navigation,#kob-app#kob-app#kob-app #evoChoicesIntroduction .ec-shell>nav,#kode-dilution-five#kode-dilution-five#kode-dilution-five .phone>footer)>button{width:120px!important;font-size:11px!important}
+}

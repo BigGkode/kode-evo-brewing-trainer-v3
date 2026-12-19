@@ -1,0 +1,14 @@
+#kob-app .elr-wordmark{display:inline-flex;align-items:center;gap:3px;color:inherit;white-space:nowrap;vertical-align:middle}
+#kob-app .elr-wordmark svg{display:block;width:49px;height:29px;fill:currentColor}
+#kob-app .elr-wordmark>span{font:700 12px/1 Arial,sans-serif;align-self:flex-end;margin-bottom:3px}
+#kob-app #evoBrewPlanner[data-method="EVO_LR"] .ebp-brand-badge{width:auto;min-width:64px}
+#kob-app .ebt-logo:has(.elr-wordmark){width:64px!important}
+#kob-app .ebt-logo .elr-wordmark svg{width:39px!important;height:23px!important;max-width:39px;flex:none}
+#kob-app .ebt-logo .elr-wordmark>span{font-size:10px}
+#kob-app .ejh-pour-screen .elr-start{display:block;width:100%;min-height:44px;border:2px solid #CC1A25;border-radius:0;background:transparent;color:#FFF1E1;font:700 15px/1.2 Arial,sans-serif;margin-top:24px}
+#kob-app .ejh-pour-screen .elr-technique-note{color:#99C4E0;font:400 14px/1.4 Arial,sans-serif}
+#kob-app#kob-app#kob-app.edc-complete:has(.ebt-logo .elr-wordmark) #brewFinishActions{display:none!important}
+
+/* Logo 2 ticket contrast; screen artwork keeps its three colours. */
+#kob-app .ebt-ticket .elr-wordmark svg path,#kob-app #evoBrewPlanner .ebp-shell[data-route="Direct"] .ebp-brand-badge .elr-wordmark svg path{fill:#FFFFFF!important}
+#kob-app .ebt-ticket.ebt-dilution .elr-wordmark svg path,#kob-app #evoBrewPlanner .ebp-shell[data-route="Dilution"] .ebp-brand-badge .elr-wordmark svg path{fill:#1C343F!important}

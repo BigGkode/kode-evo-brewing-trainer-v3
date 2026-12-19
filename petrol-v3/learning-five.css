@@ -1,0 +1,249 @@
+/* Approved five-screen flow: retain petrol, cream tickets and existing artwork. */
+#kob-app.learn-five-flow .learn-shared-dots button:disabled{opacity:.35}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment fieldset{margin:18px 0 0;padding:0;border:0}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .eps-equipment-row{display:block;border:0;border-radius:0;padding:0}
+#kob-app.learn-five-flow #learnEquipmentSlide .eps-equipment-label{display:block;font:700 15px/1.3 Arial,sans-serif;padding:0;margin-bottom:8px}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:0;padding:0}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed]{display:block;min-height:46px;height:auto;padding:10px 5px;border:1px solid #52747e!important;border-radius:0;font:700 14px/1.3 Arial,sans-serif;color:#99C4E0!important;box-shadow:none!important}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed=true]{border:2px solid #CC1A25!important;color:#FFFFFF!important;background:#1C343F!important}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit{margin:8px 0 18px;padding:0}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit>div,#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts>div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #416169;font:14px/1.35 Arial,sans-serif}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit dt,#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dt{color:#99C4E0;font-weight:400}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit dd,#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{color:#FFFFFF;font-weight:700;margin:0;text-align:right}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts{margin:18px 0 20px;padding:0}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:17px 0;font-size:16px}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dt{color:#FFFFFF;font:400 16px/1.35 Arial,sans-serif}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{color:#FFFFFF;font:700 clamp(20px,5.3vw,22px)/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums}
+#kob-app.learn-five-flow #learnPourSlide .eli-note{font:14px/1.35 Arial,sans-serif;margin:12px 0 24px}
+#kob-app.learn-five-flow #learnPourSlide#learnPourSlide .practice-copy>button[data-action=practice]{min-height:48px!important;font-size:15px!important;margin-top:10px!important}
+#kob-app.learn-five-flow #learnEquipmentSlide .equipment-guidance-note{display:grid;gap:5px;margin:16px 0 8px;font:13px/1.35 Arial,sans-serif;color:#99C4E0}
+#kob-app.learn-five-flow #learnEquipmentSlide .equipment-guidance-note strong{font:700 17px/1.3 Arial,sans-serif;color:#FFFFFF}
+#kob-app.learn-five-flow #learnEquipmentSlide .equipment-guidance-note span{display:block}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-equipment-guidance{margin-top:4px}
+/* Make setup facts and selection state readable at arm's length. */
+#kob-app.learn-five-flow #learnEquipmentSlide .eps-equipment-label{font-size:17px;color:#FFFFFF;margin-bottom:10px}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed]{font-size:16px;min-height:48px;color:#FFFFFF!important;border-color:#7899a2!important}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed=true]{background:transparent!important;color:#FFFFFF!important;border-color:#CC1A25!important}
+#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .petrol-equipment-pair button[aria-pressed=true]:after{content:' ✓';font-weight:700;color:#FFFFFF}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit{margin:4px 0 10px}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit>div{align-items:center;min-height:49px;padding:11px 0}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit dt{font-size:16px;color:#FFFFFF}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kit dd{font-size:18px}
+#kob-app.learn-five-flow #learnEquipmentSlide .equipment-guidance-note span{font-size:15px;line-height:1.4;color:#c3e9ef}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-equipment-guidance{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-equipment-intro{font:15px/1.4 Arial,sans-serif;color:#99C4E0;margin:10px 0 0;max-width:34em}
+@media(max-height:750px){#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment fieldset{margin-top:16px}#kob-app.learn-five-flow #learnEquipmentSlide.eps-equipment .eps-equipment-row{padding-block:10px}}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-setup{font:16px/1.45 Arial,sans-serif;color:#c3e9ef;margin:12px 0 8px}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-setup span{display:block}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-setup strong{color:#FFFFFF;font-weight:700}
+#kob-app.learn-five-flow #learnPourSlide .e5-pour-foundation{font:15px/1.4 Arial,sans-serif;color:#FFFFFF;margin:10px 0 12px}
+#kob-app.learn-five-flow #learnPourSlide .e5-pour-foundation[hidden],#kob-app.learn-five-flow #learnSeatSlide .e5-sequence-technique[hidden]{display:none!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-setup[hidden],#kob-app.learn-five-flow #learnEquipmentSlide .e5-water-setup[hidden]{display:none!important}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-water-setup{font:14px/1.4 Arial,sans-serif;color:#99C4E0;margin:12px 0 8px}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-water-setup strong{color:#FFFFFF}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0;padding:14px 0;border:1px solid #52747e;border-radius:5px;background:#1C343F;box-sizing:border-box}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts>div{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:15px;padding:0 9px;border-bottom:0;min-width:0}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts>div+div{border-left:1px solid #52747e}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts dt{font:700 14px/1.3 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts dd{font:700 clamp(18px,5vw,22px)/1.2 Arial,sans-serif;text-align:left;white-space:nowrap}
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts dd small{display:block;position:static!important;margin-top:9px;font:12px/1.3 Arial,sans-serif;color:#99C4E0;letter-spacing:0!important;text-transform:none!important;white-space:normal}
+#kob-app.learn-five-flow #learnPourSlide .eli-visual{min-height:250px;margin-bottom:10px}
+#kob-app.learn-five-flow #learnPourSlide .eli-equipment{height:250px}
+#kob-app.learn-five-flow #learnPourSlide .eli-steps{gap:9px}
+#kob-app.learn-five-flow #learnPourSlide .eli-steps .eli-step-title{font-size:20px}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy{display:block;position:static!important}
+#kob-app.learn-five-flow #learnSeatSlide h2{font:700 27px/1.12 Arial,sans-serif;margin:0 0 7px;color:#FFFFFF}
+#kob-app.learn-five-flow #learnSeatSlide .practice-subtitle{font:15px/1.35 Arial,sans-serif;margin:0 0 12px;color:#99C4E0}
+#kob-app.learn-five-flow .e5-ticket{background:#FFF1E1;color:#1C343F;padding:10px;margin-bottom:12px}
+#kob-app.learn-five-flow .e5-ticket>div{background:#CC1A25;color:#FFFFFF;padding:5px 7px;font:700 12px Arial,sans-serif}
+#kob-app.learn-five-flow .e5-ticket section{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:9px}
+#kob-app.learn-five-flow .e5-ticket span{font:11px/1.3 Arial,sans-serif}
+#kob-app.learn-five-flow .e5-ticket span+span{border-left:1px solid #c7bda9;padding-left:8px}
+#kob-app.learn-five-flow .e5-ticket strong{display:block;font:700 23px/1.2 Arial,sans-serif;margin-top:4px}
+#kob-app.learn-five-flow .e5-timings{list-style:none;padding:0;margin:0;color:#99C4E0}
+#kob-app.learn-five-flow .e5-timings li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #416169;padding:11px 0;font:14px/1.3 Arial,sans-serif}
+#kob-app.learn-five-flow .e5-timings b{color:#FFFFFF}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ticket>div{padding:5px 7px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ticket h2{font:700 17px/1.2 Arial,sans-serif;margin:0;color:#FFFFFF}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ticket .practice-subtitle{font:12px/1.3 Arial,sans-serif;margin:5px 0 0;color:#99C4E0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-timings li{min-height:58px;align-items:center;padding:14px 0;font-size:16px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-timings li>span{display:flex;align-items:center;gap:9px;color:#FFFFFF}
+#kob-app.learn-five-flow #learnSeatSlide .e5-sequence-number{display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border:1px solid #CC1A25;border-radius:50%;font:700 14px Arial,sans-serif;color:#FFFFFF}
+#kob-app.learn-five-flow #learnSeatSlide .e5-timings b{font:700 19px/1.25 Arial,sans-serif;text-align:right;font-variant-numeric:tabular-nums}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:12px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;min-height:113px;padding:10px 8px;border-bottom:1px solid #416169}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li:first-child{padding-left:0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li+li{border-left:1px solid #416169}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li>span{gap:6px;font:700 16px/1.25 Arial,sans-serif}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li:not(:last-child):after{content:'→';position:absolute;right:5px;top:12px;color:#99C4E0;font:14px Arial,sans-serif}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence .e5-sequence-number{width:22px;height:22px;flex-basis:22px;font-size:12px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence small{display:block;min-height:32px;color:#99C4E0;font:13px/1.3 Arial,sans-serif}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence small strong{display:inline;color:#FFFFFF;font-weight:700}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence b{font-size:23px;text-align:left}
+@media(max-width:375px){#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li>span{font-size:14px;gap:4px}#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li{padding-inline:6px}#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence li:not(:last-child):after{right:1px;font-size:12px}}
+/* Isolate the sequence from legacy lesson positioning and uppercase captions. */
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li{display:grid!important;grid-template-rows:26px 36px 29px;align-items:start!important;align-content:start;justify-content:stretch;gap:8px;min-width:0;min-height:0!important;margin:0!important;padding:10px 9px!important;box-sizing:border-box}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>span{display:flex!important;align-items:center!important;min-height:26px;margin:0!important;position:static!important;inset:auto!important;transform:none!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>small{display:block!important;position:static!important;inset:auto!important;transform:none!important;margin:0!important;letter-spacing:0!important;text-transform:none!important;font:13px/1.3 Arial,sans-serif!important;max-width:100%;height:auto;min-height:0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>small strong{position:static!important;display:inline!important;font:700 13px/1.3 Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:#FFFFFF!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>b{position:static!important;display:block!important;margin:0!important;font:700 23px/1.2 Arial,sans-serif!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li{grid-template-rows:22px 27px 23px;gap:6px;padding:12px 8px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>span{font:700 15px/1.3 Arial,sans-serif;min-height:22px;letter-spacing:.4px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>b{font-size:21px!important;white-space:nowrap}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li>small{font:15px/1.3 Arial,sans-serif!important;color:#c3e9ef}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li:after{content:none!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-sequence-technique{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 7px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-final-weight{font:14px/1.35 Arial,sans-serif;color:#FFFFFF;margin:9px 0 0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{display:block;width:100%;min-height:52px;margin:15px 0 0;padding:9px 12px;border:1px solid #CC1A25;border-radius:5px;background:transparent;color:#FFFFFF;text-align:left}
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew strong{display:block;font:700 15px/1.25 Arial,sans-serif}
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew span{display:block;font:12px/1.3 Arial,sans-serif;color:#99C4E0;margin-top:4px}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew{position:static!important;inset:auto!important;transform:none!important;box-sizing:border-box!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:62px;overflow:visible!important;text-indent:0!important;white-space:normal;opacity:1!important;visibility:visible!important}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew>strong,#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew>span{position:static!important;inset:auto!important;transform:none!important;display:block!important;opacity:1!important;visibility:visible!important;width:auto!important;height:auto!important;letter-spacing:0!important;text-transform:none!important;text-indent:0!important}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew>strong{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;font:700 15px/1.25 Arial,sans-serif!important;margin:0 0 4px!important}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew>span{font:12px/1.3 Arial,sans-serif!important;color:#99C4E0!important;-webkit-text-fill-color:#99C4E0!important;margin:0!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-demo-result{font:13px/1.3 Arial,sans-serif;color:#99C4E0;margin:8px 0 0}
+#kob-app .e5-demo-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;border-left:2px solid #CC1A25;padding:6px 9px;margin-bottom:8px;font:13px/1.3 Arial,sans-serif;color:#FFFFFF}
+#kob-app .e5-demo-banner small{display:block;font-size:11px;color:#99C4E0}
+#kob-app .e5-demo-banner button{min-height:44px;background:transparent;color:#99C4E0;border:1px solid #52747e;font:12px Arial,sans-serif;padding:6px}
+#kob-app .e5-demo-banner[hidden],#kob-app.e5-demo-active .etg-finish{display:none!important}
+@media(max-height:750px){#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{margin-top:9px;min-height:46px;padding:7px 10px}#kob-app.learn-five-flow #learnSeatSlide .e5-timings li{min-height:50px;padding:10px 0}}
+#kob-app.learn-five-flow .e5-prepare{display:grid;grid-template-columns:95px 1fr;gap:14px;align-items:center;margin:12px 0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-setup{width:95px;height:150px;margin:0;display:block}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-seated{width:95px;margin-bottom:-20px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-server{height:79px;width:95px}
+#kob-app.learn-five-flow .e5-prepare h3{font:700 18px/1.2 Arial,sans-serif;color:#FFFFFF;margin:0 0 7px}
+#kob-app.learn-five-flow .e5-prepare p{font:13px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 8px}
+#kob-app.learn-five-flow .e5-prep-steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+#kob-app.learn-five-flow .e5-prep-steps li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:7px;align-items:start}
+#kob-app.learn-five-flow .e5-prep-steps li>b{display:grid;place-items:center;width:22px;height:22px;box-sizing:border-box;border:1px solid #CC1A25;border-radius:50%;color:#FFFFFF;font:700 13px/1 Arial,sans-serif}
+#kob-app.learn-five-flow #learnSeatSlide .e5-prep-steps h3{font:700 17px/1.2 Arial,sans-serif;margin:0 0 5px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-prep-steps p{font:14px/1.35 Arial,sans-serif;margin:0}
+@media(max-height:750px){#kob-app.learn-five-flow .e5-prep-steps{gap:10px}#kob-app.learn-five-flow #learnSeatSlide .e5-prep-steps p{font-size:13px}}
+#kob-app.learn-five-flow .e5-time-note{font:12px/1.35 Arial,sans-serif;color:#99C4E0;margin:6px 0 0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{font:700 18px/1.2 Arial,sans-serif;margin:16px 0 8px;color:#FFFFFF}
+#kob-app.learn-five-flow .e5-prepare-simple{margin:0 0 12px;min-height:150px}
+#kob-app.learn-five-flow .e5-ready-list{list-style:none;padding:0;margin:0;display:grid;gap:13px;color:#99C4E0;font:15px/1.35 Arial,sans-serif}
+#kob-app.learn-five-flow .e5-time-note{margin-top:16px}
+@media(max-height:750px){#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{margin-top:12px}#kob-app.learn-five-flow .e5-ready-list{font-size:14px;gap:10px}}
+#kob-app .ej-classic-feedback.e5-result{inset:0;width:100%;max-width:440px;height:100dvh;max-height:100dvh;margin:0 auto;padding:0 16px 16px;border:0;background:#1C343F;box-sizing:border-box}
+#kob-app .e5-result .e5-result-header{display:grid;grid-template-columns:44px 44px 1fr 44px 44px;align-items:center;height:48px;border-bottom:1px solid #416169}
+#kob-app .e5-result .e5-result-header button{width:44px;min-height:44px;padding:0;border:0;margin:0;color:#99C4E0;font:12px Arial,sans-serif}
+#kob-app .e5-result .e5-result-header svg{width:21px;height:21px}
+#kob-app .e5-result .e5-result-header .petrol-lesson-wordmark svg{width:72px;height:32px}
+#kob-app .e5-result-meta{display:flex;justify-content:space-between;font:11px Arial,sans-serif;color:#99C4E0;margin:16px 0}
+#kob-app .e5-result h2{font-size:27px;margin-bottom:20px}
+#kob-app .e5-result [data-feedback-ready]{border:2px solid #CC1A25;text-decoration:none;color:#FFFFFF;font-weight:700;margin-top:18px}
+#kob-app .e5-result [data-feedback-advice]{min-height:64px;margin-bottom:18px}
+@media(max-height:750px){#kob-app.learn-five-flow #learnPourSlide .eli-visual{min-height:230px}#kob-app.learn-five-flow #learnPourSlide .eli-equipment{height:230px}#kob-app.learn-five-flow #learnPourSlide .eli-steps .eli-step-title{font-size:18px}#kob-app.learn-five-flow .e5-prepare{margin:9px 0}#kob-app.learn-five-flow .e5-timings li{padding:9px 0}}
+
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{border:2px solid #CC1A25!important;background:#123a43!important;padding:12px!important}#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew strong{font-size:16px}
+
+/* Keep the Classic preparation and first Watch action in one phone view. */
+#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{margin:10px 0 6px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-prepare-simple{min-height:122px;margin:0 0 6px;grid-template-columns:83px 1fr;gap:12px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-setup{width:83px;height:122px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-seated{width:83px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-server{width:83px;height:65px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ready-list{gap:9px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{margin:6px 0 0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li{grid-template-rows:20px 26px 21px;gap:4px;padding:8px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-time-note{margin:10px 0 0}
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{margin-top:10px;padding:9px 11px!important}
+
+#kob-app.learn-five-flow #learnSeatSlide .e5-art .li-seated{transform:scale(.75);transform-origin:center bottom}
+
+/* Distribute the spare room on the Classic reference slide. */
+#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{margin:16px 0 10px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-prepare-simple{margin-bottom:16px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{margin-top:12px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-time-note{margin-top:15px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{margin-top:17px;padding:12px!important}
+@media(max-height:750px){#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{margin:11px 0 7px}#kob-app.learn-five-flow #learnSeatSlide .e5-prepare-simple{margin-bottom:8px}#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{margin-top:8px}#kob-app.learn-five-flow #learnSeatSlide .e5-time-note{margin-top:10px}#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{margin-top:10px;padding:9px 11px!important}}
+
+/* Reserve space for single-line lesson navigation labels. */
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer{display:grid!important;grid-template-columns:68px minmax(0,1fr) max-content;gap:7px;align-items:center}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button{width:auto!important;max-width:none!important;min-width:0;white-space:nowrap!important;padding:8px!important}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots{display:flex;justify-content:center;gap:5px;width:auto!important;min-width:0}
+#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots button{width:6px!important;height:6px!important;min-width:6px!important;min-height:6px!important;padding:0!important;flex:0 0 6px}
+@media(max-width:380px){#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer{grid-template-columns:62px minmax(0,1fr) max-content;gap:5px}#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer>button{font-size:11px!important;padding:7px!important}#kob-app.learn-five-flow .learn-shared-navigation .learn-shared-footer .learn-shared-dots{gap:4px}}
+
+/* Use the remaining Classic slide space between existing sections. */
+@media(min-height:751px){#kob-app.learn-five-flow #learnSeatSlide .e5-prepare-simple{margin-bottom:24px}#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{margin-top:16px}#kob-app.learn-five-flow #learnSeatSlide .e5-watch-brew{margin-top:24px}}
+
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy>.e5-ticket-title{display:block!important;color:#FFFFFF!important;font:700 22px/1.2 Arial,sans-serif!important;margin:0 0 10px!important}
+/* Recover the title space through spacing, retaining all preparation guidance. */
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy>.e5-ticket-title{margin:0 0 8px!important;font-size:21px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ticket{margin-bottom:8px;padding:8px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-section-title{margin:10px 0 6px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-prepare-simple{min-height:110px;margin:0 0 8px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-ready-list{gap:7px;font-size:14px}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence{margin-top:6px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-horizontal-sequence>li{grid-template-rows:22px 30px 23px;gap:4px;padding-block:7px!important}
+#kob-app.learn-five-flow #learnSeatSlide .e5-time-note{margin:9px 0!important}
+#kob-app.learn-five-flow #learnSeatSlide .practice-copy .e5-watch-brew{margin-top:12px!important;min-height:58px;padding:8px 12px!important}
+
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kettle-legend{width:100%}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kettle-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%}
+#kob-app.learn-five-flow #learnEquipmentSlide .e5-kettle-heading [data-action=why]{margin:0;padding:0;background:transparent;border:0;color:#99C4E0;font:13px/1.4 Arial,sans-serif;text-decoration:underline;white-space:nowrap}
+
+#kob-app.learn-five-flow #learnPourSlide .evo-kettle-version{display:block;margin-top:8px;color:#99C4E0;font-weight:700}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts{margin-top:clamp(22px,5vh,44px)!important;margin-bottom:26px!important}
+#kob-app.learn-five-flow #learnPourSlide [data-action=practice]{margin-top:30px!important}
+
+#kob-app.learn-five-flow #learnPourSlide .evo-kettle-version{display:none!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-kettle-band{background:#99C4E0;color:#1C343F;font:700 13px/1.35 Arial,sans-serif;padding:10px 9px;margin:24px 0 0;text-align:center;letter-spacing:.02em}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts{margin-top:12px!important}
+
+/* Matching kettle lesson composition, with method-specific guidance. */
+#kob-app.learn-five-flow #learnPourSlide .e5-kettle-band{margin-top:20px}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;border:1px solid #52747e!important;border-radius:5px;padding:14px 8px!important;margin:12px 0 24px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts>div{display:block!important;padding:0 8px!important;border:0!important;min-width:0}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts>div+div{border-left:1px solid #52747e!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dt{font:700 14px/1.4 Arial!important;color:#FFFFFF!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{font:700 20px/1.2 Arial!important;text-align:left!important;margin:16px 0 0!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts small{display:block;font:12px/1.4 Arial!important;color:#99C4E0!important;margin-top:9px}
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket{padding:15px 17px!important;border-radius:7px!important;margin-bottom:12px!important}
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket .eli-band{padding:0!important;margin-bottom:14px!important;font:700 14px/1.4 Arial!important;height:auto!important}
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket p{font:14px/1.4 Arial!important;padding-top:11px!important;margin-top:14px!important}
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket p b{color:#FFFFFF}
+#kob-app.learn-five-flow #learnPourSlide [data-action=practice]{margin-top:23px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-second-pour-note{color:#99C4E0;font:14px/1.4 Arial;margin:18px 0 12px}
+#kob-app.learn-five-flow #learnPourSlide .e5-second-pour-note b{color:#FFFFFF}
+#kob-app.learn-five-flow #learnPourSlide .e5-second-pour-note[hidden]{display:none!important}
+@media(max-width:370px){#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{font-size:18px!important}#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts>div{padding:0 4px!important}}
+/* Keep both kettle lessons within the phone, without repeating equipment setup. */
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-setup{display:none!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts small{text-transform:none!important;letter-spacing:normal!important;font-weight:400!important;margin-top:8px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-kettle-band{margin-top:14px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts{margin-bottom:18px!important;padding:12px 8px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{margin-top:20px!important}
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket{padding:12px 14px!important}
+#kob-app.learn-five-flow #learnPourSlide [data-action=practice]{margin-top:16px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-second-pour-note{margin:12px 0 8px!important;font-size:13px!important}
+@media(max-height:800px){#kob-app.learn-five-flow #learnPourSlide .eli-ticket .eli-values{padding:8px 0!important}#kob-app.learn-five-flow #learnPourSlide .eli-ticket p{margin-top:8px!important;padding-top:8px!important}#kob-app.learn-five-flow #learnPourSlide .eli-note{margin:9px 0!important}}
+
+@layer evoAppPresentation {
+#kob-app.learn-five-flow #learnPourSlide .e5-practice-facts dd{margin-top:20px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate{display:block;position:static;margin:0 0 16px;padding:0;background:transparent}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate h3{font:700 15px/1.3 Arial,sans-serif;color:#FFFFFF;margin:0 0 5px}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate strong{display:block;font:700 22px/1.2 Arial,sans-serif;color:#FFFFFF}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate p{font:400 14px/1.35 Arial,sans-serif;color:#99C4E0;margin:6px 0 0}
+}
+@layer evoAppPresentation {
+#kob-app.learn-five-flow #learnPourSlide:has(.e5-flow-rate) .e5-practice-facts{margin-bottom:12px!important;padding-block:10px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate{margin-bottom:12px}
+#kob-app.learn-five-flow #learnPourSlide:has(.e5-flow-rate) .eli-ticket{padding:10px 14px!important;margin-bottom:8px!important}
+#kob-app.learn-five-flow #learnPourSlide:has(.e5-flow-rate) .eli-ticket .eli-band{margin-bottom:8px!important}
+#kob-app.learn-five-flow #learnPourSlide:has(.e5-flow-rate) .eli-ticket p{margin-top:4px!important;padding-top:6px!important}
+#kob-app.learn-five-flow #learnPourSlide:has(.e5-flow-rate) [data-action=practice]{margin-top:8px!important}
+}
+@layer evoAppPresentation {
+#kob-app.learn-five-flow #learnPourSlide .e5-goose-facts dd{font-size:22px!important}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate{box-sizing:border-box;border:1px solid #52747e;border-radius:5px;padding:10px 16px;margin-bottom:12px;background:#1C343F}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate h3{font:700 14px/1.4 Arial,sans-serif}
+#kob-app.learn-five-flow #learnPourSlide .e5-flow-rate strong{font:700 22px/1.2 Arial,sans-serif}
+}
+@layer evoAppPresentation {
+#kob-app.learn-five-flow #learnPourSlide .eli-ticket .eli-band{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#kob-app.learn-five-flow #learnPourSlide .e5-water-only-note{font:400 12px/1.4 Arial,sans-serif;color:#99C4E0;white-space:nowrap}
+}

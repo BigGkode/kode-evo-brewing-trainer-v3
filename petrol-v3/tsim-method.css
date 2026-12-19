@@ -1,0 +1,27 @@
+#kob-app .tsim-wordmark{display:inline-flex;align-items:center;gap:3px;font:italic 800 23px/1 Arial,sans-serif;letter-spacing:-1px;white-space:nowrap;color:inherit}
+#kob-app .tsim-wordmark>i{display:inline-block;width:13px;height:8px;border-top:2px solid #99C4E0;border-bottom:2px solid #99C4E0;transform:skewX(-18deg);margin-right:2px}
+#kob-app .tsim-wordmark>span{color:#CC1A25;font-size:24px;margin-left:1px}
+#kob-app #evoBrewPlanner[data-method="TSIM"] .ebp-brand-badge{width:auto!important;min-width:64px}
+#kob-app #evoBrewPlanner[data-method="TSIM"] .ebp-brand-badge .tsim-wordmark{font-size:20px}
+#kob-app #evoBrewPlanner[data-method="TSIM"] .ebp-brand-badge .tsim-wordmark>span{color:#FFF1E1}
+#kob-app #evoBrewPlanner[data-method="TSIM"] [data-saving-details],#kob-app #evoBrewPlanner[data-method="TSIM"] .ebp-saving-row,#kob-app #evoBrewPlanner[data-method="TSIM"] .ebp-route-map-link{display:none!important}
+#kob-app .ejh-pour-screen .ejh-method-name{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border:0;border-bottom:1px solid #416169;border-radius:0;background:transparent;text-align:left;color:#99C4E0;font:400 15px/1.4 Arial,sans-serif}
+#kob-app .ejh-pour-screen button.ejh-default-pour{display:block;width:100%;background:transparent;text-align:left;color:#FFF1E1}
+#kob-app .ejh-pour-screen .tsim-intro-recipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-block:1px solid #42616A;padding:13px 0;margin:20px 0}
+#kob-app .ejh-pour-screen .tsim-intro-recipe small{display:block;font:400 11px/1.2 Arial,sans-serif;color:#99C4E0;text-transform:none;letter-spacing:0}
+#kob-app .ejh-pour-screen .tsim-intro-recipe strong{display:block;font:700 21px/1.2 Arial,sans-serif;margin-top:5px}
+#kob-app .ejh-pour-screen .tsim-intro-sequence{padding:0;list-style:none;margin:15px 0}
+#kob-app .ejh-pour-screen .tsim-intro-sequence li{display:grid;grid-template-columns:1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid #42616A;color:#99C4E0;font:400 14px/1.3 Arial,sans-serif}
+#kob-app .ejh-pour-screen .tsim-intro-sequence strong{display:block;color:#FFF1E1;margin-bottom:4px}
+#kob-app .ejh-pour-screen .tsim-start{display:block;width:100%;height:44px;border:2px solid #CC1A25;border-radius:0;background:transparent;color:#FFF1E1;font:700 15px/1.2 Arial,sans-serif;margin-top:24px}
+#kob-app:has(#evoBrewPlanner[data-method="TSIM"][open]) .ebp-rail button{min-width:0}
+#kob-app#kob-app#kob-app.ebt-active .ebt-ticket .ebt-logo:has(.tsim-wordmark){width:64px}
+#kob-app .ebt-logo .tsim-wordmark{font-size:19px;letter-spacing:-1px;gap:1px}
+#kob-app .ebt-logo .tsim-wordmark>span{font-size:20px;color:#FFF1E1}
+#kob-app.etg-enabled.brew-screen .etg-sequence:has(>span:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+#kob-app#kob-app#kob-app.edc-complete:has(.ebt-logo .tsim-wordmark) #brewFinishActions{display:none!important}
+#kob-app #petrolBrewPlayback .focus-phase-labels[data-method="TSIM"]{--brew-phase-count:5}
+#kob-app #evoJourneyHome .ejh-brew:has(.ejh-method-reset){position:relative}
+#kob-app #evoJourneyHome .ejh-brew:has(.ejh-method-reset) .ejh-main{padding-right:124px}
+#kob-app #evoJourneyHome .ejh-brew:has(.ejh-method-reset) .ejh-main>span:last-child{display:none}
+#kob-app #evoJourneyHome .ejh-method-reset{position:absolute;right:12px;bottom:12px;min-height:40px;width:auto;padding:6px 2px;border:0;border-radius:0;background:transparent;color:#99C4E0;font:13px/1.2 Arial,sans-serif;text-decoration:underline}

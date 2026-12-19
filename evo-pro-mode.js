@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
  const enabled = $('kodeProEnabled'), controls = $('kodeProControls'), start = $('kodeProStart'), pause = $('kodeProPause'), stop = $('kodeProStop'), status = $('kodeProStatus');
  let active = false, paused = false, lastPhase = '', lastTime = 0, lastRunning = false, audio = null, audioEnabled = false;
  function sound() {
-  if (!audioEnabled) return;
+  if (!audioEnabled || window.kodeSoundEnabled === false) return;
   try { audio ||= new (window.AudioContext || window.webkitAudioContext)(); if (audio.state === 'suspended') audio.resume(); const oscillator = audio.createOscillator(), gain = audio.createGain(), now = audio.currentTime; oscillator.type = 'sine'; oscillator.frequency.setValueAtTime(880,now); gain.gain.setValueAtTime(.0001,now); gain.gain.exponentialRampToValueAtTime(.11,now+.015); gain.gain.exponentialRampToValueAtTime(.0001,now+.22); oscillator.connect(gain); gain.connect(audio.destination); oscillator.start(now); oscillator.stop(now+.23); } catch (_) {}
  }
  function say(message) {

@@ -1,0 +1,103 @@
+#kob-app #evoBrewWithMe{position:fixed;inset:0;margin:0 auto;width:100%;max-width:440px;height:100dvh;max-height:100dvh;padding:0;border:0;border-radius:0;background:#1C343F;color:#FFFFFF;box-sizing:border-box;overflow:auto}
+#kob-app #evoBrewWithMe::backdrop{background:#1C343F}
+#kob-app #evoBrewWithMe .bwm-shell{display:flex;flex-direction:column;min-height:100%;padding:0 16px 12px;box-sizing:border-box}
+#kob-app #evoBrewWithMe .bwm-header{display:grid;grid-template-columns:52px 1fr 44px;align-items:center;height:48px;min-height:48px;padding:0;border-bottom:1px solid #416169}
+#kob-app #evoBrewWithMe .bwm-header button{min-height:44px;padding:0;border:0;background:transparent;color:#99C4E0;font:12px Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-mark{text-align:center;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-mark svg{width:72px;height:32px}
+#kob-app #evoBrewWithMe .bwm-body{padding-top:18px;flex:1}
+#kob-app #evoBrewWithMe h2{font:700 27px/1.15 Arial,sans-serif;margin:0 0 12px;color:#FFFFFF}
+#kob-app #evoBrewWithMe p{font:14px/1.4 Arial,sans-serif;color:#99C4E0;margin:0 0 14px}
+#kob-app #evoBrewWithMe .bwm-meta{font:11px/1.3 Arial,sans-serif;color:#99C4E0;margin-bottom:16px}
+#kob-app #evoBrewWithMe button{min-height:44px;background:transparent;color:#FFFFFF;border:1px solid #52747e;border-radius:6px;padding:10px;font:700 15px/1.3 Arial,sans-serif}
+#kob-app #evoBrewWithMe button:disabled{opacity:.5}
+#kob-app #evoBrewWithMe .bwm-choice{width:100%;padding:18px 12px;margin:6px 0 12px;text-align:left}
+#kob-app #evoBrewWithMe .bwm-choice:first-of-type{border:2px solid #CC1A25}
+#kob-app #evoBrewWithMe .bwm-choice strong{display:block;font:700 20px/1.2 Arial,sans-serif;margin-bottom:8px}
+#kob-app #evoBrewWithMe .bwm-choice span{display:block;font:14px/1.4 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-note{font:12px/1.4 Arial,sans-serif;color:#99C4E0;margin:12px 0}
+#kob-app #evoBrewWithMe .bwm-actions{padding-top:12px;display:grid;gap:6px}
+#kob-app #evoBrewWithMe .bwm-primary{border:2px solid #CC1A25;min-height:50px;font-size:18px}
+#kob-app #evoBrewWithMe .bwm-link{border:0;color:#99C4E0;text-decoration:underline;font:13px Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-ticket{display:flex;justify-content:space-between;gap:8px;background:#FFF1E1;color:#1C343F;padding:10px 8px;font:13px/1.3 Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-stages{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;list-style:none;margin:15px 0 0;padding:0;font:12px/1.3 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-stages li{text-align:center;border-bottom:1px solid #416169;padding-bottom:7px}
+#kob-app #evoBrewWithMe .bwm-stages .bwm-stage-current{border-color:#CC1A25;color:#FFFFFF;font-weight:700}
+#kob-app #evoBrewWithMe .bwm-stage-done{color:#CC1A25}
+#kob-app #evoBrewWithMe .bwm-current{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:225px;gap:10px}
+#kob-app #evoBrewWithMe .bwm-current h2{font:700 19px/1.2 Arial,sans-serif;color:#99C4E0;margin:0}
+#kob-app #evoBrewWithMe .bwm-current>strong{font:700 64px/1 Arial,sans-serif;color:#FFFFFF;font-variant-numeric:tabular-nums}
+#kob-app #evoBrewWithMe .bwm-current p{margin:0}
+#kob-app #evoBrewWithMe .bwm-prompt{min-height:39px;color:#FFFFFF;font-weight:700}
+#kob-app #evoBrewWithMe .bwm-total,#kob-app #evoBrewWithMe .bwm-target,#kob-app #evoBrewWithMe .bwm-finish{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #416169;padding:12px 0;font:13px/1.3 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-total strong{font:700 26px/1.1 Arial,sans-serif;color:#FFFFFF;font-variant-numeric:tabular-nums}
+#kob-app #evoBrewWithMe .bwm-target strong{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;white-space:nowrap}
+#kob-app #evoBrewWithMe .bwm-alert{animation:bwm-action 1.5s ease-in-out infinite}
+@keyframes bwm-action{50%{background:#662e2c;color:#FFFFFF}}
+@media(prefers-reduced-motion:reduce){#kob-app #evoBrewWithMe .bwm-alert{animation:none;background:#662e2c}}
+#kob-app #evoBrewWithMe .bwm-finish{border:0;padding:8px 0 15px}
+#kob-app #evoBrewWithMe .bwm-finish strong{font:700 42px/1 Arial,sans-serif;color:#FFFFFF}
+#kob-app #evoBrewWithMe .bwm-comparison{width:100%;border-collapse:collapse;font:14px/1.3 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-comparison th,#kob-app #evoBrewWithMe .bwm-comparison td{border-bottom:1px solid #416169;padding:10px 3px;text-align:left}
+#kob-app #evoBrewWithMe .bwm-comparison td{text-align:right;color:#FFFFFF}
+#kob-app #evoBrewWithMe .bwm-comparison thead th:not(:first-child){text-align:right;font-size:12px;font-weight:400}
+#kob-app #evoBrewWithMe .bwm-advice{padding-top:16px}
+#kob-app #evoBrewWithMe .bwm-taste{display:grid;gap:7px;font:14px/1.3 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-taste select{min-height:40px;background:#1C343F;color:#FFFFFF;border:1px solid #52747e;padding:7px;font:14px Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-log{list-style:none;padding:0;margin:0}
+#kob-app #evoBrewWithMe .bwm-log li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #416169;font:16px Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-log small{display:block;font:11px/1.3 Arial,sans-serif;color:#99C4E0;margin-top:5px}
+@media(max-height:750px){#kob-app #evoBrewWithMe .bwm-body{padding-top:12px}#kob-app #evoBrewWithMe .bwm-meta{margin-bottom:12px}#kob-app #evoBrewWithMe .bwm-current{min-height:190px}#kob-app #evoBrewWithMe .bwm-note{margin:8px 0}}
+#kob-app #evoBrewWithMe[data-screen=result] .bwm-body{padding-top:12px}
+#kob-app #evoBrewWithMe[data-screen=result] .bwm-comparison th,#kob-app #evoBrewWithMe[data-screen=result] .bwm-comparison td{padding-block:8px}
+#kob-app #evoBrewWithMe[data-screen=result] .bwm-advice{font-size:13px;padding-top:12px;margin-bottom:10px}
+#kob-app #evoBrewWithMe[data-screen=result] .bwm-note{margin:8px 0}
+#kob-app #evoBrewWithMe[data-screen=result] .bwm-actions .bwm-link{min-height:36px}
+
+#kob-app #evoBrewWithMe .bwm-sound-row{display:flex;justify-content:flex-end;margin:3px 0;height:26px;flex-shrink:0}
+#kob-app #evoBrewWithMe .bwm-sound-row button{display:flex;align-items:center;justify-content:center;min-height:26px;height:26px;background:transparent;border:0;padding:0 6px;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-sound-row svg{width:20px;height:20px}
+
+#kob-app #evoBrewWithMe .bwm-recipe-ticket{position:relative;display:block;background:#FFF1E1;color:#1C343F;padding:7px 9px;margin:0 0 12px}
+#kob-app #evoBrewWithMe .bwm-ticket-band{display:flex;align-items:center;justify-content:space-between;background:#CC1A25;color:#FFFFFF;padding:5px 7px;font:700 12px/1.2 Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-ticket-logo{width:46px;height:20px}
+#kob-app #evoBrewWithMe .bwm-ticket-logo svg{width:100%;height:100%}
+#kob-app #evoBrewWithMe .bwm-ticket-values{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;padding:10px 2px}
+#kob-app #evoBrewWithMe .bwm-ticket-values>div:last-child{text-align:right}
+#kob-app #evoBrewWithMe .bwm-ticket-values small{display:block;font:9px/12px Arial,sans-serif;margin-bottom:6px}
+#kob-app #evoBrewWithMe .bwm-ticket-values b{display:block;font:700 20px/22px Arial,sans-serif;white-space:nowrap}
+#kob-app #evoBrewWithMe .bwm-ticket-temperature{font:11px/1.3 Arial,sans-serif}
+#kob-app #evoBrewWithMe .bwm-recipe-ticket::before,#kob-app #evoBrewWithMe .bwm-recipe-ticket::after{content:'';position:absolute;top:55%;width:12px;height:12px;background:#1C343F;border-radius:50%}
+#kob-app #evoBrewWithMe .bwm-recipe-ticket::before{left:-6px}#kob-app #evoBrewWithMe .bwm-recipe-ticket::after{right:-6px}
+
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-shell{height:100dvh;min-height:0;display:flex;box-sizing:border-box}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-body{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding-top:6px}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-current{flex:1 1 auto;min-height:140px;gap:8px}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-prompt{flex:none;min-height:0;margin:5px 0;font-size:12px;line-height:1.3}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-prompt:empty{display:none}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-total,#kob-app #evoBrewWithMe[data-screen=live] .bwm-target{flex:none;padding:8px 0}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-note{flex:none;margin:8px 0;font-size:11px}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-actions{flex:none;padding-top:6px}
+
+#kob-app #evoBrewWithMe[data-screen=live]{top:0!important;bottom:0!important;height:100%!important;max-height:100%!important;max-width:440px;padding:0!important;margin:0 auto!important;box-sizing:border-box!important}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-shell{height:100%!important;max-height:100%!important;min-height:0!important;padding-bottom:16px!important;box-sizing:border-box!important}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-body{box-sizing:border-box!important;flex:1 1 0!important;min-height:0!important}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-current{min-height:120px!important;max-height:230px;flex:1 1 0!important}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-recipe-ticket{flex:none;margin-bottom:4px}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-stages{flex:none;margin-top:8px}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-actions{flex:0 0 auto!important;min-height:50px;box-sizing:border-box}
+
+/* Readability refinements for hands-on brewing. */
+#kob-app #evoBrewWithMe .bwm-ticket-values small{font-size:12px;line-height:15px;letter-spacing:0;margin-bottom:6px}
+#kob-app #evoBrewWithMe .bwm-ticket-temperature{font-size:12px;line-height:1.35}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-note{font-size:13px;line-height:1.4}
+#kob-app #evoBrewWithMe .bwm-stages{font-size:13px}
+#kob-app #evoBrewWithMe .bwm-stages .bwm-stage-current{color:#FFFFFF;font-weight:700}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-total{margin-top:auto}
+#kob-app #evoBrewWithMe[data-screen=live] .bwm-body{padding-bottom:18px}
+@media(max-width:375px){#kob-app #evoBrewWithMe .bwm-ticket-values{gap:6px}#kob-app #evoBrewWithMe .bwm-ticket-values small{font-size:11px}}
+
+#kob-app #evoBrewWithMe .bwm-phase-row{display:flex;align-items:center;justify-content:center;gap:10px}
+#kob-app #evoBrewWithMe .bwm-phase-row h2{margin:0}
+#kob-app #evoBrewWithMe .bwm-phase-row [data-sound]{display:flex;align-items:center;justify-content:center;min-height:36px;min-width:36px;padding:6px;border:0;background:transparent;color:#99C4E0}
+#kob-app #evoBrewWithMe .bwm-phase-row [data-sound] svg{width:20px;height:20px}

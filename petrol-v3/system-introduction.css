@@ -1,0 +1,88 @@
+/* Meet EVO — connected system overview. */
+#kob-app #evoSystemIntroduction{position:fixed!important;inset:0!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:100dvh!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:#1C343F;color:#FFFFFF;overflow:hidden;font:14px/1.35 Arial,sans-serif}
+#evoSystemIntroduction::backdrop{background:#1C343F}
+#kob-app #evoSystemIntroduction .phone{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:50px 18px auto minmax(0,1fr) auto 44px;gap:14px;width:100%;height:100%;min-height:0;margin:0;padding:0 16px 10px;background:#1C343F;color:#FFFFFF}
+#evoSystemIntroduction .phone>*{box-sizing:border-box;min-width:0;margin:0}
+#evoSystemIntroduction .esi-header{height:50px!important;min-height:50px!important;border-bottom:1px solid #365762}
+#evoSystemIntroduction .esi-header button{min-height:44px;border:0;background:transparent;color:#99C4E0;font:12px Arial,sans-serif;padding:0}
+#evoSystemIntroduction .kicker{align-self:center;font:10px/1.3 Arial,sans-serif;color:#99C4E0;letter-spacing:.6px;text-transform:none}
+#kob-app #evoSystemIntroduction h2{font:700 32px/1.08 Arial,sans-serif!important;letter-spacing:-.6px;margin:0!important;color:#FFFFFF}
+#evoSystemIntroduction h2>span{color:#99C4E0}
+#evoSystemIntroduction .system-core{display:flex;flex-direction:column;justify-content:center;align-items:stretch;min-height:0;width:100%;padding:14px 0 10px;margin:0;gap:0}
+#evoSystemIntroduction .brain{flex:none;width:100%;margin:0;padding:16px 10px;text-align:center;background:transparent;border:1px solid #99C4E0}
+#evoSystemIntroduction .brain>strong{display:block;margin:0;padding:0;line-height:1;color:#99C4E0}
+#evoSystemIntroduction .brain>strong svg{display:block;width:194px;height:68px;margin:0 auto;color:#99C4E0}
+#evoSystemIntroduction .brain>small{display:block;margin:10px 0 0;font:700 15px/1.2 Arial,sans-serif;letter-spacing:0;text-transform:none;color:#FFFFFF}
+#evoSystemIntroduction .bridge{box-sizing:border-box;position:relative;flex:none;width:calc(50% + 8px);height:18px;margin:16px auto 0;border:1px solid #99C4E0;border-bottom:0;background:transparent}
+#evoSystemIntroduction .bridge:before{content:'';position:absolute;width:1px;height:17px;left:50%;top:-17px;background:#99C4E0}
+#evoSystemIntroduction .flow-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start;flex:none;width:100%;margin:0;text-align:center}
+#evoSystemIntroduction .flow-row>div{min-width:0;margin:0;padding:0}
+#evoSystemIntroduction .esi-route-strip{display:block;position:relative;padding:9px 4px;font:700 18px/1.2 Arial,sans-serif;letter-spacing:0;text-transform:none;mask:radial-gradient(circle 4px at 0 50%,transparent 95%,black) 0 0 / 51% 100% no-repeat,radial-gradient(circle 4px at 100% 50%,transparent 95%,black) 100% 0 / 51% 100% no-repeat}
+#kob-app #evoSystemIntroduction .esi-direct{background:#CC1A25!important;color:#FFFFFF!important}
+#evoSystemIntroduction .esi-dilution{background:#99C4E0;color:#1C343F}
+#evoSystemIntroduction .flow-row small{display:block;margin:10px 0 0;font:14px/1.35 Arial,sans-serif;letter-spacing:0;text-transform:none;color:#99C4E0}
+#evoSystemIntroduction .esi-map-label{text-align:center;margin:30px 0 14px;font:700 15px/1.2 Arial,sans-serif;color:#FFFFFF}
+#evoSystemIntroduction .spectrum{position:relative;display:flex;flex:none;justify-content:space-between;margin:0 14px;padding:0}
+#evoSystemIntroduction .spectrum:before{content:'';position:absolute;height:1px;left:0;right:0;top:9px;background:#99C4E0}
+#evoSystemIntroduction .spectrum i{position:relative;width:18px;height:18px;border:1px solid #1C343F;border-radius:50%;background:#99C4E0}
+#evoSystemIntroduction .spectrum i:nth-child(1){background:#4e301f}#evoSystemIntroduction .spectrum i:nth-child(2){background:#70482f}#evoSystemIntroduction .spectrum i:nth-child(3){background:#96643f}#evoSystemIntroduction .spectrum i:nth-child(4){background:#bd986c}#evoSystemIntroduction .spectrum i:nth-child(5){background:#dfc7a5}
+#evoSystemIntroduction .esi-map-ends{display:flex;justify-content:space-between;margin:14px 8px 0;color:#99C4E0;font:12px/1.3 Arial,sans-serif}
+#evoSystemIntroduction .system-caption{flex:none;text-align:center;margin:13px 0 0;padding:0;font:11px/1.3 Arial,sans-serif;color:#99C4E0}
+#evoSystemIntroduction .promise{margin:0;padding:13px 0 0;border-top:1px solid #365762}
+#evoSystemIntroduction .promise h3{margin:0 0 7px;font:700 21px/1.15 Arial,sans-serif;color:#FFFFFF}
+#evoSystemIntroduction .promise p{margin:0;padding:0;font:14px/1.4 Arial,sans-serif;color:#99C4E0}
+#kob-app #evoSystemIntroduction .cta{box-sizing:border-box;display:flex;justify-content:center;gap:6px;align-items:center;justify-self:end;width:136px;height:44px;min-height:44px;margin:0 -8px 0 0;padding:6px;border:2px solid #CC1A25;border-radius:6px;background:transparent;color:#FFFFFF;font:600 12px/1.15 Arial,sans-serif;text-align:center}
+@media(max-height:750px){#kob-app #evoSystemIntroduction .phone{gap:10px}#kob-app #evoSystemIntroduction h2{font-size:29px!important}#evoSystemIntroduction .brain>strong svg{width:174px;height:60px}#evoSystemIntroduction .brain{padding-bottom:13px}#evoSystemIntroduction .esi-map-label{margin-top:16px}#evoSystemIntroduction .promise p{font-size:13px}}
+
+/* Four connected ideas define the EVO experience. */
+#evoSystemIntroduction .promise h3{margin-bottom:10px}
+#evoSystemIntroduction .esi-identity{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#evoSystemIntroduction .esi-identity>div{min-width:0;text-align:center}
+#evoSystemIntroduction .esi-identity b{display:flex;align-items:center;justify-content:center;min-height:36px;border:1px solid #99C4E0;color:#FFFFFF;font:700 12px/1.2 Arial,sans-serif}
+#evoSystemIntroduction .esi-identity small{display:block;margin:5px 1px 0;color:#99C4E0;font:12px/1.35 Arial,sans-serif;letter-spacing:0;text-transform:none}
+@media(max-width:375px){#evoSystemIntroduction .esi-identity{gap:5px}#evoSystemIntroduction .esi-identity b{font-size:11px}#evoSystemIntroduction .esi-identity small{font-size:11px}}
+
+@media(min-height:751px){#evoSystemIntroduction .system-core{justify-content:center}#evoSystemIntroduction .promise{padding-top:14px}#evoSystemIntroduction .esi-identity small{min-height:32px}}
+
+/* The brewer and pour technique form the foundation of every route. */
+#evoSystemIntroduction .esi-foundation{flex:none;margin:14px 0 0;padding:0;text-align:center}
+#evoSystemIntroduction .esi-foundation strong{display:block;color:#FFFFFF;font:700 20px/1.2 Arial,sans-serif;letter-spacing:0}
+#evoSystemIntroduction .esi-foundation strong span{color:#99C4E0;padding:0 5px}
+#evoSystemIntroduction .esi-foundation small{display:block;margin:9px 0 0;color:#99C4E0;font:14px/1.35 Arial,sans-serif;letter-spacing:0;text-transform:none}
+#evoSystemIntroduction .system-core{padding-top:6px;padding-bottom:6px}
+@media(max-height:750px){#evoSystemIntroduction .esi-foundation{margin-top:12px;padding-top:9px}#evoSystemIntroduction .esi-foundation strong{font-size:18px}#evoSystemIntroduction .brain>strong svg{width:166px;height:58px}}
+
+#evoSystemIntroduction .esi-map-copy{flex:none;text-align:center;margin:0 0 18px;padding:0;color:#99C4E0;font:14px/1.35 Arial,sans-serif}
+
+@media(max-width:380px){#kob-app #evoSystemIntroduction .cta{width:120px;font-size:11px;margin-right:-10px}}
+
+#kob-app #evoSystemIntroduction .esi-navigation{display:grid;grid-template-columns:136px 64px 136px;align-items:center;justify-content:space-between;gap:6px;margin:0 -8px;padding:0}
+#kob-app #evoSystemIntroduction .esi-navigation>button{box-sizing:border-box;width:136px;height:44px;min-height:44px;margin:0;padding:6px;border:1px solid #668892;border-radius:6px;background:transparent;color:#FFFFFF;font:600 12px/1.15 Arial;text-align:center}
+#kob-app #evoSystemIntroduction .esi-navigation>.cta{margin:0;border:2px solid #CC1A25}
+#evoSystemIntroduction .esi-page-dots{display:flex;justify-content:center;align-items:center;gap:5px;width:64px}
+#evoSystemIntroduction .esi-page-dots span{box-sizing:border-box;flex:0 0 6px;height:6px;border:1px solid #709aa5;border-radius:50%}
+#evoSystemIntroduction .esi-page-dots .active{background:#99C4E0;border-color:#99C4E0}
+@media(max-width:380px){#kob-app #evoSystemIntroduction .esi-navigation{grid-template-columns:120px 58px 120px;margin:0 -10px;gap:4px}#kob-app #evoSystemIntroduction .esi-navigation>button{width:120px;font-size:11px}}
+#evoSystemIntroduction .esi-page-dots{gap:0;position:relative}
+#kob-app #evoSystemIntroduction .esi-page-dots button{display:grid;place-items:center;flex:1;min-width:0;width:9px;height:44px;padding:0;margin:0;border:0;background:transparent}
+#evoSystemIntroduction .esi-page-dots button::before{content:'';display:block;box-sizing:border-box;width:6px;height:6px;border:1px solid #709aa5;border-radius:50%;background:transparent}
+#evoSystemIntroduction .esi-page-dots button.active::before{background:#99C4E0;border-color:#99C4E0}
+#evoSystemIntroduction .esi-page-dots button:disabled{opacity:.35}
+#kob-app #evoSystemIntroduction .esi-page-dots button,#kob-app #evoSystemIntroduction .esi-page-dots button.active,#kob-app #evoSystemIntroduction .esi-page-dots button:hover,#kob-app #evoSystemIntroduction .esi-page-dots button:disabled{box-sizing:border-box!important;display:grid!important;place-items:center!important;flex:1 1 0!important;width:9px!important;min-width:0!important;height:44px!important;min-height:44px!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+#kob-app #evoSystemIntroduction .esi-page-dots button::before{content:''!important;display:block!important;width:6px!important;height:6px!important;min-width:6px!important;min-height:6px!important;border:1px solid #709aa5!important;border-radius:50%!important;background:transparent!important;box-sizing:border-box!important}
+#kob-app #evoSystemIntroduction .esi-page-dots button.active::before{background:#99C4E0!important;border-color:#99C4E0!important}
+/* Approved quiet invitation introduces the system rather than closing it. */
+#kob-app #evoSystemIntroduction .phone{grid-template-rows:50px 18px auto minmax(0,1fr) 44px}
+#evoSystemIntroduction .system-core .esi-quiet-invitation{flex:none;border:0;margin:20px 0 0;padding:0;text-align:center}
+#evoSystemIntroduction .esi-quiet-invitation h3{font:700 19px/1.2 Arial,sans-serif;margin:0 0 9px;color:#FFFFFF}
+#evoSystemIntroduction .esi-quiet-invitation p{font:400 15px/1.6 Arial,sans-serif;margin:0;color:#99C4E0}
+#evoSystemIntroduction .esi-quiet-invitation+.esi-foundation{margin-top:20px}
+@media(max-height:750px){#evoSystemIntroduction .system-core .esi-quiet-invitation{margin-top:13px}#evoSystemIntroduction .esi-quiet-invitation+.esi-foundation{margin-top:16px;padding-top:0}}
+/* Peer section headings share one level beneath the main introduction title. */
+#kob-app #evoSystemIntroduction .esi-quiet-invitation h3,
+#kob-app #evoSystemIntroduction .esi-foundation strong,
+#kob-app #evoSystemIntroduction .esi-map-label{font:700 19px/1.2 Arial,sans-serif;color:#FFFFFF;letter-spacing:0;text-transform:none}
+/* Keep the logo panel equally separated from title and invitation. */
+#kob-app #evoSystemIntroduction .system-core{justify-content:flex-start;padding-top:6px}
+#kob-app #evoSystemIntroduction .system-core .esi-quiet-invitation{margin-top:20px}
+#kob-app #evoSystemIntroduction .phone{row-gap:14px}

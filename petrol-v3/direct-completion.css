@@ -1,0 +1,19 @@
+#kob-app .edc-panel[hidden]{display:none!important}
+#kob-app #petrolBrewPlayback .edc-panel{padding:5px 0 10px;color:#FFFFFF}
+#kob-app .edc-panel h3{font:700 21px/1.2 Arial,sans-serif;color:#FFFFFF;margin:0 0 7px}
+#kob-app .edc-panel p{font:14px/1.35 Arial,sans-serif;color:#99C4E0;margin:0 0 12px}
+#kob-app .edc-panel button{display:block;width:100%;min-height:44px;border:1px solid #52747e;border-radius:7px;background:transparent;color:#99C4E0;font:14px Arial,sans-serif;padding:9px;margin-top:8px}
+#kob-app .edc-panel [data-direct-next]{border:2px solid #CC1A25;color:#FFFFFF;font-weight:700}
+#kob-app .edc-panel [data-direct-free]{border:0;text-decoration:underline}
+#kob-app.edc-complete #petrolBrewPlayback :is(.playback-controls,#simScrub,#simTimeline,.focus-phase-labels,.focus-scrub-label){display:none!important}
+#kob-app#kob-app#kob-app.edc-complete #petrolBrewPlayback :is(.ebo-audio,.ebl-stages,.ebl-cue,.playback-controls,#simScrub,#simTimeline,.focus-phase-labels,.focus-scrub-label,.etg-finish){display:none!important}
+#kob-app.edc-complete :is(#saveCompletedRecipe,.edc-legacy-finish){display:none!important}
+#kob-app #petrolBrewPlayback .edc-panel [data-direct-again]{border:2px solid #CC1A25;color:#FFFFFF;font-weight:700;min-height:46px}
+#kob-app #petrolBrewPlayback .edc-panel [data-direct-next]{border:1px solid #52747e;color:#99C4E0;font-weight:400}
+#kob-app .edc-links{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+#kob-app #petrolBrewPlayback .edc-links button{width:auto;min-height:36px;border:0;text-decoration:underline;margin:0;padding:6px 0;font:13px Arial,sans-serif}
+#kob-app#kob-app#kob-app#kob-app.edc-complete #petrolBrewPlayback :is(.ebo-audio,.playback-controls,#simScrub,#simTimeline,.focus-phase-labels,.focus-scrub-label,.etg-finish){display:none!important}
+#kob-app#kob-app#kob-app#kob-app.edc-complete #brewerSim :is(.progress,.simstatus){display:none!important}
+#kob-app #petrolBrewPlayback .edc-panel [data-direct-done]{border:2px solid #CC1A25;color:#FFFFFF;font-weight:700;min-height:46px}
+#kob-app .edc-secondary{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-top:8px}
+#kob-app#kob-app #petrolBrewPlayback .edc-secondary button{width:auto;min-height:36px;padding:7px 0;margin:0;border:0;color:#99C4E0;font:13px/1.3 Arial,sans-serif;text-decoration:underline}

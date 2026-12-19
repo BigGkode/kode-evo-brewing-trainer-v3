@@ -1,0 +1,167 @@
+#kob-app .evo-range-map{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:100dvh;margin:0;padding:0;border:0;background:#1C343F;color:#fff;overflow:auto;font:14px/1.35 Arial,sans-serif}#kob-app .evo-range-map::backdrop{background:#1C343F}#kob-app .ermp-shell{padding:0 16px 20px;max-width:480px;margin:auto}#kob-app .ermp-shell header{height:50px;border-bottom:1px solid #34535b;display:flex;align-items:center;gap:80px;color:#99C4E0}#kob-app .ermp-shell button{background:transparent;color:#fff;border:1px solid #99C4E0;padding:7px;font:12px Arial;min-height:36px}#kob-app .ermp-shell header button{border:0;color:#99C4E0}#kob-app .ermp-shell h2{font:700 26px/1.12 Arial;margin:18px 0 12px;letter-spacing:-.4px}#kob-app .ermp-toggle{display:flex;justify-content:space-between;align-items:center;color:#99C4E0;min-height:44px}#kob-app .ermp-toggle input{accent-color:#99C4E0;width:34px;height:22px}#kob-app .ermp-choices{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 14px}#kob-app .ermp-choices [aria-pressed=true]{background:#99C4E0;color:#1C343F;border:2px solid #CC1A25}#kob-app .ermp-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}#kob-app .ermp-columns.ermp-only{grid-template-columns:1fr}#kob-app .ermp-route h3{background:#CC1A25;text-align:center;padding:7px;margin:0;font:700 16px Arial}#kob-app .ermp-blue h3{background:#99C4E0;color:#1C343F}#kob-app .ermp-track{border-left:2px solid #CC1A25;margin:12px 0 0 9px;padding-left:11px}#kob-app .ermp-blue .ermp-track{border-color:#99C4E0}#kob-app .ermp-stop{position:relative;margin-bottom:17px}#kob-app .ermp-stop:before{content:'';position:absolute;left:-18px;top:3px;width:9px;height:9px;border:2px solid #CC1A25;border-radius:50%;background:#1C343F}#kob-app .ermp-blue .ermp-stop:before{border-color:#99C4E0}#kob-app .ermp-stop small{display:block;color:#99C4E0;font-size:10px}#kob-app .ermp-stop>b{display:block;font-size:17px;margin:4px 0}#kob-app .ermp-ticket{background:#FFF1E1;color:#1C343F;padding:8px 6px;margin:8px 0}#kob-app .ermp-ticket small{color:#1C343F;font-size:9px}#kob-app .ermp-ticket b{display:block;font-size:16px;margin:6px 0}#kob-app .ermp-limits{border-top:1px solid #34535b;padding-top:12px;margin-top:20px}#kob-app .ermp-limits h3{font:700 16px Arial;margin:0 0 12px}#kob-app .ermp-limits>div{display:grid;grid-template-columns:1fr 1.4fr;gap:6px;margin:8px 0;font-size:12px}#kob-app .ermp-limits>div>span+span{color:#99C4E0}#kob-app .ermp-note{color:#99C4E0;font-size:11px;margin-top:16px}#kob-app .evo-range-open,#kode-dilution-five .evo-range-open{display:block;width:100%;min-height:44px;padding:9px;margin:10px 0;background:transparent;color:#fff;border:1px solid #99C4E0;border-radius:6px;font:700 13px Arial}
+
+#kob-app .evo-range-map .ermp-body{display:block!important;visibility:visible!important;position:static!important;padding:0!important;margin:0!important;color:#fff!important}#kob-app .ermp-intro{font:13px/1.35 Arial!important;color:#99C4E0!important;margin:8px 0 14px!important}
+/* Keep the approved map independent of legacy page and small-print styles. */
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-shell{width:100%!important;max-width:none!important;padding:0 16px 12px!important;font:14px/1.35 Arial,sans-serif!important}
+#kob-app .evo-range-map .ermp-shell header{position:relative!important;height:50px!important;min-height:50px!important;gap:0!important}
+#kob-app .evo-range-map .ermp-shell header>span{position:absolute!important;left:50%!important;transform:translateX(-50%)!important;font:400 28px/1 Arial,sans-serif!important;letter-spacing:3px!important}
+#kob-app .evo-range-map .ermp-shell header button{font:12px Arial,sans-serif!important;padding:0!important;color:#99C4E0!important;min-height:44px!important;background:transparent!important}
+#kob-app .evo-range-map .ermp-shell h2{font:700 26px/1.12 Arial,sans-serif!important;letter-spacing:-.4px!important;margin:14px 0 8px!important}
+#kob-app .evo-range-map .ermp-intro{font:13px/1.3 Arial,sans-serif!important;margin:0 0 10px!important}
+#kob-app .evo-range-map .ermp-toggle{min-height:32px!important;font:13px Arial,sans-serif!important;margin:0 0 6px!important}
+#kob-app .evo-range-map .ermp-choices{gap:5px!important;margin:8px 0 12px!important}
+#kob-app .evo-range-map .ermp-choices button{font:12px/1.15 Arial,sans-serif!important;padding:7px 6px!important;min-height:34px!important;border-radius:0!important}
+#kob-app .evo-range-map .ermp-columns{gap:14px!important}
+#kob-app .evo-range-map .ermp-route h3{font:700 16px/1.2 Arial,sans-serif!important;margin:0!important;padding:7px!important}
+#kob-app .evo-range-map .ermp-track{display:grid!important;grid-template-rows:48px 96px 58px!important;margin-top:12px!important;padding-left:11px!important}
+#kob-app .evo-range-map .ermp-stop{margin:0!important}
+#kob-app .evo-range-map .ermp-stop small{font:400 10px/1.25 Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;white-space:normal!important}
+#kob-app .evo-range-map .ermp-stop>b{font:700 17px/1.2 Arial,sans-serif!important;margin:4px 0!important}
+#kob-app .evo-range-map .ermp-ticket{height:65px!important;padding:7px 6px!important;margin:6px 0!important;box-sizing:border-box!important}
+#kob-app .evo-range-map .ermp-ticket small{font:400 9px/1.2 Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap!important}
+#kob-app .evo-range-map .ermp-ticket b{font:700 16px/1.2 Arial,sans-serif!important;margin:6px 0!important}
+#kob-app .evo-range-map .ermp-limits{margin-top:14px!important;padding-top:10px!important}
+#kob-app .evo-range-map .ermp-limits h3{font:700 16px/1.2 Arial,sans-serif!important;margin:0 0 9px!important}
+#kob-app .evo-range-map .ermp-limits>div{font:12px/1.25 Arial,sans-serif!important;margin:5px 0!important;grid-template-columns:1fr 1.5fr!important}
+#kob-app .evo-range-map .ermp-note{font:11px/1.3 Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;margin:10px 0 0!important;color:#99C4E0!important}
+#kob-app .evo-range-map .ermp-only .ermp-ticket{max-width:260px!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map{padding:0!important;border:0!important;width:100%!important;max-width:none!important;scrollbar-width:thin;scrollbar-color:#52747e #1C343F}
+#kob-app .evo-range-map .ermp-shared-header{display:grid!important;grid-template-columns:44px 36px minmax(84px,1fr) 36px 44px!important;gap:4px!important;position:relative!important;height:50px!important;min-height:50px!important;align-items:center!important;padding:0!important;border-bottom:1px solid #34535b!important}
+#kob-app .evo-range-map .ermp-shared-header>button{background:transparent!important;border:0!important;color:#99C4E0!important;height:44px!important;padding:0!important;min-width:0!important;display:flex!important;align-items:center!important;justify-content:center!important;font:12px Arial!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(3){position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:84px!important;display:flex!important;justify-content:center!important;letter-spacing:0!important}
+#kob-app .evo-range-map .ermp-shared-header svg{width:22px!important;height:22px!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(3) svg{width:76px!important;height:30px!important}
+#kob-app .evo-range-map .ermp-shell h2{margin-top:12px!important}
+#kob-app .evo-range-map .ermp-toggle{margin:0!important;min-height:28px!important}
+#kob-app .evo-range-map .ermp-choices{margin:6px 0 10px!important}
+#kob-app .evo-range-map .ermp-limits{margin-top:10px!important;padding-top:8px!important}
+#kob-app .evo-range-map .ermp-limits>div{margin:4px 0!important}
+#kob-app .evo-range-map .ermp-note{margin-top:8px!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-simple-header{position:sticky!important;top:0!important;z-index:5!important;display:flex!important;justify-content:center!important;align-items:center!important;height:50px!important;min-height:50px!important;background:#1C343F!important;border-bottom:1px solid #34535b!important}
+#kob-app .evo-range-map .ermp-simple-header>span{position:static!important;transform:none!important;font:400 28px/1 Arial,sans-serif!important;letter-spacing:2px!important}
+#kob-app .evo-range-map .ermp-simple-header>button{position:absolute!important;right:0!important;top:3px!important;min-height:44px!important;padding:0 6px!important;font:12px Arial,sans-serif!important;color:#99C4E0!important;background:#1C343F!important;border:0!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-switch-control{display:flex!important;align-items:center!important;gap:7px!important;min-height:44px!important}
+#kob-app .evo-range-map .ermp-switch-state{font:12px Arial!important;color:#99C4E0!important}
+#kob-app .evo-range-map .ermp-toggle input{appearance:none!important;-webkit-appearance:none!important;position:relative!important;display:block!important;box-sizing:border-box!important;width:34px!important;height:19px!important;min-width:34px!important;border:1px solid #99C4E0!important;border-radius:12px!important;background:#1C343F!important;margin:0!important;padding:0!important}
+#kob-app .evo-range-map .ermp-toggle input:before{content:''!important;position:absolute!important;top:3px!important;left:3px!important;width:11px!important;height:11px!important;border-radius:50%!important;background:#99C4E0!important}
+#kob-app .evo-range-map .ermp-toggle input:checked:before{left:18px!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map{scrollbar-width:none!important;-ms-overflow-style:none!important}
+#kob-app .evo-range-map::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+#kob-app .evo-range-map .ermp-body>.ermp-toggle{width:max-content!important;margin:6px 0 4px auto!important;gap:7px!important;justify-content:flex-end!important;min-height:32px!important;font:12px Arial,sans-serif!important}
+#kob-app .evo-range-map .ermp-body>.ermp-toggle .ermp-switch-control{min-height:32px!important;gap:6px!important}
+#kob-app .evo-range-map .ermp-body>.ermp-toggle+h2{margin-top:0!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-title-row{display:flex!important;align-items:center!important;gap:10px!important;margin:14px 0 8px!important}
+#kob-app .evo-range-map .ermp-title-row h2{flex:1!important;min-width:0!important;margin:0!important;font-size:24px!important}
+#kob-app .evo-range-map .ermp-title-row .ermp-toggle{flex:none!important;display:flex!important;gap:5px!important;align-items:center!important;margin:0!important;font:12px Arial!important}
+#kob-app .evo-range-map .ermp-title-row .ermp-switch-control{gap:4px!important;min-height:44px!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-shared-header{position:sticky!important;top:0!important;z-index:5!important;background:#1C343F!important;margin:0!important;overflow:visible!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(1){grid-column:1!important;grid-row:1!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(2){grid-column:2!important;grid-row:1!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(3){grid-column:1/-1!important;grid-row:1!important;top:50%!important;margin:0!important;padding:0!important;color:#99C4E0!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(4){grid-column:4!important;grid-row:1!important}
+#kob-app .evo-range-map .ermp-shared-header>:nth-child(5){grid-column:5!important;grid-row:1!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-shell{min-height:100dvh!important;display:flex!important;flex-direction:column!important;padding-bottom:0!important}
+#kob-app .evo-range-map .ermp-body{flex:1 0 auto!important}
+#kob-app .evo-range-map .ermp-footer{flex:none!important;display:flex!important;align-items:center!important;min-height:66px!important;box-sizing:border-box!important;margin:12px -16px 0!important;padding:10px 8px!important;border-top:1px solid #34535b!important;background:#1C343F!important}
+#kob-app .evo-range-map .ermp-footer button{width:136px!important;height:44px!important;min-height:44px!important;padding:6px!important;border:1px solid #99C4E0!important;border-radius:9px!important;background:transparent!important;color:#fff!important;font:600 12px/1.15 Arial,sans-serif!important}
+@media(max-width:380px){#kob-app .evo-range-map .ermp-footer button{width:120px!important;font-size:11px!important}}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-stop:nth-child(2)>small{display:block!important;min-height:26px!important;line-height:13px!important;margin:0!important}
+#kob-app .evo-range-map .ermp-stop:nth-child(2) .ermp-ticket{margin-top:6px!important}
+#kob-app .evo-range-map .ermp-track{grid-template-rows:48px 108px 58px!important}
+}
+
+/* Strength determines the finished-cup stops; one selected recipe below. */
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-shell{height:100dvh!important;min-height:0!important}
+#kob-app .evo-range-map .ermp-body{flex:1 1 auto!important;min-height:0!important}
+#kob-app .evo-range-map .ermp-footer{margin-top:0!important}
+#kob-app .evo-range-map .ermp-rail-label{font:11px/1.2 Arial,sans-serif!important;color:#99C4E0!important;margin:7px 0 4px!important}
+#kob-app .evo-range-map .ermp-choices{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:5px!important;margin:0!important}
+#kob-app .evo-range-map .ermp-plus-choices{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+#kob-app .evo-range-map .ermp-choices button{font-size:11px!important;padding:5px 1px!important}
+#kob-app .evo-range-map .ermp-map-caption{font:12px/1.25 Arial,sans-serif!important;color:#99C4E0!important;margin:13px 0 8px!important}
+#kob-app .evo-range-map .ermp-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#kob-app .evo-range-map .ermp-map-route h3{font:700 17px/1.2 Arial,sans-serif!important;background:#CC1A25!important;color:#FFFFFF!important;text-align:center;margin:0!important;padding:7px!important}
+#kob-app .evo-range-map .ermp-map-blue h3{background:#99C4E0!important;color:#1C343F!important}
+#kob-app .evo-range-map .ermp-map-source{font:11px/1.2 Arial,sans-serif!important;color:#99C4E0!important;text-align:center;margin:6px 0!important}
+#kob-app .evo-range-map .ermp-map-line{border-left:2px solid #CC1A25;margin-left:7px;padding-left:12px}
+#kob-app .evo-range-map .ermp-map-blue .ermp-map-line{border-color:#99C4E0}
+#kob-app .evo-range-map .ermp-station{display:block!important;position:relative!important;transform:none!important;width:100%!important;min-height:27px!important;padding:3px 5px!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#99C4E0!important;text-align:left!important;font:700 16px/1.25 Arial,sans-serif!important}
+#kob-app .evo-range-map .ermp-station:before{content:'';position:absolute;left:-18px;top:8px;width:10px;height:10px;border:2px solid #CC1A25;border-radius:50%;background:#1C343F;box-sizing:border-box}
+#kob-app .evo-range-map .ermp-map-blue .ermp-station:before{border-color:#99C4E0}
+#kob-app .evo-range-map .ermp-station[aria-pressed=true]{color:#FFFFFF!important;background:#294955!important}
+#kob-app .evo-range-map .ermp-station[aria-pressed=true]:before{background:#CC1A25}
+#kob-app .evo-range-map .ermp-map-blue .ermp-station[aria-pressed=true]:before{background:#99C4E0}
+#kob-app .evo-range-map .ermp-map-unavailable{font:13px/1.4 Arial,sans-serif!important;color:#99C4E0!important;margin:12px 0!important}
+#kob-app .evo-range-map .ermp-selected-ticket{background:#FFF1E1;color:#1C343F;padding:8px 10px;margin-top:12px}
+#kob-app .evo-range-map .ermp-selected-band{font:700 12px/1.3 Arial,sans-serif;border-bottom:1px solid #d6d9ce;padding-bottom:7px}
+#kob-app .evo-range-map .ermp-selected-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-top:8px}
+#kob-app .evo-range-map .ermp-selected-values small{display:block;font:10px/1.2 Arial,sans-serif}
+#kob-app .evo-range-map .ermp-selected-values b{display:block;font:700 22px/1.2 Arial,sans-serif;margin-top:4px}
+}
+/* Approved compact paired tickets and strength rails. */
+@layer evoAppPresentation{
+#kob-app .evo-range-map .meta{display:none!important}
+#kob-app .evo-range-map h1{margin:6px 0 12px!important}
+#kob-app .evo-range-map .ermp-rail-label{font-size:12px!important;margin:8px 0 5px!important}
+#kob-app .evo-range-map .ermp-choices{position:relative!important;gap:2px!important}
+#kob-app .evo-range-map .ermp-choices:before{content:''!important;position:absolute!important;top:13px!important;left:20px!important;right:20px!important;border-top:2px solid #99c4e0!important}
+#kob-app .evo-range-map .ermp-choices button{position:relative!important;border:0!important;background:transparent!important;color:#fff!important;font-size:10px!important;padding:0 0 3px!important;min-height:46px!important}
+#kob-app .evo-range-map .ermp-choices button:before{content:''!important;display:block!important;width:24px!important;height:24px!important;background:#6a442d!important;border:2px solid #99c4e0!important;border-radius:50%!important;margin:0 auto 5px!important;box-sizing:border-box!important}
+#kob-app .evo-range-map .ermp-choices button:nth-child(2):before{background:#805638!important}
+#kob-app .evo-range-map .ermp-choices button:nth-child(3):before{background:#a37750!important}
+#kob-app .evo-range-map .ermp-choices button:nth-child(4):before{background:#ba9d6c!important}
+#kob-app .evo-range-map .ermp-choices button:nth-child(5):before{background:#d6c691!important}
+#kob-app .evo-range-map .ermp-plus-choices button[data-finish="Tea-like"]:before{background:var(--evo-tea-like,#386779)!important}
+#kob-app .evo-range-map .ermp-plus-choices button[data-finish="Mellow"]:before{background:var(--evo-mellow,#699BB7)!important}
+#kob-app .evo-range-map .ermp-plus-choices button[data-finish="Light"]:before{background:var(--evo-light,#99C4E0)!important}
+#kob-app .evo-range-map .ermp-plus-choices button[data-finish="Ultra light"]:before{background:var(--evo-ultra-light,#BFE2F5)!important}
+#kob-app .evo-range-map .ermp-choices button[aria-pressed=true]:before{outline:2px solid #cc1a25!important;outline-offset:3px!important}
+#kob-app .evo-range-map .ermp-choices button[aria-pressed=true]{font-weight:700!important}
+#kob-app .evo-range-map .ermp-map{margin-top:12px!important;gap:24px!important}
+#kob-app .evo-range-map .ermp-map-stage{height:auto!important;padding-top:5px!important;flex:1!important;margin-bottom:12px!important}
+#kob-app .evo-range-map .ermp-map-line{padding-bottom:0!important}
+#kob-app .evo-range-map .ermp-station{position:relative!important;display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;height:27px!important;padding:2px 4px 2px 10px!important;border:1px solid transparent!important;border-radius:4px!important;background:transparent!important;color:#99c4e0!important;font-size:15px!important;font-weight:700!important;text-align:left!important}
+#kob-app .evo-range-map .ermp-station:before{content:''!important;position:absolute!important;left:-6px!important;top:8px!important;width:9px!important;height:9px!important;border:2px solid #cc1a25!important;border-radius:50%!important;background:#1c343f!important;box-sizing:border-box!important}
+#kob-app .evo-range-map .ermp-map-blue .ermp-station:before{border-color:#99c4e0!important}
+#kob-app .evo-range-map .ermp-station.ermp-chosen{border:1px solid #cc1a25!important;background:#294955!important;color:#fff!important}
+#kob-app .evo-range-map .ermp-station.ermp-nearest{border:1px solid #99c4e0!important;color:#fff!important}
+#kob-app .evo-range-map .ermp-station.ermp-chosen:before,#kob-app .evo-range-map .ermp-station.ermp-nearest:before{width:12px!important;height:12px!important;left:-8px!important;top:6px!important;background:#cc1a25!important}
+#kob-app .evo-range-map .ermp-map-blue .ermp-station.ermp-chosen:before,#kob-app .evo-range-map .ermp-map-blue .ermp-station.ermp-nearest:before{background:#99c4e0!important}
+#kob-app .evo-range-map .ermp-station small{font-size:8px!important;font-weight:400!important}
+#kob-app .evo-range-map .ermp-mini-ticket{background:#fff1e1!important;color:#1c343f!important;padding:4px!important;position:relative!important}
+#kob-app .evo-range-map .ermp-mini-band{background:#cc1a25!important;color:#fff!important;font-size:10px!important;font-weight:700!important;padding:4px!important;white-space:nowrap!important}
+#kob-app .evo-range-map .ermp-map-blue .ermp-mini-band{background:#99c4e0!important;color:#1c343f!important}
+#kob-app .evo-range-map .ermp-mini-via{font-size:9px!important;padding:2px 1px!important}
+#kob-app .evo-range-map .ermp-mini-values{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px!important;padding:1px 2px 2px!important}
+#kob-app .evo-range-map .ermp-mini-values small{display:block!important;font-size:8px!important}
+#kob-app .evo-range-map .ermp-mini-values b{display:block!important;font-size:16px!important;margin-top:1px!important;white-space:nowrap!important}
+#kob-app .evo-range-map .ermp-mini-values>div:nth-child(3) b{display:inline-block!important;border-bottom:2px solid #99c4e0!important}
+#kob-app .evo-range-map .ermp-mini-empty{color:#99c4e0!important;font-size:12px!important;padding:12px 0!important;border-top:1px solid #52747e!important}
+#kob-app .evo-range-map .ermp-note{font-size:10px!important;margin-top:12px!important;line-height:1.3!important}
+
+}
+/* Map entry labels: KODE red; only Learn Dilution uses larger type. */
+@layer evoAppPresentation{
+#kob-app #evoChoicesIntroduction .evo-range-open{font-size:20px!important;font-weight:700;color:#99C4E0!important}
+}
+@layer evoAppPresentation{
+#kob-app .evo-range-map .ermp-map-route{display:flex!important;flex-direction:column!important}
+}
